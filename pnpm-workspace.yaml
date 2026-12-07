@@ -2,3 +2,5 @@ packages:
   - "packages/schema"
   - "packages/engine-webgpu"
   - "packages/shopify-app"
+  - "tests/shopify-e2e"
+  - "tests/visual-qa"

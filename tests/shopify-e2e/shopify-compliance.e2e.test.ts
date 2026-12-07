@@ -1,11 +1,12 @@
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { resolve } from "node:path";
-import { describe, expect, it } from "../../packages/shopify-app/node_modules/vitest/dist/index.js";
-import { Session } from "../../packages/shopify-app/node_modules/@shopify/shopify-api/dist/esm/lib/index.mjs";
+import { describe, expect, it } from "vitest";
+import { Session } from "@shopify/shopify-api";
 import {
+  computeShopifyOAuthHmac,
   computeShopifyWebhookHmac,
   startDrapeformServer,
-} from "../../packages/shopify-app/dist/src/index.js";
+} from "@drapeform/shopify-app";
 
 function collectSourceFiles(dir: string): string[] {
   const out: string[] = [];
@@ -202,6 +203,116 @@ describe("Shopify E2E — Compliance, POD Sync <1s & GDPR Webhooks", () => {
       );
       expect(afterThemeRes.status).toBe(404);
     } finally {
+      await app.close();
+    }
+  });
+
+
+  it("completes the OAuth install flow with a mocked Shopify token exchange and stores an expiring offline session", async () => {
+    const secret = "oauth-e2e-secret-2026";
+    const priorSecret = process.env.SHOPIFY_API_SECRET;
+    process.env.SHOPIFY_API_SECRET = secret;
+
+    const tokenRequests: Array<{ url: string; body: Record<string, unknown> }> = [];
+    const app = await startDrapeformServer({
+      distribution: "internal",
+      webhookSecret: secret,
+      oauthFetchImpl: async (url, init) => {
+        tokenRequests.push({
+          url: String(url),
+          body: JSON.parse(String(init?.body ?? "{}")) as Record<string, unknown>,
+        });
+        return new Response(
+          JSON.stringify({
+            access_token: "shpat_oauth_e2e_token",
+            scope: "read_products,write_products,read_themes,read_files,write_files",
+            expires_in: 3600,
+            refresh_token: "shprt_oauth_e2e_refresh",
+            refresh_token_expires_in: 86400 * 30,
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } },
+        );
+      },
+    });
+
+    try {
+      const shop = "oauth-e2e.myshopify.com";
+      const installRes = await fetch(
+        `${app.url}/auth/install?shop=${encodeURIComponent(shop)}`,
+        { redirect: "manual" },
+      );
+      expect(installRes.status).toBe(302);
+      const authorizeUrl = new URL(installRes.headers.get("location") ?? "");
+      expect(authorizeUrl.host).toBe(shop);
+      expect(authorizeUrl.pathname).toBe("/admin/oauth/authorize");
+      expect(authorizeUrl.searchParams.get("client_id")).toBe(
+        "00000000000000000000000000000001",
+      );
+      expect(authorizeUrl.searchParams.get("scope")).toBe(
+        "read_products,write_products,read_themes,read_files,write_files",
+      );
+      expect(authorizeUrl.searchParams.get("redirect_uri")).toBe(
+        "https://internal.drapeform.app/auth/callback",
+      );
+      const state = authorizeUrl.searchParams.get("state") ?? "";
+      expect(state).toMatch(/^[a-f0-9]{48}$/);
+
+      const callbackParams = new URLSearchParams({
+        code: "mocked-oauth-code",
+        shop,
+        state,
+        timestamp: Math.floor(Date.now() / 1000).toString(),
+      });
+      callbackParams.set("hmac", computeShopifyOAuthHmac(callbackParams, secret));
+      const callbackRes = await fetch(
+        `${app.url}/auth/callback?${callbackParams.toString()}`,
+        { redirect: "manual" },
+      );
+      expect(callbackRes.status).toBe(302);
+      expect(callbackRes.headers.get("location")).toBe(
+        `/dashboard?shop=${encodeURIComponent(shop)}`,
+      );
+
+      expect(tokenRequests).toHaveLength(1);
+      expect(tokenRequests[0]?.url).toBe(
+        `https://${shop}/admin/oauth/access_token`,
+      );
+      expect(tokenRequests[0]?.body).toMatchObject({
+        client_id: "00000000000000000000000000000001",
+        client_secret: secret,
+        code: "mocked-oauth-code",
+      });
+
+      const sessions = await app.sessionStorage.findSessionsByShop(shop);
+      expect(sessions).toHaveLength(1);
+      expect(sessions[0]?.isOnline).toBe(false);
+      expect(sessions[0]?.accessToken).toBe("shpat_oauth_e2e_token");
+      expect(sessions[0]?.refreshToken).toBe("shprt_oauth_e2e_refresh");
+      expect(sessions[0]?.expires?.getTime()).toBeGreaterThan(Date.now());
+
+      const secondInstall = await fetch(
+        `${app.url}/auth/install?shop=${encodeURIComponent(shop)}`,
+        { redirect: "manual" },
+      );
+      const secondState = new URL(secondInstall.headers.get("location") ?? "").searchParams.get("state") ?? "";
+      const tamperedParams = new URLSearchParams({
+        code: "mocked-oauth-code",
+        shop,
+        state: secondState,
+        timestamp: Math.floor(Date.now() / 1000).toString(),
+        hmac: "tampered",
+      });
+      const tamperedRes = await fetch(
+        `${app.url}/auth/callback?${tamperedParams.toString()}`,
+        { redirect: "manual" },
+      );
+      expect(tamperedRes.status).toBe(401);
+    } finally {
+      if (priorSecret === undefined) {
+        delete process.env.SHOPIFY_API_SECRET;
+      } else {
+        process.env.SHOPIFY_API_SECRET = priorSecret;
+      }
       await app.close();
     }
   });

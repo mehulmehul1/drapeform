@@ -1,22 +1,30 @@
-import { existsSync, statSync } from "node:fs";
-import { createRequire } from "node:module";
+import { existsSync, readdirSync, statSync } from "node:fs";
 import { resolve } from "node:path";
-import { describe, expect, it } from "../../packages/shopify-app/node_modules/vitest/dist/index.js";
-import { startDrapeformServer } from "../../packages/shopify-app/dist/src/index.js";
+import { describe, expect, it } from "vitest";
+import { startDrapeformServer } from "@drapeform/shopify-app";
 
-const require = createRequire(import.meta.url);
-const PLAYWRIGHT_ENTRY =
-  process.env.PLAYWRIGHT_PATH ??
-  "/mnt/c/Users/mehul/AppData/Roaming/npm/node_modules/playwright";
+import { chromium } from "playwright";
 
-function resolveChromiumExecutable(pw: {
-  chromium: { executablePath: () => string };
-}): string | undefined {
-  const defaultPath = pw.chromium.executablePath();
-  if (defaultPath && existsSync(defaultPath)) {
-    return defaultPath;
+function resolveChromiumExecutable(): string | undefined {
+  if (process.env.CHROME_PATH && existsSync(process.env.CHROME_PATH)) {
+    return process.env.CHROME_PATH;
+  }
+  const managedRoot = "/opt/.devin/chrome/chrome";
+  if (existsSync(managedRoot)) {
+    const versions = readdirSync(managedRoot)
+      .filter((entry) => entry.startsWith("linux-"))
+      .sort()
+      .reverse();
+    for (const version of versions) {
+      const candidate = resolve(managedRoot, version, "chrome-linux64/chrome");
+      if (existsSync(candidate)) return candidate;
+    }
   }
   const fallbackCandidates = [
+    "/usr/bin/google-chrome-stable",
+    "/usr/bin/google-chrome",
+    "/opt/google/chrome/chrome",
+    "/opt/.devin/google-chrome.sh",
     "/home/mehul/.cache/ms-playwright/chromium-1243/chrome-linux64/chrome",
     "/home/mehul/.cache/ms-playwright/chromium-1223/chrome-linux64/chrome",
   ];
@@ -38,8 +46,7 @@ function resolvePlaywrightLdLibraryPath(): string | undefined {
 
 describe("Storefront Theme Block E2E — Zero Eager 3D JS & Interactive Click-Load", () => {
   it("renders static WebP poster with zero 3D engine JS requests until user click, then mounts and updates controls", async () => {
-    const pw = require(PLAYWRIGHT_ENTRY) as typeof import("playwright");
-    const executablePath = resolveChromiumExecutable(pw);
+    const executablePath = resolveChromiumExecutable();
     expect(executablePath).toBeTruthy();
 
     // Verify loader asset size stays tiny (< 5 KB for Lighthouse < 10 pt impact)
@@ -55,7 +62,7 @@ describe("Storefront Theme Block E2E — Zero Eager 3D JS & Interactive Click-Lo
     });
 
     const ldLibraryPath = resolvePlaywrightLdLibraryPath();
-    const browser = await pw.chromium.launch({
+    const browser = await chromium.launch({
       executablePath,
       headless: true,
       args: ["--no-sandbox", "--disable-dev-shm-usage"],

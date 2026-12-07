@@ -22,6 +22,13 @@ import {
   type DrapeformPlanId,
 } from "./shopify/billing.js";
 import { ShopifyGraphqlClient } from "./shopify/graphql-client.js";
+import {
+  buildShopifyOAuthAuthorizeUrl,
+  createOAuthState,
+  exchangeOAuthCodeForOfflineSession,
+  validateOAuthCallback,
+  type OAuthStateRecord,
+} from "./shopify/oauth.js";
 import { DrapeformSessionStorage } from "./shopify/session-storage.js";
 import { handleShopifyWebhook, type WebhookAuditEntry } from "./shopify/webhooks.js";
 
@@ -34,6 +41,8 @@ export interface DrapeformServerOptions {
   workspaceRoot?: string;
   sessionStorage?: DrapeformSessionStorage;
   productRegistry?: InMemoryShopProductRegistry;
+  oauthTokenExchangeUrl?: string;
+  oauthFetchImpl?: typeof fetch;
 }
 
 export interface DrapeformServerInstance {
@@ -270,12 +279,14 @@ export async function startDrapeformServer(
   const productRegistry =
     options.productRegistry ?? new InMemoryShopProductRegistry();
   const webhookAuditLog: WebhookAuditEntry[] = [];
+  const pendingOAuthStates = new Map<string, OAuthStateRecord>();
   const webhookSecret =
     options.webhookSecret ??
     process.env.SHOPIFY_API_SECRET ??
     "drapeform-dev-webhook-secret";
 
   const catalogBuiltRoot = resolve(workspaceRoot, "assets/catalog-built");
+  const weightsRoot = resolve(workspaceRoot, "assets/weights");
   const extensionRoot = resolve(packageRoot, "extensions/drapeform-viewer");
 
   const server = createServer(async (req, res) => {
@@ -296,6 +307,71 @@ export async function startDrapeformServer(
           apiVersion: config.apiVersion,
           staticEgress: config.staticEgress,
         });
+        return;
+      }
+
+      if (method === "GET" && pathname === "/auth/install") {
+        try {
+          const shop = requestUrl.searchParams.get("shop") ?? "";
+          const { state, record } = createOAuthState(shop);
+          pendingOAuthStates.set(state, record);
+          const apiSecret = process.env.SHOPIFY_API_SECRET ?? "drapeform-dev-placeholder-secret";
+          const authorizeUrl = buildShopifyOAuthAuthorizeUrl(
+            {
+              apiKey: process.env.SHOPIFY_API_KEY ?? config.toml.client_id,
+              apiSecret,
+              appUrl: process.env.SHOPIFY_APP_URL ?? config.toml.application_url,
+              scopes: config.scopes,
+              tokenExchangeUrl: options.oauthTokenExchangeUrl,
+              fetchImpl: options.oauthFetchImpl,
+            },
+            record.shop,
+            state,
+          );
+          res.writeHead(302, { Location: authorizeUrl, "Cache-Control": "no-store" });
+          res.end();
+        } catch (error) {
+          sendJson(res, 400, {
+            ok: false,
+            error: error instanceof Error ? error.message : String(error),
+          });
+        }
+        return;
+      }
+
+      if (method === "GET" && (pathname === "/auth/callback" || pathname === "/auth/shopify/callback")) {
+        try {
+          const apiSecret = process.env.SHOPIFY_API_SECRET ?? "drapeform-dev-placeholder-secret";
+          const oauthConfig = {
+            apiKey: process.env.SHOPIFY_API_KEY ?? config.toml.client_id,
+            apiSecret,
+            appUrl: process.env.SHOPIFY_APP_URL ?? config.toml.application_url,
+            scopes: config.scopes,
+            tokenExchangeUrl: options.oauthTokenExchangeUrl,
+            fetchImpl: options.oauthFetchImpl,
+          };
+          const callback = validateOAuthCallback({
+            searchParams: requestUrl.searchParams,
+            apiSecret,
+            pendingStates: pendingOAuthStates,
+          });
+          const session = await exchangeOAuthCodeForOfflineSession({
+            config: oauthConfig,
+            shop: callback.shop,
+            code: callback.code,
+          });
+          await sessionStorage.storeSession(session);
+          res.writeHead(302, {
+            Location: `/dashboard?shop=${encodeURIComponent(session.shop)}`,
+            "Cache-Control": "no-store",
+          });
+          res.end();
+        } catch (error) {
+          sendJson(res, 401, {
+            ok: false,
+            error: error instanceof Error ? error.message : String(error),
+          });
+        }
         return;
       }
 
@@ -456,45 +532,22 @@ export async function startDrapeformServer(
           .replace(/^\/proxy/, "");
 
         if (sub === "/engine/drapeform-engine.js") {
-          const catalog = loadBuiltDfgCatalog(workspaceRoot);
-          const js = `
-export async function mountDrapeformViewer(rootEl, payload, state) {
-  const host = rootEl.querySelector('[data-drapeform-canvas-host]');
-  if (!host) return;
-  host.hidden = false;
-  host.setAttribute('data-engine-mounted', 'true');
-  host.setAttribute('data-fabric', state.fabric);
-  host.setAttribute('data-fixture', state.fixture);
-  host.setAttribute('data-body-slot', state.bodySlot);
-  host.innerHTML = '<canvas class="drapeform-webgl-canvas" data-drapeform-canvas width="480" height="600" aria-label="Drapeform 3D Garment Canvas"></canvas>' +
-    '<div class="drapeform-hud" data-drapeform-hud>' +
-    'Engine: @drapeform/engine-webgpu (lazy) | Garment: ' + payload.garment_id +
-    ' | Fabric: ' + state.fabric +
-    ' | Fixture: ' + state.fixture +
-    ' | Body: ' + state.bodySlot +
-    ' | Catalog items: ${catalog.length}</div>';
-  return {
-    update(nextState) {
-      host.setAttribute('data-fabric', nextState.fabric);
-      host.setAttribute('data-fixture', nextState.fixture);
-      host.setAttribute('data-body-slot', nextState.bodySlot);
-      const hud = host.querySelector('[data-drapeform-hud]');
-      if (hud) {
-        hud.textContent = 'Engine: @drapeform/engine-webgpu (lazy) | Garment: ' + payload.garment_id +
-          ' | Fabric: ' + nextState.fabric +
-          ' | Fixture: ' + nextState.fixture +
-          ' | Body: ' + nextState.bodySlot +
-          ' | Catalog items: ${catalog.length}';
-      }
-    }
-  };
-}
-`;
-          res.writeHead(200, {
-            "Content-Type": "application/javascript; charset=utf-8",
-            "Cache-Control": "public, max-age=300",
+          const bundledEnginePath = resolve(
+            workspaceRoot,
+            "packages/engine-webgpu/dist/browser.js",
+          );
+          if (existsSync(bundledEnginePath)) {
+            res.writeHead(200, {
+              "Content-Type": "application/javascript; charset=utf-8",
+              "Cache-Control": "public, max-age=300",
+            });
+            res.end(readFileSync(bundledEnginePath));
+            return;
+          }
+          sendJson(res, 503, {
+            ok: false,
+            error: "Engine bundle missing; run pnpm --filter @drapeform/engine-webgpu build",
           });
-          res.end(js);
           return;
         }
 
@@ -521,6 +574,21 @@ export async function mountDrapeformViewer(rootEl, payload, state) {
             filePath.startsWith(resolve(extensionRoot, "assets")) &&
             existsSync(filePath)
           ) {
+            const mime =
+              MIME_TYPES[extname(filePath)] ?? "application/octet-stream";
+            res.writeHead(200, { "Content-Type": mime });
+            res.end(readFileSync(filePath));
+            return;
+          }
+        }
+
+        if (sub.startsWith("/weights/")) {
+          const rel = normalize(sub.replace("/weights/", "")).replace(
+            /^(\.\.[/\\])+/,
+            "",
+          );
+          const filePath = resolve(weightsRoot, rel);
+          if (filePath.startsWith(weightsRoot) && existsSync(filePath)) {
             const mime =
               MIME_TYPES[extname(filePath)] ?? "application/octet-stream";
             res.writeHead(200, { "Content-Type": mime });

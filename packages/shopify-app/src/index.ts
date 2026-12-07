@@ -10,6 +10,7 @@ export * from "./shopify/graphql-client.js";
 export * from "./shopify/session-storage.js";
 export * from "./shopify/billing.js";
 export * from "./shopify/webhooks.js";
+export * from "./shopify/oauth.js";
 export * from "./services/pod/types.js";
 export * from "./services/pod/fixtures.js";
 export * from "./services/pod/printful-adapter.js";

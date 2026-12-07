@@ -1,6 +1,10 @@
-import { renderToString } from "react-dom/server";
+import { PassThrough } from "node:stream";
+import { createReadableStreamFromReadable } from "@react-router/node";
+import { renderToPipeableStream } from "react-dom/server";
 import { ServerRouter, type EntryContext } from "react-router";
 import { addDocumentResponseHeaders } from "./shopify.server.js";
+
+export const streamTimeout = 5000;
 
 export default async function handleRequest(
   request: Request,
@@ -10,13 +14,30 @@ export default async function handleRequest(
 ): Promise<Response> {
   addDocumentResponseHeaders(request, responseHeaders);
 
-  const markup = renderToString(
-    <ServerRouter context={reactRouterContext} url={request.url} />,
-  );
-
-  responseHeaders.set("Content-Type", "text/html; charset=utf-8");
-  return new Response(`<!DOCTYPE html>${markup}`, {
-    status: responseStatusCode,
-    headers: responseHeaders,
+  return new Promise((resolvePromise, rejectPromise) => {
+    const { pipe, abort } = renderToPipeableStream(
+      <ServerRouter context={reactRouterContext} url={request.url} />,
+      {
+        onAllReady() {
+          const body = new PassThrough();
+          responseHeaders.set("Content-Type", "text/html; charset=utf-8");
+          resolvePromise(
+            new Response(createReadableStreamFromReadable(body), {
+              status: responseStatusCode,
+              headers: responseHeaders,
+            }),
+          );
+          pipe(body);
+        },
+        onShellError(error: unknown) {
+          rejectPromise(error);
+        },
+        onError(error: unknown) {
+          responseStatusCode = 500;
+          console.error(error);
+        },
+      },
+    );
+    setTimeout(abort, streamTimeout + 1000);
   });
 }

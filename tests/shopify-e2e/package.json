@@ -4,6 +4,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "../../packages/shopify-app/node_modules/.bin/vitest run"
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2",
+    "vitest": "^3.2.7",
+    "@shopify/shopify-api": "^15.1.4"
+  },
+  "dependencies": {
+    "@drapeform/shopify-app": "workspace:*"
   }
 }
