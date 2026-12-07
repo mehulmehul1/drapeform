@@ -284,7 +284,8 @@ export async function startDrapeformServer(
     packageRoot,
   );
   const sessionStorage =
-    options.sessionStorage ?? new DrapeformSessionStorage();
+    options.sessionStorage ??
+    new DrapeformSessionStorage(process.env.DRAPEFORM_SESSION_STORAGE_PATH);
   const productRegistry =
     options.productRegistry ?? new InMemoryShopProductRegistry();
   const webhookAuditLog: WebhookAuditEntry[] = [];

@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { Session } from "@shopify/shopify-api";
@@ -226,7 +226,10 @@ describe("Shopify E2E — Compliance, POD Sync <1s & GDPR Webhooks", () => {
   it("completes the OAuth install flow with a mocked Shopify token exchange and stores an expiring offline session", async () => {
     const secret = "oauth-e2e-secret-2026";
     const priorSecret = process.env.SHOPIFY_API_SECRET;
+    const sessionPath = "/tmp/drapeform-oauth-e2e-sessions.json";
+    rmSync(sessionPath, { force: true });
     process.env.SHOPIFY_API_SECRET = secret;
+    process.env.DRAPEFORM_SESSION_STORAGE_PATH = sessionPath;
 
     const tokenRequests: Array<{ url: string; body: Record<string, unknown> }> = [];
     const app = await startDrapeformServer({
@@ -304,6 +307,7 @@ describe("Shopify E2E — Compliance, POD Sync <1s & GDPR Webhooks", () => {
       expect(sessions[0]?.accessToken).toBe("shpat_oauth_e2e_token");
       expect(sessions[0]?.refreshToken).toBe("shprt_oauth_e2e_refresh");
       expect(sessions[0]?.expires?.getTime()).toBeGreaterThan(Date.now());
+      expect(existsSync(sessionPath)).toBe(true);
 
       const secondInstall = await fetch(
         `${app.url}/auth/install?shop=${encodeURIComponent(shop)}`,
@@ -328,6 +332,8 @@ describe("Shopify E2E — Compliance, POD Sync <1s & GDPR Webhooks", () => {
       } else {
         process.env.SHOPIFY_API_SECRET = priorSecret;
       }
+      delete process.env.DRAPEFORM_SESSION_STORAGE_PATH;
+      rmSync(sessionPath, { force: true });
       await app.close();
     }
   });
