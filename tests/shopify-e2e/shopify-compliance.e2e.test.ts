@@ -290,6 +290,9 @@ describe("Shopify E2E — Compliance, POD Sync <1s & GDPR Webhooks", () => {
       expect(callbackRes.headers.get("location")).toBe(
         `/dashboard?shop=${encodeURIComponent(shop)}`,
       );
+      const dashboardRes = await fetch(callbackRes.headers.get("location") ? `${app.url}${callbackRes.headers.get("location")}` : "");
+      expect(dashboardRes.status).toBe(200);
+      expect(await dashboardRes.text()).toContain(`shop: ${JSON.stringify(shop)}`);
 
       expect(tokenRequests).toHaveLength(1);
       expect(tokenRequests[0]?.url).toBe(

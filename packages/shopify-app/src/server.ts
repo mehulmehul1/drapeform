@@ -111,8 +111,10 @@ function sendHtml(res: ServerResponse, statusCode: number, html: string): void {
 function renderDashboardHtml(
   config: DistributionConfig,
   records: ReturnType<InMemoryShopProductRegistry["listByShop"]>,
+  shop: string,
 ): string {
   const billing = getBillingPolicy(config.target);
+  const shopJson = JSON.stringify(shop).replace(/</g, "\\u003c");
   const rows = records
     .map(
       (r) =>
@@ -170,7 +172,7 @@ function renderDashboardHtml(
       const res = await fetch('/api/sync/pod', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({ provider: 'printful', shop: 'drapeform-dev.myshopify.com', productId: '9900298001' })
+        body: JSON.stringify({ provider: 'printful', shop: ${shopJson}, productId: '9900298001' })
       });
       document.getElementById('sync-output').textContent = await res.text();
     });
@@ -392,7 +394,7 @@ export async function startDrapeformServer(
         sendHtml(
           res,
           200,
-          renderDashboardHtml(config, productRegistry.listByShop(shop)),
+          renderDashboardHtml(config, productRegistry.listByShop(shop), shop),
         );
         return;
       }
