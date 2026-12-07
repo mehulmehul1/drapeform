@@ -7,20 +7,20 @@
   },
   {
     "fixture": "anny_body",
-    "variance": 2187.0235665759783,
-    "mean": 36.17719675925769,
-    "uniqueColors": 68
+    "variance": 2190.3733682464963,
+    "mean": 36.19133680555398,
+    "uniqueColors": 62
   },
   {
     "fixture": "clothesline",
-    "variance": 2120.21523272155,
-    "mean": 35.5729155092579,
-    "uniqueColors": 59
+    "variance": 2113.764504071389,
+    "mean": 35.46538657407274,
+    "uniqueColors": 51
   },
   {
     "fixture": "brass_hanger",
-    "variance": 2025.2274695589178,
-    "mean": 34.640096064814045,
-    "uniqueColors": 44
+    "variance": 2107.2235234846603,
+    "mean": 35.341784722220986,
+    "uniqueColors": 46
   }
 ]
