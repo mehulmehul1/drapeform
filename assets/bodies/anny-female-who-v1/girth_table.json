@@ -1,0 +1,85 @@
+{
+  "schema": "drapeform.anny-girth-table.v1",
+  "pack_id": "anny-female-who-v1",
+  "engine_version": "0.6.2",
+  "coordinate_system": {
+    "units": "meters",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "handedness": "right"
+  },
+  "slots": [
+    {
+      "slot_id": "xs_petite",
+      "label": "XS Petite",
+      "size_code": "XS",
+      "height_cm": 126.046,
+      "bust_cm": 82.8,
+      "underbust_cm": 61.268,
+      "waist_cm": 52.532,
+      "high_hip_cm": 57.343,
+      "low_hip_cm": 69.43,
+      "waist_anny_cm": 52.532
+    },
+    {
+      "slot_id": "s_athletic",
+      "label": "S Athletic",
+      "size_code": "S",
+      "height_cm": 148.83,
+      "bust_cm": 103.852,
+      "underbust_cm": 69.996,
+      "waist_cm": 60.677,
+      "high_hip_cm": 72.3,
+      "low_hip_cm": 81.822,
+      "waist_anny_cm": 60.677
+    },
+    {
+      "slot_id": "m_balanced",
+      "label": "M Balanced",
+      "size_code": "M",
+      "height_cm": 156.372,
+      "bust_cm": 115.174,
+      "underbust_cm": 75.333,
+      "waist_cm": 67.632,
+      "high_hip_cm": 79.823,
+      "low_hip_cm": 90.604,
+      "waist_anny_cm": 67.632
+    },
+    {
+      "slot_id": "l_hourglass",
+      "label": "L Hourglass",
+      "size_code": "L",
+      "height_cm": 164.529,
+      "bust_cm": 131.138,
+      "underbust_cm": 83.031,
+      "waist_cm": 73.406,
+      "high_hip_cm": 89.489,
+      "low_hip_cm": 102.585,
+      "waist_anny_cm": 73.406
+    },
+    {
+      "slot_id": "xl_curvy",
+      "label": "XL Curvy",
+      "size_code": "XL",
+      "height_cm": 164.012,
+      "bust_cm": 126.843,
+      "underbust_cm": 90.273,
+      "waist_cm": 81.446,
+      "high_hip_cm": 97.699,
+      "low_hip_cm": 110.262,
+      "waist_anny_cm": 81.446
+    },
+    {
+      "slot_id": "2xl_plus",
+      "label": "2XL Plus",
+      "size_code": "2XL",
+      "height_cm": 165.48,
+      "bust_cm": 128.555,
+      "underbust_cm": 97.26,
+      "waist_cm": 87.324,
+      "high_hip_cm": 104.459,
+      "low_hip_cm": 116.656,
+      "waist_anny_cm": 87.324
+    }
+  ]
+}

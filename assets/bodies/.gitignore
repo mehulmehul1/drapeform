@@ -1,0 +1,4 @@
+﻿# Generated body binaries are reproducible via packages/factory-python/scripts/export_anny_bodies.py
+# Keep manifest/girth/mlp tracked; ignore heavy per-body bins.
+anny-female-who-v1/bodies/*.mesh.bin
+anny-female-who-v1/bodies/*.bvh.bin

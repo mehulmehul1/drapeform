@@ -41,6 +41,10 @@ vendor/
 !assets/catalog-built/.gitkeep
 !assets/catalog-built/**/*.bin
 !assets/bodies/.gitkeep
+# Body-pack manifest + deterministic Tier-1 MLP placeholder are tracked; heavy
+# per-body mesh/bvh bins are reproducible via export_anny_bodies.py (see
+# assets/bodies/.gitignore).
+!assets/bodies/*/tier1_measurement_mlp.fp16.bin
 
 # Printful raw template bundle (44.69 MB: 8 PSDs + 3 PDFs + 12 duplicate PNGs).
 # It stays on local disk for Track A only; git tracks the sha256 manifest at
