@@ -1,0 +1,9 @@
+{
+  "name": "@drapeform/shopify-e2e",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "../../packages/shopify-app/node_modules/.bin/vitest run"
+  }
+}

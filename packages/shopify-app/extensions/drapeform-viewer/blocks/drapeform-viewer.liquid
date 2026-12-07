@@ -1,0 +1,152 @@
+{% liquid
+  assign viewer_payload = product.metafields.drapeform.viewer_payload.value
+  assign poster_url = viewer_payload.poster_webp_url | default: 'drapeform-poster-fallback.svg' | asset_url
+  if viewer_payload.poster_webp_url != blank
+    assign poster_url = viewer_payload.poster_webp_url
+  endif
+  assign engine_url = viewer_payload.engine_bundle_url | default: '/apps/drapeform/engine/drapeform-engine.js'
+  assign manifest_url = viewer_payload.dfg_manifest_url | default: ''
+  assign garment_id = viewer_payload.garment_id | default: 'printful-high-waisted-bikini'
+  assign default_fabric = viewer_payload.fabric.active_preset | default: block.settings.default_fabric
+  assign default_fixture = viewer_payload.fixtures.default_mode | default: block.settings.default_fixture
+  assign default_body_slot = viewer_payload.body_slots.default_slot | default: block.settings.default_body_slot
+%}
+
+{{ 'drapeform-viewer.css' | asset_url | stylesheet_tag }}
+
+<section
+  class="drapeform-block"
+  data-drapeform-root
+  data-garment-id="{{ garment_id | escape }}"
+  data-engine-url="{{ engine_url | escape }}"
+  data-manifest-url="{{ manifest_url | escape }}"
+  data-poster-url="{{ poster_url | escape }}"
+  {{ block.shopify_attributes }}
+>
+  <div class="drapeform-stage" data-drapeform-stage>
+    <img
+      class="drapeform-poster"
+      data-drapeform-poster
+      src="{{ poster_url | escape }}"
+      alt="{{ 'drapeform_viewer.poster_alt' | t }}"
+      width="640"
+      height="800"
+      loading="eager"
+      decoding="async"
+    />
+    <button
+      type="button"
+      class="drapeform-launch-btn"
+      data-drapeform-launch
+    >
+      {{ block.settings.cta_label | default: 'View in 3D / Fit on Body' }}
+    </button>
+    <div class="drapeform-canvas-host" data-drapeform-canvas-host hidden></div>
+  </div>
+
+  {% if block.settings.show_controls %}
+    <div class="drapeform-controls" data-drapeform-controls>
+      <label class="drapeform-control">
+        <span>{{ 'drapeform_viewer.fabric_label' | t }}</span>
+        <select data-drapeform-fabric aria-label="{{ 'drapeform_viewer.fabric_label' | t }}">
+          <option value="eu_rpet_230" {% if default_fabric == 'eu_rpet_230' %}selected{% endif %}>EU rPET 230 GSM</option>
+          <option value="us_poly_290" {% if default_fabric == 'us_poly_290' %}selected{% endif %}>US Poly 290 GSM</option>
+        </select>
+      </label>
+
+      <label class="drapeform-control">
+        <span>{{ 'drapeform_viewer.fixture_label' | t }}</span>
+        <select data-drapeform-fixture aria-label="{{ 'drapeform_viewer.fixture_label' | t }}">
+          <option value="ghost_mannequin" {% if default_fixture == 'ghost_mannequin' %}selected{% endif %}>Ghost Mannequin</option>
+          <option value="anny_body" {% if default_fixture == 'anny_body' %}selected{% endif %}>ANNY Body Fit</option>
+          <option value="clothesline" {% if default_fixture == 'clothesline' %}selected{% endif %}>Clothesline</option>
+          <option value="brass_hanger" {% if default_fixture == 'brass_hanger' %}selected{% endif %}>Brass Hanger</option>
+        </select>
+      </label>
+
+      <label class="drapeform-control">
+        <span>{{ 'drapeform_viewer.body_slot_label' | t }}</span>
+        <select data-drapeform-body-slot aria-label="{{ 'drapeform_viewer.body_slot_label' | t }}">
+          <option value="xs_petite" {% if default_body_slot == 'xs_petite' %}selected{% endif %}>XS Petite</option>
+          <option value="s_athletic" {% if default_body_slot == 's_athletic' %}selected{% endif %}>S Athletic</option>
+          <option value="m_balanced" {% if default_body_slot == 'm_balanced' %}selected{% endif %}>M Balanced</option>
+          <option value="l_hourglass" {% if default_body_slot == 'l_hourglass' %}selected{% endif %}>L Hourglass</option>
+          <option value="xl_curvy" {% if default_body_slot == 'xl_curvy' %}selected{% endif %}>XL Curvy</option>
+          <option value="2xl_plus" {% if default_body_slot == '2xl_plus' %}selected{% endif %}>2XL Plus</option>
+          <option value="3xl_curvy" {% if default_body_slot == '3xl_curvy' %}selected{% endif %}>3XL Curvy</option>
+        </select>
+      </label>
+    </div>
+  {% endif %}
+
+  <div class="drapeform-status" data-drapeform-status>Static poster ready</div>
+
+  {% if viewer_payload != blank %}
+    <script type="application/json" data-drapeform-payload>{{ viewer_payload | json }}</script>
+  {% else %}
+    <script type="application/json" data-drapeform-payload>{"garment_id":"{{ garment_id | escape }}","engine_bundle_url":"{{ engine_url | escape }}"}</script>
+  {% endif %}
+</section>
+
+<script src="{{ 'drapeform-loader.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "t:drapeform_viewer.name",
+  "target": "section",
+  "enabled_on": {
+    "templates": ["product"]
+  },
+  "settings": [
+    {
+      "type": "text",
+      "id": "cta_label",
+      "label": "Launch button label",
+      "default": "View in 3D / Fit on Body"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_controls",
+      "label": "Show fabric, fixture, and body controls",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "default_fabric",
+      "label": "Default fabric preset",
+      "default": "eu_rpet_230",
+      "options": [
+        { "value": "eu_rpet_230", "label": "EU rPET 230 GSM" },
+        { "value": "us_poly_290", "label": "US Poly 290 GSM" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "default_fixture",
+      "label": "Default fixture mode",
+      "default": "ghost_mannequin",
+      "options": [
+        { "value": "ghost_mannequin", "label": "Ghost Mannequin" },
+        { "value": "anny_body", "label": "ANNY Body Fit" },
+        { "value": "clothesline", "label": "Clothesline" },
+        { "value": "brass_hanger", "label": "Brass Hanger" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "default_body_slot",
+      "label": "Default body slot",
+      "default": "m_balanced",
+      "options": [
+        { "value": "xs_petite", "label": "XS Petite" },
+        { "value": "s_athletic", "label": "S Athletic" },
+        { "value": "m_balanced", "label": "M Balanced" },
+        { "value": "l_hourglass", "label": "L Hourglass" },
+        { "value": "xl_curvy", "label": "XL Curvy" },
+        { "value": "2xl_plus", "label": "2XL Plus" },
+        { "value": "3xl_curvy", "label": "3XL Curvy" }
+      ]
+    }
+  ]
+}
+{% endschema %}

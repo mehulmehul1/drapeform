@@ -1,0 +1,7 @@
+name = "Drapeform Web"
+roles = ["frontend", "backend"]
+webhooks_path = "/webhooks"
+
+[commands]
+dev = "pnpm dev"
+build = "pnpm build"

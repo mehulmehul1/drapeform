@@ -1,0 +1,70 @@
+# Drapeform Internal — Custom Distribution Target (Mehul's Live Store)
+# Link to a Dev Dashboard custom app before running `shopify app deploy`:
+#   shopify app config link --config internal
+#
+# Static Outbound IP Egress Requirements:
+#   Production deployments MUST route outbound HTTP traffic (Shopify Admin GraphQL 2026-01,
+#   Printful v2 / OAuth, Printify v1) through a static NAT gateway / fixed egress IP pool
+#   (configured via DRAPEFORM_STATIC_EGRESS_IPS) so merchant firewall & POD webhook allowlists
+#   can pin stable IPv4 CIDR blocks.
+
+client_id = "00000000000000000000000000000001"
+name = "Drapeform Internal"
+handle = "drapeform-internal"
+application_url = "https://internal.drapeform.app"
+embedded = true
+extension_directories = ["extensions/*"]
+web_directories = ["."]
+
+# Explicit CSP & CDN/3D asset origin allowlist (ARCHITECTURE.md §7)
+allowed_sources = [
+  "https://cdn.drapeform.app",
+  "https://assets.drapeform.app",
+  "https://files.cdn.printful.com",
+  "https://images-api.printify.com",
+  "https://cdn.shopify.com",
+]
+
+[build]
+automatically_update_urls_on_dev = true
+include_config_on_deploy = true
+
+[access.admin]
+direct_api_mode = "offline"
+embedded_app_direct_api_access = true
+
+[access_scopes]
+scopes = "read_products,write_products,read_themes,read_files,write_files"
+
+[auth]
+redirect_urls = [
+  "https://internal.drapeform.app/auth/callback",
+  "https://internal.drapeform.app/auth/shopify/callback",
+]
+
+[webhooks]
+api_version = "2026-01"
+
+  [[webhooks.subscriptions]]
+  topics = ["app/uninstalled", "products/update"]
+  uri = "/webhooks/app"
+
+  [[webhooks.subscriptions]]
+  compliance_topics = ["customers/data_request"]
+  uri = "/webhooks/customers/data_request"
+
+  [[webhooks.subscriptions]]
+  compliance_topics = ["customers/redact"]
+  uri = "/webhooks/customers/redact"
+
+  [[webhooks.subscriptions]]
+  compliance_topics = ["shop/redact"]
+  uri = "/webhooks/shop/redact"
+
+[app_proxy]
+url = "https://internal.drapeform.app/proxy"
+subpath = "drapeform"
+prefix = "apps"
+
+[pos]
+embedded = false

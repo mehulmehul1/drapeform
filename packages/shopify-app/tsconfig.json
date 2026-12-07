@@ -1,12 +1,18 @@
 {
   "extends": "../../tsconfig.base.json",
   "compilerOptions": {
-    "rootDir": "src",
+    "rootDir": ".",
     "outDir": "dist",
-    "composite": true
+    "jsx": "react-jsx",
+    "composite": true,
+    "baseUrl": ".",
+    "paths": {
+      "~/*": ["./app/*"]
+    }
   },
   "references": [
     { "path": "../schema" }
   ],
-  "include": ["src/**/*.ts"]
+  "include": ["src/**/*.ts", "app/**/*.ts", "app/**/*.tsx"],
+  "exclude": ["src/**/*.test.ts", "dist", "node_modules"]
 }

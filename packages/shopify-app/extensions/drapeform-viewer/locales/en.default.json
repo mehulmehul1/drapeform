@@ -1,0 +1,11 @@
+{
+  "drapeform_viewer": {
+    "name": "Drapeform 3D Garment Viewer",
+    "launch_button": "View in 3D / Fit on Body",
+    "loading": "Loading WebGPU cloth studio…",
+    "fabric_label": "Fabric",
+    "fixture_label": "Display Mode",
+    "body_slot_label": "Body Profile",
+    "poster_alt": "Interactive 3D garment drape preview"
+  }
+}
