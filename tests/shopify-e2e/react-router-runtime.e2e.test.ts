@@ -62,6 +62,12 @@ describe("React Router production runtime", () => {
       const html = await response!.text();
       expect(html).toContain("Drapeform Merchant Sign-In");
       expect(html).toContain("entry.client");
+
+      const rootRes = await fetch(`http://127.0.0.1:${port}/?shop=test.myshopify.com`, {
+        redirect: "manual",
+      });
+      expect(rootRes.status).toBe(302);
+      expect(rootRes.headers.get("location")).toBe("/app?shop=test.myshopify.com");
     } finally {
       child.kill("SIGTERM");
       await waitForProcessExit(child);
