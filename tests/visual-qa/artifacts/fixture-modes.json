@@ -1,0 +1,26 @@
+[
+  {
+    "fixture": "ghost_mannequin",
+    "variance": 2298.8388863677824,
+    "mean": 36.594836805555595,
+    "uniqueColors": 8
+  },
+  {
+    "fixture": "anny_body",
+    "variance": 2294.9699772701642,
+    "mean": 36.563083333333374,
+    "uniqueColors": 8
+  },
+  {
+    "fixture": "clothesline",
+    "variance": 2280.262875961745,
+    "mean": 36.44252777777782,
+    "uniqueColors": 8
+  },
+  {
+    "fixture": "brass_hanger",
+    "variance": 2196.5951062346853,
+    "mean": 35.76117361111115,
+    "uniqueColors": 8
+  }
+]

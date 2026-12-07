@@ -1,0 +1,10 @@
+{
+  "backend": "webgpu",
+  "solver": "running",
+  "solverFrame": "1",
+  "solverMaxDelta": "2.35266984e-4",
+  "solverIterations": 1,
+  "variance": 2298.8388863677824,
+  "mean": 36.594836805555595,
+  "uniqueColors": 8
+}

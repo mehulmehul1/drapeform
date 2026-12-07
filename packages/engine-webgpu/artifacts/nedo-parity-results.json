@@ -1,0 +1,48 @@
+{
+  "tests/physics-bench/nedo-parity-fixture.json:fp32": {
+    "energy_total": 2.38229713733773e-8,
+    "energy_gradient": 0.0000019073486328125,
+    "features": 4.76837158203125e-7,
+    "direction": 0.000002205371856689453,
+    "scale_controller": 2.0497157304788516e-9,
+    "update_delta": 5.893525667488575e-10,
+    "next_last_gradient": 0.0000019073486328125,
+    "next_last_update": 5.893525667488575e-10,
+    "next_log_scale": 1.2788031433785818e-7
+  },
+  "tests/physics-bench/nedo-stitch-contact-fixture.json:fp32": {
+    "energy_total": 1.2710717464670118e-8,
+    "energy_gradient": 3.5762786865234375e-7,
+    "features": 3.8743019104003906e-7,
+    "direction": 0.000004649162292480469,
+    "scale_controller": 3.868635121140329e-7,
+    "update_delta": 1.1641532182693481e-9,
+    "next_last_gradient": 3.5762786865234375e-7,
+    "next_last_update": 1.1641532182693481e-9,
+    "next_log_scale": 3.9555597020068944e-7
+  },
+  "tests/physics-bench/nedo-parity-fixture.json:fp16": {
+    "energy_total": 2.38229713733773e-8,
+    "energy_gradient": 0.0000019073486328125,
+    "features": 4.76837158203125e-7,
+    "direction": 0.005243532359600067,
+    "scale_controller": 2.0872783501602044e-9,
+    "update_delta": 0.0000014253382687456906,
+    "next_last_gradient": 0.0000019073486328125,
+    "next_last_update": 0.0000014253382687456906,
+    "next_log_scale": 1.2788004255526175e-7,
+    "direction_note": "fp16 wire quantization diagnostic; strict fixture parity uses fp32 reference weights"
+  },
+  "tests/physics-bench/nedo-stitch-contact-fixture.json:fp16": {
+    "energy_total": 1.2710717464670118e-8,
+    "energy_gradient": 3.5762786865234375e-7,
+    "features": 3.8743019104003906e-7,
+    "direction": 0.004373610019683838,
+    "scale_controller": 0.0011046451589324935,
+    "update_delta": 0.000001205204171128571,
+    "next_last_gradient": 3.5762786865234375e-7,
+    "next_last_update": 0.000001205204171128571,
+    "next_log_scale": 0.0011046364664739627,
+    "direction_note": "fp16 wire quantization diagnostic; strict fixture parity uses fp32 reference weights"
+  }
+}

@@ -137,6 +137,7 @@ export function buildViewerPayloadFromEntry(options: {
     garment_id: garmentId,
     dfg_manifest_url: `${baseUrl}/assets/${garmentId}/manifest.json`,
     mesh_bin_url: `${baseUrl}/assets/${garmentId}/${manifest.buffers.mesh_bin_uri}`,
+    weights_fp16_url: `${baseUrl}/weights/${manifest.nedo.weights_ref.split("/").pop()}`,
     poster_webp_url: `${baseUrl}/assets/${garmentId}/${manifest.fallback_cache.poster_webp_uri}`,
     engine_bundle_url: `${baseUrl}/engine/drapeform-engine.js`,
     pod: {

@@ -42,6 +42,7 @@ export interface DrapeformViewerPayload {
   garment_id: string;
   dfg_manifest_url: string;
   mesh_bin_url: string;
+  weights_fp16_url: string;
   poster_webp_url: string;
   engine_bundle_url: string;
   pod: {

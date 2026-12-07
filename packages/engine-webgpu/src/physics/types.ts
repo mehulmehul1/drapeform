@@ -172,7 +172,7 @@ export const DEFAULT_PHYSICS_CONFIG: PhysicsConfig = {
   bodyContactStiffness: 1000.0,
   clothContactRadius: 0.002,
   clothContactStiffness: 1000.0,
-  frictionEps: 0.01,
+  frictionEps: (1 / 300) * 0.01,
 };
 
 export const DEFAULT_SOLVER_CONFIG: SolverConfig = {
