@@ -23,7 +23,11 @@ import {
   isSessionExpiringSoon,
   refreshExpiringOfflineSession,
 } from "../shopify/session-storage.js";
-import { hasOAuthStateCapacity, pruneOAuthStates } from "../shopify/oauth.js";
+import {
+  computeShopifyOAuthHmac,
+  createOAuthState,
+  validateOAuthCallback,
+} from "../shopify/oauth.js";
 import {
   computeShopifyWebhookHmac,
   handleShopifyWebhook,
@@ -219,23 +223,49 @@ describe("Shopify 2026 Compliance & Dual-Distribution Config", () => {
     expect(statSync(path).mode & 0o777).toBe(0o600);
   });
 
-  it("expires abandoned OAuth state nonces without evicting fresh states", () => {
-    const states = new Map<string, { shop: string; createdAtMs: number }>();
+  it("uses signed expiring OAuth state nonces without shared memory", () => {
+    const secret = "oauth-state-unit-secret";
+    const shop = "stateless-oauth.myshopify.com";
     const nowMs = Date.UTC(2026, 11, 7, 8, 30, 0);
-    states.set("expired", { shop: "a.myshopify.com", createdAtMs: nowMs - 601_000 });
-    states.set("fresh", { shop: "a.myshopify.com", createdAtMs: nowMs - 1_000 });
-    pruneOAuthStates(states, nowMs);
-    expect(states.has("expired")).toBe(false);
-    expect(states.has("fresh")).toBe(true);
+    const { state } = createOAuthState(shop, secret, nowMs);
+    expect(state).toMatch(/^v1\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+$/);
 
-    states.delete("fresh");
-    for (let i = 0; i < 1000; i++) {
-      states.set(`s${i}`, { shop: "a.myshopify.com", createdAtMs: nowMs });
-    }
-    pruneOAuthStates(states, nowMs);
-    expect(states.size).toBe(1000);
-    expect(states.has("s0")).toBe(true);
-    expect(hasOAuthStateCapacity(states)).toBe(false);
+    const params = new URLSearchParams({
+      code: "unit-code",
+      shop,
+      state,
+      timestamp: Math.floor(nowMs / 1000).toString(),
+    });
+    params.set("hmac", computeShopifyOAuthHmac(params, secret));
+    expect(validateOAuthCallback({ searchParams: params, apiSecret: secret, nowMs })).toMatchObject({
+      shop,
+      code: "unit-code",
+      state,
+    });
+
+    const wrongSecretState = createOAuthState(shop, "wrong-secret", nowMs).state;
+    const tamperedParams = new URLSearchParams({
+      code: "unit-code",
+      shop,
+      state: wrongSecretState,
+      timestamp: Math.floor(nowMs / 1000).toString(),
+    });
+    tamperedParams.set("hmac", computeShopifyOAuthHmac(tamperedParams, secret));
+    expect(() =>
+      validateOAuthCallback({ searchParams: tamperedParams, apiSecret: secret, nowMs }),
+    ).toThrow(/state is invalid/);
+
+    const expiredMs = nowMs + 601_000;
+    const expiredParams = new URLSearchParams({
+      code: "unit-code",
+      shop,
+      state,
+      timestamp: Math.floor(expiredMs / 1000).toString(),
+    });
+    expiredParams.set("hmac", computeShopifyOAuthHmac(expiredParams, secret));
+    expect(() =>
+      validateOAuthCallback({ searchParams: expiredParams, apiSecret: secret, nowMs: expiredMs }),
+    ).toThrow(/expired/);
   });
 
   it("enforces raw-body HMAC-SHA256 on GDPR webhooks and purges shop data on shop/redact", async () => {

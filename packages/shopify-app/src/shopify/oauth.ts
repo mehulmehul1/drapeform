@@ -11,11 +11,6 @@ export interface ShopifyOAuthConfig {
   fetchImpl?: typeof fetch;
 }
 
-export interface OAuthStateRecord {
-  shop: string;
-  createdAtMs: number;
-}
-
 const SHOP_DOMAIN_RE = /^[a-z0-9][a-z0-9-]*\.myshopify\.com$/i;
 
 export function assertValidShopDomain(shop: string): string {
@@ -26,30 +21,70 @@ export function assertValidShopDomain(shop: string): string {
   return normalized;
 }
 
-export function pruneOAuthStates(
-  pendingStates: Map<string, OAuthStateRecord>,
-  nowMs = Date.now(),
-  stateTtlMs = 10 * 60 * 1000,
-): void {
-  for (const [state, record] of pendingStates.entries()) {
-    if (nowMs - record.createdAtMs > stateTtlMs) {
-      pendingStates.delete(state);
-    }
+export interface OAuthStateRecord {
+  shop: string;
+  createdAtMs: number;
+  nonce: string;
+}
+
+function base64UrlEncode(input: Buffer | string): string {
+  return Buffer.from(input).toString("base64url");
+}
+
+function signOAuthStatePayload(payload: string, apiSecret: string): string {
+  return createHmac("sha256", apiSecret).update(payload).digest("base64url");
+}
+
+function encodeOAuthState(record: OAuthStateRecord, apiSecret: string): string {
+  const payload = base64UrlEncode(JSON.stringify(record));
+  return `v1.${payload}.${signOAuthStatePayload(payload, apiSecret)}`;
+}
+
+function decodeOAuthState(state: string, apiSecret: string): OAuthStateRecord {
+  const parts = state.split(".");
+  if (parts.length !== 3 || parts[0] !== "v1") {
+    throw new Error("OAuth state has an invalid format");
   }
-}
-
-export function hasOAuthStateCapacity(
-  pendingStates: Map<string, OAuthStateRecord>,
-  maxEntries = 1000,
-): boolean {
-  return pendingStates.size < maxEntries;
-}
-
-export function createOAuthState(shop: string): { state: string; record: OAuthStateRecord } {
+  const [, payload, signature] = parts;
+  const expected = signOAuthStatePayload(payload!, apiSecret);
+  const actualBuf = Buffer.from(signature ?? "", "utf8");
+  const expectedBuf = Buffer.from(expected, "utf8");
+  if (actualBuf.length !== expectedBuf.length || !timingSafeEqual(actualBuf, expectedBuf)) {
+    throw new Error("OAuth state signature validation failed");
+  }
+  let parsed: Partial<OAuthStateRecord>;
+  try {
+    parsed = JSON.parse(Buffer.from(payload!, "base64url").toString("utf8")) as Partial<OAuthStateRecord>;
+  } catch {
+    throw new Error("OAuth state payload is not valid JSON");
+  }
+  if (
+    typeof parsed.shop !== "string" ||
+    typeof parsed.createdAtMs !== "number" ||
+    !Number.isInteger(parsed.createdAtMs) ||
+    typeof parsed.nonce !== "string" ||
+    !/^[a-f0-9]{48}$/.test(parsed.nonce)
+  ) {
+    throw new Error("OAuth state payload is malformed");
+  }
   return {
-    state: randomBytes(24).toString("hex"),
-    record: { shop: assertValidShopDomain(shop), createdAtMs: Date.now() },
+    shop: assertValidShopDomain(parsed.shop),
+    createdAtMs: parsed.createdAtMs,
+    nonce: parsed.nonce,
   };
+}
+
+export function createOAuthState(
+  shop: string,
+  apiSecret: string,
+  nowMs = Date.now(),
+): { state: string; record: OAuthStateRecord } {
+  const record = {
+    shop: assertValidShopDomain(shop),
+    createdAtMs: nowMs,
+    nonce: randomBytes(24).toString("hex"),
+  };
+  return { state: encodeOAuthState(record, apiSecret), record };
 }
 
 export function buildShopifyOAuthAuthorizeUrl(
@@ -104,11 +139,10 @@ export function verifyShopifyOAuthHmac(
 export function validateOAuthCallback(params: {
   searchParams: URLSearchParams;
   apiSecret: string;
-  pendingStates: Map<string, OAuthStateRecord>;
   nowMs?: number;
   stateTtlMs?: number;
 }): { shop: string; code: string; state: string } {
-  const { searchParams, apiSecret, pendingStates } = params;
+  const { searchParams, apiSecret } = params;
   const nowMs = params.nowMs ?? Date.now();
   const stateTtlMs = params.stateTtlMs ?? 10 * 60 * 1000;
   const shopRaw = searchParams.get("shop") ?? "";
@@ -126,11 +160,15 @@ export function validateOAuthCallback(params: {
     throw new Error("OAuth callback HMAC validation failed");
   }
 
-  const pending = pendingStates.get(state);
-  if (!pending || pending.shop !== shop || nowMs - pending.createdAtMs > stateTtlMs) {
-    throw new Error("OAuth callback state is unknown, expired, or shop-mismatched");
+  let stateRecord: OAuthStateRecord;
+  try {
+    stateRecord = decodeOAuthState(state, apiSecret);
+  } catch (error) {
+    throw new Error(`OAuth callback state is invalid: ${error instanceof Error ? error.message : String(error)}`);
   }
-  pendingStates.delete(state);
+  if (stateRecord.shop !== shop || nowMs - stateRecord.createdAtMs > stateTtlMs || stateRecord.createdAtMs > nowMs + 30_000) {
+    throw new Error("OAuth callback state is expired or shop-mismatched");
+  }
   return { shop, code, state };
 }
 

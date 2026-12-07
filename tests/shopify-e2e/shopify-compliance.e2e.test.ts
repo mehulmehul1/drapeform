@@ -273,7 +273,7 @@ describe("Shopify E2E — Compliance, POD Sync <1s & GDPR Webhooks", () => {
         "https://internal.drapeform.app/auth/callback",
       );
       const state = authorizeUrl.searchParams.get("state") ?? "";
-      expect(state).toMatch(/^[a-f0-9]{48}$/);
+      expect(state).toMatch(/^v1\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+$/);
 
       const callbackParams = new URLSearchParams({
         code: "mocked-oauth-code",
