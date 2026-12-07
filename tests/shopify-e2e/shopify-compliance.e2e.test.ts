@@ -208,6 +208,21 @@ describe("Shopify E2E — Compliance, POD Sync <1s & GDPR Webhooks", () => {
   });
 
 
+  it("returns 404 for directory-shaped static asset paths without interrupting the server", async () => {
+    const app = await startDrapeformServer({
+      distribution: "internal",
+      webhookSecret: "e2e-secret-2026",
+    });
+    try {
+      const directoryRes = await fetch(`${app.url}/apps/drapeform/weights/`);
+      expect(directoryRes.status).toBe(404);
+      const healthRes = await fetch(`${app.url}/health`);
+      expect(healthRes.status).toBe(200);
+    } finally {
+      await app.close();
+    }
+  });
+
   it("completes the OAuth install flow with a mocked Shopify token exchange and stores an expiring offline session", async () => {
     const secret = "oauth-e2e-secret-2026";
     const priorSecret = process.env.SHOPIFY_API_SECRET;

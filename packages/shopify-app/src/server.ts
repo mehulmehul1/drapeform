@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from "node:fs";
+import { readFileSync, statSync } from "node:fs";
 import { createServer, type IncomingMessage, type Server, type ServerResponse } from "node:http";
 import { extname, normalize, resolve } from "node:path";
 import type { FabricPresetId, PodProvider } from "@drapeform/schema";
@@ -74,6 +74,14 @@ function readRawBody(req: IncomingMessage): Promise<Buffer> {
     req.on("end", () => resolveBody(Buffer.concat(chunks)));
     req.on("error", rejectBody);
   });
+}
+
+function isRegularFile(path: string): boolean {
+  try {
+    return statSync(path).isFile();
+  } catch {
+    return false;
+  }
 }
 
 function sendJson(
@@ -536,7 +544,7 @@ export async function startDrapeformServer(
             workspaceRoot,
             "packages/engine-webgpu/dist/browser.js",
           );
-          if (existsSync(bundledEnginePath)) {
+          if (isRegularFile(bundledEnginePath)) {
             res.writeHead(200, {
               "Content-Type": "application/javascript; charset=utf-8",
               "Cache-Control": "public, max-age=300",
@@ -572,7 +580,7 @@ export async function startDrapeformServer(
           const filePath = resolve(extensionRoot, "assets", rel);
           if (
             filePath.startsWith(resolve(extensionRoot, "assets")) &&
-            existsSync(filePath)
+            isRegularFile(filePath)
           ) {
             const mime =
               MIME_TYPES[extname(filePath)] ?? "application/octet-stream";
@@ -588,7 +596,7 @@ export async function startDrapeformServer(
             "",
           );
           const filePath = resolve(weightsRoot, rel);
-          if (filePath.startsWith(weightsRoot) && existsSync(filePath)) {
+          if (filePath.startsWith(weightsRoot) && isRegularFile(filePath)) {
             const mime =
               MIME_TYPES[extname(filePath)] ?? "application/octet-stream";
             res.writeHead(200, { "Content-Type": mime });
@@ -603,7 +611,7 @@ export async function startDrapeformServer(
             "",
           );
           const filePath = resolve(catalogBuiltRoot, rel);
-          if (filePath.startsWith(catalogBuiltRoot) && existsSync(filePath)) {
+          if (filePath.startsWith(catalogBuiltRoot) && isRegularFile(filePath)) {
             const mime =
               MIME_TYPES[extname(filePath)] ?? "application/octet-stream";
             res.writeHead(200, { "Content-Type": mime });
