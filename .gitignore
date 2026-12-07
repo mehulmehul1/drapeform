@@ -34,6 +34,10 @@ vendor/
 *.safetensors
 *.onnx
 *.bin
+# Track A weight export (NeDO checkpoint -> flat binaries, ~680 KB) is a
+# committed deliverable: Track B's WGSL solver loads it and the parity fixture
+# compares against it.
+!assets/weights/*.bin
 !assets/catalog-built/.gitkeep
 !assets/bodies/.gitkeep
 
