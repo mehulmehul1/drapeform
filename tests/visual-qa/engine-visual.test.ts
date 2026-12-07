@@ -132,7 +132,7 @@ describe("Track B visual QA — lazy engine, WebGPU, WebGL2 fallback, studio fix
       initial_engine_js_bytes: 0,
       initial_engine_request_count: 0,
       post_click_engine_request_count: engineRequests.length,
-      engine_url: engineRequests[0] ?? null,
+      engine_url_path: engineRequests[0] ? new URL(engineRequests[0]).pathname : null,
     };
     writeFileSync(resolve(ARTIFACT_DIR, "lazy-load-network.json"), JSON.stringify(report, null, 2));
     await page.close();
