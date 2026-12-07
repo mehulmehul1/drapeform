@@ -26,6 +26,7 @@ import {
   buildShopifyOAuthAuthorizeUrl,
   createOAuthState,
   exchangeOAuthCodeForOfflineSession,
+  hasOAuthStateCapacity,
   pruneOAuthStates,
   validateOAuthCallback,
   type OAuthStateRecord,
@@ -325,8 +326,15 @@ export async function startDrapeformServer(
       if (method === "GET" && pathname === "/auth/install") {
         try {
           const shop = requestUrl.searchParams.get("shop") ?? "";
-          const { state, record } = createOAuthState(shop);
           pruneOAuthStates(pendingOAuthStates);
+          if (!hasOAuthStateCapacity(pendingOAuthStates)) {
+            sendJson(res, 429, {
+              ok: false,
+              error: "Too many pending OAuth installs; retry after states expire",
+            });
+            return;
+          }
+          const { state, record } = createOAuthState(shop);
           pendingOAuthStates.set(state, record);
           const apiSecret = process.env.SHOPIFY_API_SECRET ?? "drapeform-dev-placeholder-secret";
           const authorizeUrl = buildShopifyOAuthAuthorizeUrl(

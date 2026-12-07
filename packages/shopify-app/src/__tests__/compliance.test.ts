@@ -23,7 +23,7 @@ import {
   isSessionExpiringSoon,
   refreshExpiringOfflineSession,
 } from "../shopify/session-storage.js";
-import { pruneOAuthStates } from "../shopify/oauth.js";
+import { hasOAuthStateCapacity, pruneOAuthStates } from "../shopify/oauth.js";
 import {
   computeShopifyWebhookHmac,
   handleShopifyWebhook,
@@ -219,7 +219,7 @@ describe("Shopify 2026 Compliance & Dual-Distribution Config", () => {
     expect(statSync(path).mode & 0o777).toBe(0o600);
   });
 
-  it("bounds and expires abandoned OAuth state nonces", () => {
+  it("expires abandoned OAuth state nonces without evicting fresh states", () => {
     const states = new Map<string, { shop: string; createdAtMs: number }>();
     const nowMs = Date.UTC(2026, 11, 7, 8, 30, 0);
     states.set("expired", { shop: "a.myshopify.com", createdAtMs: nowMs - 601_000 });
@@ -228,11 +228,14 @@ describe("Shopify 2026 Compliance & Dual-Distribution Config", () => {
     expect(states.has("expired")).toBe(false);
     expect(states.has("fresh")).toBe(true);
 
-    for (let i = 0; i < 1001; i++) {
+    states.delete("fresh");
+    for (let i = 0; i < 1000; i++) {
       states.set(`s${i}`, { shop: "a.myshopify.com", createdAtMs: nowMs });
     }
     pruneOAuthStates(states, nowMs);
-    expect(states.size).toBeLessThan(1000);
+    expect(states.size).toBe(1000);
+    expect(states.has("s0")).toBe(true);
+    expect(hasOAuthStateCapacity(states)).toBe(false);
   });
 
   it("enforces raw-body HMAC-SHA256 on GDPR webhooks and purges shop data on shop/redact", async () => {
