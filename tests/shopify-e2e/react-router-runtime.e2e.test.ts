@@ -68,6 +68,19 @@ describe("React Router production runtime", () => {
       });
       expect(rootRes.status).toBe(302);
       expect(rootRes.headers.get("location")).toBe("/app?shop=test.myshopify.com");
+
+      const engineRes = await fetch(`http://127.0.0.1:${port}/proxy/engine/drapeform-engine.js`);
+      expect(engineRes.status).toBe(200);
+      expect(engineRes.headers.get("content-type")).toContain("application/javascript");
+      expect((await engineRes.text()).length).toBeGreaterThan(100_000);
+
+      const weightsRes = await fetch(`http://127.0.0.1:${port}/proxy/weights/nedo-2026-12-05.fp16.bin`);
+      expect(weightsRes.status).toBe(200);
+      expect((await weightsRes.arrayBuffer()).byteLength).toBeGreaterThan(100_000);
+
+      const manifestRes = await fetch(`http://127.0.0.1:${port}/proxy/assets/printful-high-waisted-bikini/manifest.json`);
+      expect(manifestRes.status).toBe(200);
+      expect((await manifestRes.json() as { garment_id?: string }).garment_id).toBe("printful-high-waisted-bikini");
     } finally {
       child.kill("SIGTERM");
       await waitForProcessExit(child);
