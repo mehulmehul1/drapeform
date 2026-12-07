@@ -41,6 +41,14 @@ vendor/
 !assets/catalog-built/.gitkeep
 !assets/bodies/.gitkeep
 
+# Printful raw template bundle (44.69 MB: 8 PSDs + 3 PDFs + 12 duplicate PNGs).
+# It stays on local disk for Track A only; git tracks the sha256 manifest at
+# assets/templates-raw/printful-high-waisted-bikini/manifest.json instead.
+assets/templates-raw/**/*.psd
+assets/templates-raw/**/*.pdf
+assets/templates-raw/**/*.png
+!assets/templates-raw/**/manifest.json
+
 # OS & test artifacts
 .DS_Store
 Thumbs.db

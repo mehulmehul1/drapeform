@@ -1,0 +1,64 @@
+{
+  "schema": "drapeform.printful-template-manifest.v1",
+  "generator": "packages/factory-python/scripts/export_template_manifest.py",
+  "source": {
+    "vendor": "Printful",
+    "product": "AOP High-Waisted Bikini",
+    "bundle": "assets/templates-raw/printful-high-waisted-bikini/ (local only, gitignored)",
+    "canonical_set": "AOP_High_Waisted_bikini_set_guideline/"
+  },
+  "uv_space": {
+    "width_px": 3375,
+    "height_px": 2850,
+    "dpi": 150,
+    "note": "1:1 Printful print space; ARCHITECTURE.md \u00a72"
+  },
+  "panels": [
+    {
+      "panel_id": "top_front",
+      "path": "assets/templates-raw/printful-high-waisted-bikini/AOP_High_Waisted_bikini_set_guideline/Top/High_Waisted_Bikini_Top_Front_Template.png",
+      "width_px": 3375,
+      "height_px": 2850,
+      "dpi": 150,
+      "color_mode": "RGBA",
+      "bytes": 458674,
+      "sha256": "1f738deb9c312aa2b5605c77e6f5ac3b2beff4139316eb102b50718da8c32b7e"
+    },
+    {
+      "panel_id": "top_back",
+      "path": "assets/templates-raw/printful-high-waisted-bikini/AOP_High_Waisted_bikini_set_guideline/Top/High_Waisted_Bikini_Top_Back_Template.png",
+      "width_px": 3375,
+      "height_px": 2850,
+      "dpi": 150,
+      "color_mode": "RGBA",
+      "bytes": 274837,
+      "sha256": "51ffc9dde04ade1538c8737f0c30c8a73eb4b3edfa96f27e247c932d5530bffd"
+    },
+    {
+      "panel_id": "bottom_front",
+      "path": "assets/templates-raw/printful-high-waisted-bikini/AOP_High_Waisted_bikini_set_guideline/Bottom/High_Waisted_Bikini_Bottom_Front_Template.png",
+      "width_px": 3375,
+      "height_px": 2850,
+      "dpi": 150,
+      "color_mode": "RGBA",
+      "bytes": 412352,
+      "sha256": "ae8b70224d23953d0192534983f5ecf402cedf30a782dba793b4ca980e3fa640"
+    },
+    {
+      "panel_id": "bottom_back",
+      "path": "assets/templates-raw/printful-high-waisted-bikini/AOP_High_Waisted_bikini_set_guideline/Bottom/High_Waisted_Bikini_Bottom_Back_Template.png",
+      "width_px": 3375,
+      "height_px": 2850,
+      "dpi": 150,
+      "color_mode": "RGBA",
+      "bytes": 440570,
+      "sha256": "97ee1ed2a252c9a45774eb6b16d00867f47c0e748f5442d395288275a9b22e6e"
+    }
+  ],
+  "untracked_raw_globs": [
+    "*.psd",
+    "*.pdf",
+    "*.png"
+  ],
+  "why_untracked": "The bundle is 44.69 MB (97.6% of the repo) and almost entirely duplicated: 8 PSDs and 12 PNG copies repeat the same four panels, plus 3 PDF guidelines. Only the four canonical set-guideline PNGs are needed by the factory, and they are verified here by sha256."
+}
