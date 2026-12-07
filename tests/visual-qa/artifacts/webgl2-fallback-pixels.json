@@ -1,7 +1,7 @@
 {
   "backend": "webgl2-fallback",
   "forcedNavigatorGpuUndefined": true,
-  "variance": 2183.895591523812,
-  "mean": 36.193083333331806,
+  "variance": 2182.571161961828,
+  "mean": 36.184193287035434,
   "uniqueColors": 115
 }
