@@ -1,5 +1,5 @@
 import "@shopify/shopify-api/adapters/node";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { chmodSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 import {
   ApiVersion,
@@ -91,15 +91,16 @@ export class DrapeformSessionStorage {
 
   private flush(): void {
     if (!this.persistencePath) return;
-    mkdirSync(dirname(this.persistencePath), { recursive: true });
+    mkdirSync(dirname(this.persistencePath), { recursive: true, mode: 0o700 });
     const serialized: SerializedSession[] = Array.from(
       this.sessions.values(),
     ).map(serializeSession);
     writeFileSync(
       this.persistencePath,
       JSON.stringify(serialized, null, 2),
-      "utf8",
+      { encoding: "utf8", mode: 0o600 },
     );
+    chmodSync(this.persistencePath, 0o600);
   }
 }
 

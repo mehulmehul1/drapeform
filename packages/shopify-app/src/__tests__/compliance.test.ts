@@ -1,3 +1,6 @@
+import { mkdtempSync, statSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { Session } from "@shopify/shopify-api";
 import {
@@ -197,6 +200,24 @@ describe("Shopify 2026 Compliance & Dual-Distribution Config", () => {
     expect(usage.recorded).toBe(true);
   });
 
+
+
+  it("persists Shopify session tokens with owner-only file permissions", async () => {
+    const dir = mkdtempSync(join(tmpdir(), "drapeform-session-test-"));
+    const path = join(dir, "sessions.json");
+    const storage = new DrapeformSessionStorage(path);
+    await storage.storeSession(
+      new Session({
+        id: "offline_permissions-shop.myshopify.com",
+        shop: "permissions-shop.myshopify.com",
+        state: "s",
+        isOnline: false,
+        accessToken: "shpat_secret",
+        refreshToken: "shprt_secret",
+      }),
+    );
+    expect(statSync(path).mode & 0o777).toBe(0o600);
+  });
 
   it("bounds and expires abandoned OAuth state nonces", () => {
     const states = new Map<string, { shop: string; createdAtMs: number }>();
