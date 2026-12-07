@@ -157,6 +157,9 @@ describe("Track B visual QA — lazy engine, WebGPU, WebGL2 fallback, studio fix
     expect(Number(solverMaxDelta)).toBeGreaterThan(0);
     expect(pixels.variance).toBeGreaterThan(0);
     expect(pixels.uniqueColors).toBeGreaterThan(3);
+    const initialHost = page.locator("[data-drapeform-canvas-host]");
+    expect(await initialHost.getAttribute("data-material-density")).toBe("0.230");
+    expect(await initialHost.getAttribute("data-material-tri-ke")).toBe("220.000");
 
     const priorFrame = Number(solverFrame);
     await page.locator("[data-drapeform-fabric]").selectOption("us_poly_290");

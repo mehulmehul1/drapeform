@@ -125,7 +125,10 @@ function fixturePins(
 
 function physicsMaterialForFabric(geometry: ParsedDfgGeometry, fabric: string) {
   const preset = FABRIC_PRESETS[fabric as keyof typeof FABRIC_PRESETS];
-  const physics = preset?.physics ?? geometry.manifest.fabric.physics;
+  const physics =
+    fabric === geometry.manifest.fabric.preset_id || !preset
+      ? geometry.manifest.fabric.physics
+      : preset.physics;
   return {
     density: physics.density_kg_m2,
     triKe: physics.tri_ke,

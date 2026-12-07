@@ -1,26 +1,26 @@
 [
   {
     "fixture": "ghost_mannequin",
-    "variance": 2185.3447988630805,
-    "mean": 36.169252314813264,
-    "uniqueColors": 70
+    "variance": 2185.7281889889146,
+    "mean": 36.17132175925772,
+    "uniqueColors": 69
   },
   {
     "fixture": "anny_body",
-    "variance": 2190.3733682464963,
-    "mean": 36.19133680555398,
-    "uniqueColors": 62
+    "variance": 2158.9425344748583,
+    "mean": 35.89518055555412,
+    "uniqueColors": 55
   },
   {
     "fixture": "clothesline",
-    "variance": 2113.764504071389,
-    "mean": 35.46538657407274,
-    "uniqueColors": 51
+    "variance": 1967.3413859599866,
+    "mean": 34.19990509259136,
+    "uniqueColors": 43
   },
   {
     "fixture": "brass_hanger",
-    "variance": 2107.2235234846603,
-    "mean": 35.341784722220986,
-    "uniqueColors": 46
+    "variance": 1908.376946338899,
+    "mean": 33.668429398147005,
+    "uniqueColors": 37
   }
 ]
