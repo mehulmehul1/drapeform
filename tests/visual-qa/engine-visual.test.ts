@@ -157,6 +157,14 @@ describe("Track B visual QA — lazy engine, WebGPU, WebGL2 fallback, studio fix
     expect(Number(solverMaxDelta)).toBeGreaterThan(0);
     expect(pixels.variance).toBeGreaterThan(0);
     expect(pixels.uniqueColors).toBeGreaterThan(3);
+
+    const priorFrame = Number(solverFrame);
+    await page.locator("[data-drapeform-fabric]").selectOption("us_poly_290");
+    await waitSolverFrame(page, priorFrame + 1);
+    const host = page.locator("[data-drapeform-canvas-host]");
+    expect(await host.getAttribute("data-fabric")).toBe("us_poly_290");
+    expect(await host.getAttribute("data-material-density")).toBe("0.290");
+    expect(await host.getAttribute("data-material-tri-ke")).toBe("28.000");
     await page.close();
   });
 

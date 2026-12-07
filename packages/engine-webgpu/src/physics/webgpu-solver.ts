@@ -12,6 +12,7 @@ import { packWeightsFlat } from "./weights.js";
 import type {
   BodyCollider,
   NedoWeights,
+  PhysicsMaterial,
   SolverConfig,
   SolverDiagnostics,
 } from "./types.js";
@@ -263,6 +264,8 @@ export class WebGpuNedoSolver {
   private pinnedBuffer!: GPUBuffer;
   private pinTargetsBuffer!: GPUBuffer;
   private energyParamsBuffer!: GPUBuffer;
+  private massBuffer!: GPUBuffer;
+  private bendingWeightsBuffer!: GPUBuffer;
   private readonly bindings: Record<string, ComputeBinding> = {};
   private readonly iterations: number;
   private readonly useDat: boolean;
@@ -321,10 +324,12 @@ export class WebGpuNedoSolver {
     this.pinnedBuffer = pinned;
     this.pinTargetsBuffer = pinTargets;
     const mass = buf("mass", model.vertexMass);
+    this.massBuffer = mass;
     const faces = buf("faces", model.faces);
     const edges = buf("edges", model.edges);
     const hinges = buf("hinges", new Uint32Array(model.hinges.buffer.slice(0)));
     const bendingWeights = buf("bendingWeights", model.bendingWeight);
+    this.bendingWeightsBuffer = bendingWeights;
     const dmInverse = buf("dmInverse", model.dmInverse);
     const faceArea = buf("faceArea", model.faceArea);
     const stitchRows = buf("stitchRows", packStitchRows(model));
@@ -549,6 +554,53 @@ export class WebGpuNedoSolver {
     }
     this.device.queue.writeBuffer(this.pinnedBuffer, 0, pinned as Uint32Array<ArrayBuffer>);
     this.device.queue.writeBuffer(this.pinTargetsBuffer, 0, pinTargets as Float32Array<ArrayBuffer>);
+  }
+
+
+  setMaterial(material: PhysicsMaterial): void {
+    const values = [
+      material.density,
+      material.triKe,
+      material.triKa,
+      material.edgeKe,
+      material.friction,
+      material.clothFriction,
+    ];
+    if (!values.every((value) => Number.isFinite(value) && value >= 0)) {
+      throw new Error("material values must be finite non-negative numbers");
+    }
+    this.model.material = { ...material };
+    this.device.queue.writeBuffer(
+      this.energyParamsBuffer,
+      40,
+      new Float32Array([material.triKe, material.triKa + material.triKe]),
+    );
+    this.device.queue.writeBuffer(this.energyParamsBuffer, 60, new Float32Array([material.friction]));
+    this.device.queue.writeBuffer(this.energyParamsBuffer, 72, new Float32Array([material.clothFriction]));
+
+    const vertexArea = new Float32Array(this.vertexCount);
+    for (let face = 0; face < this.model.faceCount; face++) {
+      const areaThird = this.model.faceArea[face]! / 3;
+      vertexArea[this.model.faces[face * 3]!]! += areaThird;
+      vertexArea[this.model.faces[face * 3 + 1]!]! += areaThird;
+      vertexArea[this.model.faces[face * 3 + 2]!]! += areaThird;
+    }
+    const mass = new Float32Array(this.vertexCount);
+    for (let vertex = 0; vertex < this.vertexCount; vertex++) {
+      mass[vertex] = Math.max(vertexArea[vertex]! * material.density, 1e-8);
+    }
+    this.device.queue.writeBuffer(this.massBuffer, 0, mass as Float32Array<ArrayBuffer>);
+
+    const bendingWeights = new Float32Array(this.model.hingeCount);
+    for (let hinge = 0; hinge < this.model.hingeCount; hinge++) {
+      const a = this.model.hinges[hinge * 4 + 2]!;
+      const b = this.model.hinges[hinge * 4 + 3]!;
+      const dx = this.model.rest[a * 3]! - this.model.rest[b * 3]!;
+      const dy = this.model.rest[a * 3 + 1]! - this.model.rest[b * 3 + 1]!;
+      const dz = this.model.rest[a * 3 + 2]! - this.model.rest[b * 3 + 2]!;
+      bendingWeights[hinge] = material.edgeKe * Math.hypot(dx, dy, dz);
+    }
+    this.device.queue.writeBuffer(this.bendingWeightsBuffer, 0, bendingWeights as Float32Array<ArrayBuffer>);
   }
 
   setWind(wind: [number, number, number, number]): void {

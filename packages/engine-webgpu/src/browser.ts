@@ -1,5 +1,6 @@
 import {
   decodeFallbackFramesBin,
+  FABRIC_PRESETS,
   generateProceduralBikiniDfg,
   parseDfgMeshBin,
   type ParsedDfgGeometry,
@@ -121,8 +122,22 @@ function fixturePins(
   return { pinned, pinTargets };
 }
 
-function buildFixturePhysicsModel(geometry: ParsedDfgGeometry, fixture: string) {
-  const physics = geometry.manifest.fabric.physics;
+
+function physicsMaterialForFabric(geometry: ParsedDfgGeometry, fabric: string) {
+  const preset = FABRIC_PRESETS[fabric as keyof typeof FABRIC_PRESETS];
+  const physics = preset?.physics ?? geometry.manifest.fabric.physics;
+  return {
+    density: physics.density_kg_m2,
+    triKe: physics.tri_ke,
+    triKa: physics.tri_ka,
+    edgeKe: physics.edge_ke,
+    friction: physics.body_friction,
+    clothFriction: physics.cloth_friction,
+  };
+}
+
+function buildFixturePhysicsModel(geometry: ParsedDfgGeometry, fixture: string, fabric: string) {
+  const material = physicsMaterialForFabric(geometry, fabric);
   const { pinned, pinTargets } = fixturePins(geometry, fixture);
   return buildPhysicsModel(geometry.positionsRest, geometry.triangles, {
     uv0: geometry.uv0,
@@ -133,14 +148,7 @@ function buildFixturePhysicsModel(geometry: ParsedDfgGeometry, fixture: string) 
       ratios: geometry.stitchRatios,
       stiffness: geometry.stitchStiffness,
     },
-    material: {
-      density: physics.density_kg_m2,
-      triKe: physics.tri_ke,
-      triKa: physics.tri_ka,
-      edgeKe: physics.edge_ke,
-      friction: physics.body_friction,
-      clothFriction: physics.cloth_friction,
-    },
+    material,
     config: {
       dt: geometry.manifest.nedo.solver.dt,
       bodyContactRadius: geometry.manifest.nedo.solver.body_contact_radius_m,
@@ -460,6 +468,11 @@ export async function mountDrapeformViewer(
   host.setAttribute("data-fabric", state.fabric);
   host.setAttribute("data-fixture", state.fixture);
   host.setAttribute("data-body-slot", state.bodySlot);
+  const updateMaterialAttributes = (): void => {
+    const material = physicsMaterialForFabric(geometry, state.fabric);
+    host.setAttribute("data-material-density", material.density.toFixed(3));
+    host.setAttribute("data-material-tri-ke", material.triKe.toFixed(3));
+  };
 
   const [geometry, backend] = await Promise.all([
     loadGeometry(rootEl, payload ?? {}),
@@ -467,6 +480,7 @@ export async function mountDrapeformViewer(
   ]);
   backend.resize(canvas.width, canvas.height);
   host.setAttribute("data-backend", backend.kind);
+  updateMaterialAttributes();
 
   const positions = new Float32Array(geometry.positionsRest);
   const weightsPromise = loadNedoWeights(payload ?? {});
@@ -495,7 +509,7 @@ export async function mountDrapeformViewer(
     host.setAttribute("data-solver-frame", "0");
     try {
       const weights = await weightsPromise;
-      const model = buildFixturePhysicsModel(geometry, state.fixture);
+      const model = buildFixturePhysicsModel(geometry, state.fixture, state.fabric);
       const nav = navigator as Navigator & { gpu?: any };
       let adapter: any = null;
       for (let attempt = 0; attempt < 5 && !adapter; attempt++) {
@@ -590,9 +604,11 @@ export async function mountDrapeformViewer(
       host.setAttribute("data-fabric", state.fabric);
       host.setAttribute("data-fixture", state.fixture);
       host.setAttribute("data-body-slot", state.bodySlot);
+      updateMaterialAttributes();
       if (solver) {
         const pins = fixturePins(geometry, state.fixture);
         solver.updateConstraints(pins.pinned, pins.pinTargets);
+        solver.setMaterial(physicsMaterialForFabric(geometry, state.fabric));
         solver.setWind(
           state.fixture === "clothesline"
             ? [0.42, 0.04, 0.16, 0.018]

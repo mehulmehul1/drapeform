@@ -2,9 +2,9 @@
   "backend": "webgpu",
   "solver": "running",
   "solverFrame": "1",
-  "solverMaxDelta": "2.35266984e-4",
+  "solverMaxDelta": "2.17564404e-4",
   "solverIterations": 1,
-  "variance": 2185.3352751454922,
-  "mean": 36.16921296296142,
+  "variance": 2185.3447988630805,
+  "mean": 36.169252314813264,
   "uniqueColors": 70
 }

@@ -183,6 +183,81 @@ export function decodeFallbackFramesBin(
  * Generates a schema-valid v1.0.1 4-panel, 7-seam, 3,072-vertex Printful High-Waisted Bikini
  * matching `packages/factory-python/scripts/pattern_to_nedo.py` and `ARCHITECTURE.md`.
  */
+export const FABRIC_PRESETS = {
+  eu_rpet_230: {
+    preset_id: "eu_rpet_230" as const,
+    composition: "88% recycled polyester, 12% elastane",
+    gsm: 230,
+    physics: {
+      density_kg_m2: 0.23,
+      tri_ke: 18.0,
+      tri_ka: 36.0,
+      edge_ke: 0.0015,
+      body_friction: 0.55,
+      cloth_friction: 0.35,
+      stretch_warp_pct: 45,
+      stretch_weft_pct: 55,
+    },
+    shader: {
+      weave_family: "microfiber_tricot" as const,
+      ink_curve: "sublimation_vivid" as const,
+      roughness: 0.62,
+      sheen: 0.28,
+      anisotropy: 0.15,
+      normal_scale: 0.35,
+      default_stitch_relief: "zigzag_elastic" as const,
+    },
+  },
+  us_poly_290: {
+    preset_id: "us_poly_290" as const,
+    composition: "78% polyester, 22% elastane",
+    gsm: 290,
+    physics: {
+      density_kg_m2: 0.29,
+      tri_ke: 28.0,
+      tri_ka: 56.0,
+      edge_ke: 0.0025,
+      body_friction: 0.6,
+      cloth_friction: 0.38,
+      stretch_warp_pct: 50,
+      stretch_weft_pct: 60,
+    },
+    shader: {
+      weave_family: "compression_tricot" as const,
+      ink_curve: "sublimation_vivid" as const,
+      roughness: 0.54,
+      sheen: 0.36,
+      anisotropy: 0.22,
+      normal_scale: 0.42,
+      default_stitch_relief: "coverstitch" as const,
+    },
+  },
+  dtg_cotton_180: {
+    preset_id: "dtg_cotton_180" as const,
+    composition: "100% ring-spun combed cotton jersey",
+    gsm: 180,
+    physics: {
+      density_kg_m2: 0.18,
+      tri_ke: 45.0,
+      tri_ka: 90.0,
+      edge_ke: 0.004,
+      body_friction: 0.72,
+      cloth_friction: 0.5,
+      stretch_warp_pct: 12,
+      stretch_weft_pct: 18,
+    },
+    shader: {
+      weave_family: "combed_cotton_jersey" as const,
+      ink_curve: "dtg_matte" as const,
+      roughness: 0.84,
+      sheen: 0.18,
+      anisotropy: 0.06,
+      normal_scale: 0.5,
+      default_stitch_relief: "flatlock" as const,
+    },
+  },
+} as const;
+
 export function generateProceduralBikiniDfg(
   presetId: FabricPresetId = "eu_rpet_230",
 ): {
@@ -427,81 +502,6 @@ export function generateProceduralBikiniDfg(
   }
   const fallbackFramesBin = encodeFallbackFramesBin(positionsRest, frames);
 
-  const fabricLookup = {
-    eu_rpet_230: {
-      preset_id: "eu_rpet_230" as const,
-      composition: "88% recycled polyester, 12% elastane",
-      gsm: 230,
-      physics: {
-        density_kg_m2: 0.23,
-        tri_ke: 18.0,
-        tri_ka: 36.0,
-        edge_ke: 0.0015,
-        body_friction: 0.55,
-        cloth_friction: 0.35,
-        stretch_warp_pct: 45,
-        stretch_weft_pct: 55,
-      },
-      shader: {
-        weave_family: "microfiber_tricot" as const,
-        ink_curve: "sublimation_vivid" as const,
-        roughness: 0.62,
-        sheen: 0.28,
-        anisotropy: 0.15,
-        normal_scale: 0.35,
-        default_stitch_relief: "zigzag_elastic" as const,
-      },
-    },
-    us_poly_290: {
-      preset_id: "us_poly_290" as const,
-      composition: "78% polyester, 22% elastane",
-      gsm: 290,
-      physics: {
-        density_kg_m2: 0.29,
-        tri_ke: 28.0,
-        tri_ka: 56.0,
-        edge_ke: 0.0025,
-        body_friction: 0.6,
-        cloth_friction: 0.38,
-        stretch_warp_pct: 50,
-        stretch_weft_pct: 60,
-      },
-      shader: {
-        weave_family: "compression_tricot" as const,
-        ink_curve: "sublimation_vivid" as const,
-        roughness: 0.54,
-        sheen: 0.36,
-        anisotropy: 0.22,
-        normal_scale: 0.42,
-        default_stitch_relief: "coverstitch" as const,
-      },
-    },
-    dtg_cotton_180: {
-      preset_id: "dtg_cotton_180" as const,
-      composition: "100% ring-spun combed cotton jersey",
-      gsm: 180,
-      physics: {
-        density_kg_m2: 0.18,
-        tri_ke: 45.0,
-        tri_ka: 90.0,
-        edge_ke: 0.004,
-        body_friction: 0.72,
-        cloth_friction: 0.5,
-        stretch_warp_pct: 12,
-        stretch_weft_pct: 18,
-      },
-      shader: {
-        weave_family: "combed_cotton_jersey" as const,
-        ink_curve: "dtg_matte" as const,
-        roughness: 0.84,
-        sheen: 0.18,
-        anisotropy: 0.06,
-        normal_scale: 0.5,
-        default_stitch_relief: "flatlock" as const,
-      },
-    },
-  };
-
   // Edge/hinge metadata counts
   const edgeSet = new Map<string, number>();
   for (let t = 0; t < triangleCount; t++) {
@@ -538,7 +538,7 @@ export function generateProceduralBikiniDfg(
       forward_axis: "+Z",
       handedness: "right",
     },
-    fabric: fabricLookup[presetId],
+    fabric: FABRIC_PRESETS[presetId],
     panels: panelSpecs.map((spec) => ({
       panel_id: spec.id,
       garment_piece: spec.piece,
