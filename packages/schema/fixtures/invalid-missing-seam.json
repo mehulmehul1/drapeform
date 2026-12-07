@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0.1",
+  "garment_id": "invalid-bikini-missing-seam",
+  "title": "Invalid Multi-Panel Bikini Missing Seams",
+  "pod": {
+    "provider": "printful",
+    "sku": "PF-AOP-HW-BIKINI-SET",
+    "product_id": "298",
+    "archetype": "high_waisted_bikini_set",
+    "track": "0A_aop_cut_and_sew",
+    "sizes": ["S", "M", "L"]
+  },
+  "coordinate_system": {
+    "units": "meters",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "handedness": "right"
+  },
+  "fabric": {
+    "preset_id": "us_poly_290",
+    "composition": "78% Polyester / 22% Elastane",
+    "gsm": 290,
+    "physics": {
+      "density_kg_m2": 0.29,
+      "tri_ke": 28.0,
+      "tri_ka": 56.0,
+      "edge_ke": 0.0025,
+      "body_friction": 0.60,
+      "cloth_friction": 0.38,
+      "stretch_warp_pct": 125.0,
+      "stretch_weft_pct": 140.0
+    },
+    "shader": {
+      "weave_family": "compression_tricot",
+      "ink_curve": "sublimation_vivid",
+      "roughness": 0.38,
+      "sheen": 0.42,
+      "anisotropy": 0.38,
+      "normal_scale": 0.40,
+      "default_stitch_relief": "coverstitch"
+    }
+  },
+  "panels": [
+    {
+      "panel_id": "top_front",
+      "garment_piece": "top",
+      "template_side": "front",
+      "template_px_dimensions": { "width": 3375, "height": 2850 },
+      "dpi": 150,
+      "bleed_px": 75,
+      "uv_bounds": { "u_min": 0.08, "v_min": 0.14, "u_max": 0.92, "v_max": 0.88 },
+      "metric_bounds_m": { "width": 0.48, "height": 0.35 },
+      "grain_axis": "V",
+      "vertex_range": { "start": 0, "count": 900 }
+    },
+    {
+      "panel_id": "top_back",
+      "garment_piece": "top",
+      "template_side": "back",
+      "template_px_dimensions": { "width": 3375, "height": 2850 },
+      "dpi": 150,
+      "bleed_px": 75,
+      "uv_bounds": { "u_min": 0.08, "v_min": 0.22, "u_max": 0.92, "v_max": 0.86 },
+      "metric_bounds_m": { "width": 0.48, "height": 0.30 },
+      "grain_axis": "V",
+      "vertex_range": { "start": 900, "count": 780 }
+    }
+  ],
+  "seams": [],
+  "buffers": {
+    "mesh_bin_uri": "mesh.bin",
+    "sha256": null,
+    "vertex_count": 1680,
+    "triangle_count": 3100,
+    "edge_count": 4780,
+    "hinge_count": 2950,
+    "stitch_count": 0,
+    "lra_tether_count": 0,
+    "boundary_loop_count": 4,
+    "sections": {
+      "positions_rest": {
+        "offset_bytes": 0,
+        "byte_length": 20160,
+        "dtype": "float32",
+        "components": 3
+      },
+      "uv0": {
+        "offset_bytes": 20160,
+        "byte_length": 13440,
+        "dtype": "float32",
+        "components": 2
+      },
+      "triangles": {
+        "offset_bytes": 33600,
+        "byte_length": 37200,
+        "dtype": "uint32",
+        "components": 3
+      },
+      "stitches": {
+        "offset_bytes": 70800,
+        "byte_length": 0,
+        "tuple_format": "i_j_k_ratio"
+      },
+      "lra_tethers": {
+        "offset_bytes": 70800,
+        "byte_length": 0
+      },
+      "boundary_loops": {
+        "offset_bytes": 70800,
+        "byte_length": 320
+      }
+    }
+  },
+  "attachments": [
+    {
+      "attachment_id": "clothesline_pin_left",
+      "fixture_mode": "clothesline",
+      "anchor_kind": "clothesline_pin",
+      "vertex_indices": [12, 13],
+      "local_offset_m": [-0.14, 1.62, 0.0],
+      "stiffness": 15000.0
+    }
+  ],
+  "nedo": {
+    "checkpoint_id": "2026-12-05",
+    "weights_ref": "nedo_weights.fp16.bin",
+    "quantization": "fp16",
+    "param_count": 113574,
+    "network": {
+      "width": 96,
+      "depth": 1,
+      "initial_scale": 0.0001
+    },
+    "solver": {
+      "dt": 0.0033333333333333335,
+      "target_iterations": 15,
+      "body_contact_radius_m": 0.002,
+      "cloth_contact_radius_m": 0.002,
+      "dat_enabled": true
+    }
+  },
+  "fallback_cache": {
+    "frames_uri": "fallback_frames.bin",
+    "format": "float16_delta_v1",
+    "frame_count": 30,
+    "poster_webp_uri": "preview.webp",
+    "glb_uri": null,
+    "supported_modes": ["ghost_mannequin", "clothesline"]
+  },
+  "grading": {
+    "base_size": "M",
+    "scale_factors": {
+      "S": { "x": 0.95, "y": 0.97, "z": 0.95 },
+      "M": { "x": 1.00, "y": 1.00, "z": 1.00 },
+      "L": { "x": 1.06, "y": 1.03, "z": 1.06 }
+    }
+  }
+}

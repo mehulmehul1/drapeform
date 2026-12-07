@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0.1",
+  "pack_id": "anny-female-who-v1",
+  "engine": "naver_anny",
+  "engine_version": "0.6.2",
+  "license": "Apache-2.0",
+  "coordinate_system": {
+    "units": "meters",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "handedness": "right"
+  },
+  "topology": {
+    "unified_topology": true,
+    "vertex_count": 13718,
+    "face_count": 27360,
+    "topology_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "measurement_loops": [
+    {
+      "loop_id": "bust",
+      "vertex_ring": [101, 102, 103, 104],
+      "who_min_cm": 74.0,
+      "who_max_cm": 138.0
+    },
+    {
+      "loop_id": "underbust",
+      "vertex_ring": [201, 202, 203, 204],
+      "who_min_cm": 63.0,
+      "who_max_cm": 118.0
+    },
+    {
+      "loop_id": "waist",
+      "vertex_ring": [301, 302, 303, 304],
+      "who_min_cm": 56.0,
+      "who_max_cm": 124.0
+    },
+    {
+      "loop_id": "low_hip",
+      "vertex_ring": [401, 402, 403, 404],
+      "who_min_cm": 80.0,
+      "who_max_cm": 148.0
+    }
+  ],
+  "tier1_mlp": {
+    "weights_uri": "tier1_measurement_mlp.fp16.bin",
+    "quantization": "fp16",
+    "input_features": ["height_cm", "bust_cm", "waist_cm", "hip_cm", "shape_card_id"],
+    "hidden_dims": [64, 64],
+    "output_phenotype_dim": 6
+  },
+  "curated_bodies": [
+    {
+      "slot_id": "xs_petite",
+      "label": "XS Petite",
+      "size_code": "XS",
+      "anny_phenotype": {
+        "gender": 1.0,
+        "age": 0.45,
+        "muscle": 0.35,
+        "weight": 0.22,
+        "height": 0.25,
+        "proportions": 0.45
+      },
+      "local_changes": {
+        "measure-bust-circ-incr": -0.25,
+        "breast-point-incr": -0.15,
+        "measure-waist-circ-incr": -0.15,
+        "measure-hips-circ-incr": -0.15
+      },
+      "measurements_cm": {
+        "height": 156.0,
+        "bust": 81.0,
+        "underbust": 69.0,
+        "waist": 62.0,
+        "low_hip": 87.0
+      },
+      "mesh_bin_uri": "bodies/xs_petite.mesh.bin",
+      "bvh_bin_uri": "bodies/xs_petite.bvh.bin"
+    },
+    {
+      "slot_id": "s_athletic",
+      "label": "S Athletic",
+      "size_code": "S",
+      "anny_phenotype": {
+        "gender": 1.0,
+        "age": 0.45,
+        "muscle": 0.68,
+        "weight": 0.34,
+        "height": 0.48,
+        "proportions": 0.50
+      },
+      "local_changes": {
+        "measure-bust-circ-incr": -0.10,
+        "breast-trans-up": 0.15,
+        "measure-waist-circ-incr": -0.10
+      },
+      "measurements_cm": {
+        "height": 164.0,
+        "bust": 87.0,
+        "underbust": 74.0,
+        "waist": 67.0,
+        "low_hip": 93.0
+      },
+      "mesh_bin_uri": "bodies/s_athletic.mesh.bin",
+      "bvh_bin_uri": "bodies/s_athletic.bvh.bin"
+    },
+    {
+      "slot_id": "m_balanced",
+      "label": "M Balanced",
+      "size_code": "M",
+      "anny_phenotype": {
+        "gender": 1.0,
+        "age": 0.48,
+        "muscle": 0.45,
+        "weight": 0.50,
+        "height": 0.52,
+        "proportions": 0.55
+      },
+      "local_changes": {
+        "measure-bust-circ-incr": 0.05,
+        "measure-waist-circ-incr": 0.0,
+        "measure-hips-circ-incr": 0.05
+      },
+      "measurements_cm": {
+        "height": 166.0,
+        "bust": 93.0,
+        "underbust": 79.0,
+        "waist": 73.0,
+        "low_hip": 99.0
+      },
+      "mesh_bin_uri": "bodies/m_balanced.mesh.bin",
+      "bvh_bin_uri": "bodies/m_balanced.bvh.bin"
+    },
+    {
+      "slot_id": "l_hourglass",
+      "label": "L Hourglass",
+      "size_code": "L",
+      "anny_phenotype": {
+        "gender": 1.0,
+        "age": 0.50,
+        "muscle": 0.42,
+        "weight": 0.62,
+        "height": 0.58,
+        "proportions": 0.78
+      },
+      "local_changes": {
+        "measure-bust-circ-incr": 0.30,
+        "breast-point-incr": 0.25,
+        "measure-waist-circ-incr": -0.15,
+        "measure-hips-circ-incr": 0.35
+      },
+      "measurements_cm": {
+        "height": 169.0,
+        "bust": 100.0,
+        "underbust": 84.0,
+        "waist": 78.0,
+        "low_hip": 107.0
+      },
+      "mesh_bin_uri": "bodies/l_hourglass.mesh.bin",
+      "bvh_bin_uri": "bodies/l_hourglass.bvh.bin"
+    },
+    {
+      "slot_id": "xl_curvy",
+      "label": "XL Curvy",
+      "size_code": "XL",
+      "anny_phenotype": {
+        "gender": 1.0,
+        "age": 0.52,
+        "muscle": 0.36,
+        "weight": 0.76,
+        "height": 0.55,
+        "proportions": 0.72
+      },
+      "local_changes": {
+        "measure-bust-circ-incr": 0.40,
+        "measure-waist-circ-incr": 0.20,
+        "measure-hips-circ-incr": 0.45,
+        "buttocks-volume-incr": 0.30
+      },
+      "measurements_cm": {
+        "height": 167.0,
+        "bust": 108.0,
+        "underbust": 91.0,
+        "waist": 88.0,
+        "low_hip": 116.0
+      },
+      "mesh_bin_uri": "bodies/xl_curvy.mesh.bin",
+      "bvh_bin_uri": "bodies/xl_curvy.bvh.bin"
+    },
+    {
+      "slot_id": "2xl_plus",
+      "label": "2XL Plus",
+      "size_code": "2XL",
+      "anny_phenotype": {
+        "gender": 1.0,
+        "age": 0.54,
+        "muscle": 0.32,
+        "weight": 0.86,
+        "height": 0.54,
+        "proportions": 0.68
+      },
+      "measurements_cm": {
+        "height": 166.0,
+        "bust": 116.0,
+        "underbust": 98.0,
+        "waist": 97.0,
+        "low_hip": 124.0
+      },
+      "mesh_bin_uri": "bodies/2xl_plus.mesh.bin",
+      "bvh_bin_uri": "bodies/2xl_plus.bvh.bin"
+    },
+    {
+      "slot_id": "3xl_curvy",
+      "label": "3XL Curvy",
+      "size_code": "3XL",
+      "anny_phenotype": {
+        "gender": 1.0,
+        "age": 0.55,
+        "muscle": 0.30,
+        "weight": 0.94,
+        "height": 0.56,
+        "proportions": 0.74
+      },
+      "local_changes": {
+        "measure-bust-circ-incr": 0.55,
+        "measure-waist-circ-incr": 0.35,
+        "measure-hips-circ-incr": 0.60,
+        "buttocks-volume-incr": 0.45
+      },
+      "measurements_cm": {
+        "height": 167.0,
+        "bust": 125.0,
+        "underbust": 106.0,
+        "waist": 106.0,
+        "low_hip": 134.0
+      },
+      "mesh_bin_uri": "bodies/3xl_curvy.mesh.bin",
+      "bvh_bin_uri": "bodies/3xl_curvy.bvh.bin"
+    }
+  ]
+}

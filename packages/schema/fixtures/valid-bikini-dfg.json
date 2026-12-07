@@ -1,0 +1,279 @@
+{
+  "schema_version": "1.0.1",
+  "garment_id": "printful-high-waisted-bikini-eu",
+  "title": "Printful All-Over Print High-Waisted Bikini Set (EU 230 GSM)",
+  "pod": {
+    "provider": "printful",
+    "sku": "PF-AOP-HW-BIKINI-SET",
+    "product_id": "298",
+    "archetype": "high_waisted_bikini_set",
+    "track": "0A_aop_cut_and_sew",
+    "sizes": ["XS", "S", "M", "L", "XL", "2XL", "3XL"]
+  },
+  "coordinate_system": {
+    "units": "meters",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "handedness": "right"
+  },
+  "fabric": {
+    "preset_id": "eu_rpet_230",
+    "composition": "88% Recycled Polyester (rPET) / 12% Elastane",
+    "gsm": 230,
+    "physics": {
+      "density_kg_m2": 0.23,
+      "tri_ke": 18.0,
+      "tri_ka": 36.0,
+      "edge_ke": 0.0015,
+      "body_friction": 0.55,
+      "cloth_friction": 0.35,
+      "stretch_warp_pct": 140.0,
+      "stretch_weft_pct": 160.0
+    },
+    "shader": {
+      "weave_family": "microfiber_tricot",
+      "ink_curve": "sublimation_vivid",
+      "roughness": 0.34,
+      "sheen": 0.48,
+      "anisotropy": 0.42,
+      "normal_scale": 0.35,
+      "default_stitch_relief": "zigzag_elastic"
+    }
+  },
+  "panels": [
+    {
+      "panel_id": "top_front",
+      "garment_piece": "top",
+      "template_side": "front",
+      "template_px_dimensions": { "width": 3375, "height": 2850 },
+      "dpi": 150,
+      "bleed_px": 75,
+      "uv_bounds": { "u_min": 0.08, "v_min": 0.14, "u_max": 0.92, "v_max": 0.88 },
+      "metric_bounds_m": { "width": 0.48, "height": 0.35 },
+      "grain_axis": "V",
+      "vertex_range": { "start": 0, "count": 900 }
+    },
+    {
+      "panel_id": "top_back",
+      "garment_piece": "top",
+      "template_side": "back",
+      "template_px_dimensions": { "width": 3375, "height": 2850 },
+      "dpi": 150,
+      "bleed_px": 75,
+      "uv_bounds": { "u_min": 0.08, "v_min": 0.22, "u_max": 0.92, "v_max": 0.86 },
+      "metric_bounds_m": { "width": 0.48, "height": 0.30 },
+      "grain_axis": "V",
+      "vertex_range": { "start": 900, "count": 780 }
+    },
+    {
+      "panel_id": "bottom_front",
+      "garment_piece": "bottom",
+      "template_side": "front",
+      "template_px_dimensions": { "width": 3375, "height": 2850 },
+      "dpi": 150,
+      "bleed_px": 75,
+      "uv_bounds": { "u_min": 0.12, "v_min": 0.10, "u_max": 0.88, "v_max": 0.90 },
+      "metric_bounds_m": { "width": 0.43, "height": 0.38 },
+      "grain_axis": "V",
+      "vertex_range": { "start": 1680, "count": 880 }
+    },
+    {
+      "panel_id": "bottom_back",
+      "garment_piece": "bottom",
+      "template_side": "back",
+      "template_px_dimensions": { "width": 3375, "height": 2850 },
+      "dpi": 150,
+      "bleed_px": 75,
+      "uv_bounds": { "u_min": 0.10, "v_min": 0.08, "u_max": 0.90, "v_max": 0.90 },
+      "metric_bounds_m": { "width": 0.45, "height": 0.39 },
+      "grain_axis": "V",
+      "vertex_range": { "start": 2560, "count": 880 }
+    }
+  ],
+  "seams": [
+    {
+      "seam_id": "top_side_left",
+      "panel_a": "top_front",
+      "panel_b": "top_back",
+      "stitch_type": "zigzag_elastic",
+      "stiffness": 10000.0,
+      "relief_mm": 0.65,
+      "stitch_count": 28
+    },
+    {
+      "seam_id": "top_side_right",
+      "panel_a": "top_front",
+      "panel_b": "top_back",
+      "stitch_type": "zigzag_elastic",
+      "stiffness": 10000.0,
+      "relief_mm": 0.65,
+      "stitch_count": 28
+    },
+    {
+      "seam_id": "top_shoulder_left",
+      "panel_a": "top_front",
+      "panel_b": "top_back",
+      "stitch_type": "coverstitch",
+      "stiffness": 12000.0,
+      "relief_mm": 0.55,
+      "stitch_count": 18
+    },
+    {
+      "seam_id": "top_shoulder_right",
+      "panel_a": "top_front",
+      "panel_b": "top_back",
+      "stitch_type": "coverstitch",
+      "stiffness": 12000.0,
+      "relief_mm": 0.55,
+      "stitch_count": 18
+    },
+    {
+      "seam_id": "bottom_side_left",
+      "panel_a": "bottom_front",
+      "panel_b": "bottom_back",
+      "stitch_type": "zigzag_elastic",
+      "stiffness": 10000.0,
+      "relief_mm": 0.70,
+      "stitch_count": 42
+    },
+    {
+      "seam_id": "bottom_side_right",
+      "panel_a": "bottom_front",
+      "panel_b": "bottom_back",
+      "stitch_type": "zigzag_elastic",
+      "stiffness": 10000.0,
+      "relief_mm": 0.70,
+      "stitch_count": 42
+    },
+    {
+      "seam_id": "bottom_crotch_join",
+      "panel_a": "bottom_front",
+      "panel_b": "bottom_back",
+      "stitch_type": "flatlock",
+      "stiffness": 14000.0,
+      "relief_mm": 0.45,
+      "stitch_count": 24
+    }
+  ],
+  "buffers": {
+    "mesh_bin_uri": "mesh.bin",
+    "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+    "vertex_count": 3440,
+    "triangle_count": 6420,
+    "edge_count": 9860,
+    "hinge_count": 6120,
+    "stitch_count": 200,
+    "lra_tether_count": 164,
+    "boundary_loop_count": 6,
+    "sections": {
+      "positions_rest": {
+        "offset_bytes": 0,
+        "byte_length": 41280,
+        "dtype": "float32",
+        "components": 3
+      },
+      "uv0": {
+        "offset_bytes": 41280,
+        "byte_length": 27520,
+        "dtype": "float32",
+        "components": 2
+      },
+      "triangles": {
+        "offset_bytes": 68800,
+        "byte_length": 77040,
+        "dtype": "uint32",
+        "components": 3
+      },
+      "stitches": {
+        "offset_bytes": 145840,
+        "byte_length": 3200,
+        "tuple_format": "i_j_k_ratio"
+      },
+      "lra_tethers": {
+        "offset_bytes": 149040,
+        "byte_length": 1968
+      },
+      "boundary_loops": {
+        "offset_bytes": 151008,
+        "byte_length": 640
+      }
+    }
+  },
+  "attachments": [
+    {
+      "attachment_id": "clothesline_pin_left",
+      "fixture_mode": "clothesline",
+      "anchor_kind": "clothesline_pin",
+      "vertex_indices": [12, 13, 14],
+      "local_offset_m": [-0.14, 1.62, 0.0],
+      "stiffness": 15000.0
+    },
+    {
+      "attachment_id": "clothesline_pin_right",
+      "fixture_mode": "clothesline",
+      "anchor_kind": "clothesline_pin",
+      "vertex_indices": [412, 413, 414],
+      "local_offset_m": [0.14, 1.62, 0.0],
+      "stiffness": 15000.0
+    },
+    {
+      "attachment_id": "brass_hanger_top",
+      "fixture_mode": "brass_hanger",
+      "anchor_kind": "hanger_hook",
+      "vertex_indices": [18, 418],
+      "local_offset_m": [0.0, 1.58, 0.0],
+      "stiffness": 18000.0
+    },
+    {
+      "attachment_id": "mannequin_underband",
+      "fixture_mode": "ghost_mannequin",
+      "anchor_kind": "elastic_anchor",
+      "vertex_indices": [720, 1240],
+      "local_offset_m": [0.0, 1.18, 0.0],
+      "stiffness": 8000.0
+    }
+  ],
+  "nedo": {
+    "checkpoint_id": "2026-12-05",
+    "weights_ref": "nedo_weights.fp16.bin",
+    "quantization": "fp16",
+    "param_count": 113574,
+    "network": {
+      "width": 96,
+      "depth": 1,
+      "initial_scale": 0.0001
+    },
+    "solver": {
+      "dt": 0.0033333333333333335,
+      "target_iterations": 15,
+      "body_contact_radius_m": 0.002,
+      "cloth_contact_radius_m": 0.002,
+      "dat_enabled": true
+    }
+  },
+  "fallback_cache": {
+    "frames_uri": "fallback_frames.bin",
+    "format": "float16_delta_v1",
+    "frame_count": 60,
+    "poster_webp_uri": "preview.webp",
+    "glb_uri": "garment.glb",
+    "supported_modes": [
+      "ghost_mannequin",
+      "anny_body",
+      "clothesline",
+      "brass_hanger"
+    ]
+  },
+  "grading": {
+    "base_size": "M",
+    "scale_factors": {
+      "XS": { "x": 0.90, "y": 0.93, "z": 0.90 },
+      "S": { "x": 0.95, "y": 0.97, "z": 0.95 },
+      "M": { "x": 1.00, "y": 1.00, "z": 1.00 },
+      "L": { "x": 1.06, "y": 1.03, "z": 1.06 },
+      "XL": { "x": 1.13, "y": 1.06, "z": 1.14 },
+      "2XL": { "x": 1.21, "y": 1.08, "z": 1.22 },
+      "3XL": { "x": 1.29, "y": 1.10, "z": 1.30 }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+*secrets*.json
+
+# Node / pnpm / frontend
+node_modules/
+dist/
+build/
+.turbo/
+.react-router/
+.shopify/
+*.tsbuildinfo
+
+# Python / uv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Vendor & large ML / raw binary weights
+vendor/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+!assets/catalog-built/.gitkeep
+!assets/bodies/.gitkeep
+
+# OS & test artifacts
+.DS_Store
+Thumbs.db
+playwright-report/
+test-results/
+coverage/

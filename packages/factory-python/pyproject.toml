@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "drapeform-factory"
+version = "0.1.0"
+description = "Track A offline CUDA garment draping, pattern-to-NeDO builder, ANNY body exporter, and POD SKU indexer"
+requires-python = ">=3.12"
+dependencies = [
+    "drapeform-schema",
+    "numpy>=2.0",
+    "pillow>=10.0",
+    "pyyaml>=6.0",
+    "scipy>=1.14",
+    "trimesh>=5.1",
+]
+
+[project.optional-dependencies]
+physics = [
+    "anny>=0.6.2",
+    "torch>=2.5",
+    "warp-lang>=1.10",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.uv.sources]
+drapeform-schema = { path = "../schema", editable = true }
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "../schema/python/tests"]
