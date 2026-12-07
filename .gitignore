@@ -39,6 +39,7 @@ vendor/
 # compares against it.
 !assets/weights/*.bin
 !assets/catalog-built/.gitkeep
+!assets/catalog-built/**/*.bin
 !assets/bodies/.gitkeep
 
 # Printful raw template bundle (44.69 MB: 8 PSDs + 3 PDFs + 12 duplicate PNGs).
