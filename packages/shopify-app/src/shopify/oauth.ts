@@ -26,6 +26,24 @@ export function assertValidShopDomain(shop: string): string {
   return normalized;
 }
 
+export function pruneOAuthStates(
+  pendingStates: Map<string, OAuthStateRecord>,
+  nowMs = Date.now(),
+  stateTtlMs = 10 * 60 * 1000,
+  maxEntries = 1000,
+): void {
+  for (const [state, record] of pendingStates.entries()) {
+    if (nowMs - record.createdAtMs > stateTtlMs) {
+      pendingStates.delete(state);
+    }
+  }
+  while (pendingStates.size >= maxEntries) {
+    const oldest = pendingStates.keys().next().value;
+    if (oldest === undefined) break;
+    pendingStates.delete(oldest);
+  }
+}
+
 export function createOAuthState(shop: string): { state: string; record: OAuthStateRecord } {
   return {
     state: randomBytes(24).toString("hex"),

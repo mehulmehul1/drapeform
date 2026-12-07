@@ -26,6 +26,7 @@ import {
   buildShopifyOAuthAuthorizeUrl,
   createOAuthState,
   exchangeOAuthCodeForOfflineSession,
+  pruneOAuthStates,
   validateOAuthCallback,
   type OAuthStateRecord,
 } from "./shopify/oauth.js";
@@ -322,6 +323,7 @@ export async function startDrapeformServer(
         try {
           const shop = requestUrl.searchParams.get("shop") ?? "";
           const { state, record } = createOAuthState(shop);
+          pruneOAuthStates(pendingOAuthStates);
           pendingOAuthStates.set(state, record);
           const apiSecret = process.env.SHOPIFY_API_SECRET ?? "drapeform-dev-placeholder-secret";
           const authorizeUrl = buildShopifyOAuthAuthorizeUrl(
