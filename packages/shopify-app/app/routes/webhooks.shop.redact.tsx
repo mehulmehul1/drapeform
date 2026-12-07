@@ -1,5 +1,6 @@
 import type { ActionFunctionArgs } from "react-router";
 import { handleShopifyWebhook } from "../../src/shopify/webhooks.js";
+import { sharedRegistry } from "../registry.server.js";
 import { authenticate, drapeformSessionStorage } from "../shopify.server.js";
 
 export async function action({ request }: ActionFunctionArgs) {
@@ -15,6 +16,7 @@ export async function action({ request }: ActionFunctionArgs) {
     hmacHeader,
     secret: process.env.SHOPIFY_API_SECRET ?? "",
     sessionStorage: drapeformSessionStorage,
+    productRegistry: sharedRegistry,
   });
 
   return Response.json(result, { status: 200 });

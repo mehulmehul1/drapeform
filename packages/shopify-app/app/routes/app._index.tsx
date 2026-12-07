@@ -8,14 +8,13 @@ import {
 } from "react-router";
 import { loadDistributionConfig } from "../../src/config/distribution.js";
 import {
-  InMemoryShopProductRegistry,
   syncCustomPngFallbackToShopify,
   syncPodCatalogToShopify,
 } from "../../src/services/pod/sync-orchestrator.js";
 import { getBillingPolicy } from "../../src/shopify/billing.js";
+import { sharedRegistry } from "../registry.server.js";
 import { authenticate } from "../shopify.server.js";
 
-const sharedRegistry = new InMemoryShopProductRegistry();
 
 export async function loader({ request }: LoaderFunctionArgs) {
   const { session } = await authenticate.admin(request);
