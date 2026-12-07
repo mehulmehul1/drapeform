@@ -16,10 +16,11 @@
     "build": "tsc -p tsconfig.json && react-router build",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
-    "dev": "node --experimental-strip-types src/cli-dev.ts",
+    "dev": "node dist/src/cli-dev.js",
     "build:react-router": "react-router build",
     "dev:react-router": "react-router dev",
-    "start": "react-router-serve build/server/index.js"
+    "start": "react-router-serve build/server/index.js",
+    "predev": "pnpm run build"
   },
   "dependencies": {
     "@drapeform/schema": "workspace:*",
