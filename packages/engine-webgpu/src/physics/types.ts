@@ -10,6 +10,7 @@ export interface PhysicsMaterial {
 export interface PhysicsConfig {
   dt: number;
   gravity: number;
+  /** Fraction of velocity removed per step; zero preserves momentum. */
   dampingRate: number;
   bodyContactRadius: number;
   bodyContactStiffness: number;

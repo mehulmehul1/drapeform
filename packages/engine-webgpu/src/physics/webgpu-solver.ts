@@ -150,6 +150,10 @@ function energyUniform(
   return out;
 }
 
+export function velocityRetentionForDampingRate(dampingRate: number): number {
+  return Math.max(0, Math.min(1, 1 - dampingRate));
+}
+
 function optimizerUniform(vertexCount: number, dt: number, damping: number): ArrayBuffer {
   const out = new ArrayBuffer(OPT_PARAM_BYTES);
   const u32 = new Uint32Array(out);
@@ -368,7 +372,7 @@ export class WebGpuNedoSolver {
 
     const energyParams = buf("energyParams", new Uint8Array(energyUniform(model, Boolean(this.body), options.wind ?? [0, 0, 0, 0])), uniformUsage);
     this.energyParamsBuffer = energyParams;
-    const optParams = buf("optParams", new Uint8Array(optimizerUniform(this.vertexCount, model.config.dt, model.config.dampingRate)), uniformUsage);
+    const optParams = buf("optParams", new Uint8Array(optimizerUniform(this.vertexCount, model.config.dt, velocityRetentionForDampingRate(model.config.dampingRate))), uniformUsage);
     const hashParams = buf("hashParams", new Uint8Array(hashUniform(model, this.config)), uniformUsage);
     const datParams = buf("datParams", new Uint8Array(datUniform(model, this.config)), uniformUsage);
     const bodyParams = buf("bodyParams", new Uint8Array(bodyUniform(model, this.body, this.config.queryRadius)), uniformUsage);
