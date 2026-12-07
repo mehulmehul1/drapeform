@@ -334,7 +334,7 @@ struct VertexOut {
 @vertex fn vs_main(@location(0) position: vec3<f32>) -> VertexOut {
   var out: VertexOut;
   let p = (position.xy - uniforms.center.xy) * uniforms.scale.xy;
-  out.position = vec4<f32>(p.x, -p.y, position.z * 0.2, 1.0);
+  out.position = vec4<f32>(p.x, -p.y, position.z * 0.2 + 0.5, 1.0);
   out.shade = clamp(0.55 + position.y * 0.8 + position.z * 1.8, 0.25, 1.0);
   return out;
 }

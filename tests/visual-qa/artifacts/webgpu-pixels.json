@@ -4,7 +4,7 @@
   "solverFrame": "1",
   "solverMaxDelta": "2.35266984e-4",
   "solverIterations": 1,
-  "variance": 2298.8388863677824,
-  "mean": 36.594836805555595,
-  "uniqueColors": 8
+  "variance": 2185.3352751454922,
+  "mean": 36.16921296296142,
+  "uniqueColors": 70
 }
