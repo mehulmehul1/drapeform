@@ -1,0 +1,278 @@
+{
+  "schema": "drapeform.nedo-weights-manifest.v1",
+  "generator": "packages/factory-python/scripts/export_nedo_weights.py",
+  "checkpoint": {
+    "path": "vendor/nedo/checkpoints/2026-12-05.pt",
+    "sha256": "2be06733c735120e89ad008b1a79e216290a3026db9b83d5cb6389e06b3c498f",
+    "network_config": {
+      "width": 96,
+      "depth": 1,
+      "initial_scale": 0.0001
+    }
+  },
+  "param_count": 113574,
+  "tensor_order": "checkpoint state_dict insertion order (tensors[] below); both binaries are the raw concatenation in this order",
+  "files": {
+    "fp32": {
+      "path": "assets/weights/nedo-2026-12-05.fp32.bin",
+      "bytes": 454296,
+      "sha256": "1e6d969912ff353553ab3ba1c70fde08852c9ce65ae355d7df5b08499a390e09"
+    },
+    "fp16": {
+      "path": "assets/weights/nedo-2026-12-05.fp16.bin",
+      "bytes": 227148,
+      "sha256": "380ad8bee715d3f0015b99c6d2100a1f2637a79fbf1d4208d2b679d06116352d"
+    }
+  },
+  "tensors": [
+    {
+      "name": "input_encoder.0.weight",
+      "shape": [
+        96,
+        9
+      ],
+      "dtype": "float32",
+      "numel": 864,
+      "offset_bytes_fp32": 0,
+      "offset_bytes_fp16": 0
+    },
+    {
+      "name": "input_encoder.0.bias",
+      "shape": [
+        96
+      ],
+      "dtype": "float32",
+      "numel": 96,
+      "offset_bytes_fp32": 3456,
+      "offset_bytes_fp16": 1728
+    },
+    {
+      "name": "input_encoder.2.weight",
+      "shape": [
+        96,
+        96
+      ],
+      "dtype": "float32",
+      "numel": 9216,
+      "offset_bytes_fp32": 3840,
+      "offset_bytes_fp16": 1920
+    },
+    {
+      "name": "input_encoder.2.bias",
+      "shape": [
+        96
+      ],
+      "dtype": "float32",
+      "numel": 96,
+      "offset_bytes_fp32": 40704,
+      "offset_bytes_fp16": 20352
+    },
+    {
+      "name": "blocks.0.norm1.weight",
+      "shape": [
+        96
+      ],
+      "dtype": "float32",
+      "numel": 96,
+      "offset_bytes_fp32": 41088,
+      "offset_bytes_fp16": 20544
+    },
+    {
+      "name": "blocks.0.norm1.bias",
+      "shape": [
+        96
+      ],
+      "dtype": "float32",
+      "numel": 96,
+      "offset_bytes_fp32": 41472,
+      "offset_bytes_fp16": 20736
+    },
+    {
+      "name": "blocks.0.projection.weight",
+      "shape": [
+        96,
+        96
+      ],
+      "dtype": "float32",
+      "numel": 9216,
+      "offset_bytes_fp32": 41856,
+      "offset_bytes_fp16": 20928
+    },
+    {
+      "name": "blocks.0.projection.bias",
+      "shape": [
+        96
+      ],
+      "dtype": "float32",
+      "numel": 96,
+      "offset_bytes_fp32": 78720,
+      "offset_bytes_fp16": 39360
+    },
+    {
+      "name": "blocks.0.norm2.weight",
+      "shape": [
+        96
+      ],
+      "dtype": "float32",
+      "numel": 96,
+      "offset_bytes_fp32": 79104,
+      "offset_bytes_fp16": 39552
+    },
+    {
+      "name": "blocks.0.norm2.bias",
+      "shape": [
+        96
+      ],
+      "dtype": "float32",
+      "numel": 96,
+      "offset_bytes_fp32": 79488,
+      "offset_bytes_fp16": 39744
+    },
+    {
+      "name": "blocks.0.mlp.0.weight",
+      "shape": [
+        384,
+        96
+      ],
+      "dtype": "float32",
+      "numel": 36864,
+      "offset_bytes_fp32": 79872,
+      "offset_bytes_fp16": 39936
+    },
+    {
+      "name": "blocks.0.mlp.0.bias",
+      "shape": [
+        384
+      ],
+      "dtype": "float32",
+      "numel": 384,
+      "offset_bytes_fp32": 227328,
+      "offset_bytes_fp16": 113664
+    },
+    {
+      "name": "blocks.0.mlp.2.weight",
+      "shape": [
+        96,
+        384
+      ],
+      "dtype": "float32",
+      "numel": 36864,
+      "offset_bytes_fp32": 228864,
+      "offset_bytes_fp16": 114432
+    },
+    {
+      "name": "blocks.0.mlp.2.bias",
+      "shape": [
+        96
+      ],
+      "dtype": "float32",
+      "numel": 96,
+      "offset_bytes_fp32": 376320,
+      "offset_bytes_fp16": 188160
+    },
+    {
+      "name": "output_norm.weight",
+      "shape": [
+        96
+      ],
+      "dtype": "float32",
+      "numel": 96,
+      "offset_bytes_fp32": 376704,
+      "offset_bytes_fp16": 188352
+    },
+    {
+      "name": "output_norm.bias",
+      "shape": [
+        96
+      ],
+      "dtype": "float32",
+      "numel": 96,
+      "offset_bytes_fp32": 377088,
+      "offset_bytes_fp16": 188544
+    },
+    {
+      "name": "direction_head.0.weight",
+      "shape": [
+        96,
+        96
+      ],
+      "dtype": "float32",
+      "numel": 9216,
+      "offset_bytes_fp32": 377472,
+      "offset_bytes_fp16": 188736
+    },
+    {
+      "name": "direction_head.0.bias",
+      "shape": [
+        96
+      ],
+      "dtype": "float32",
+      "numel": 96,
+      "offset_bytes_fp32": 414336,
+      "offset_bytes_fp16": 207168
+    },
+    {
+      "name": "direction_head.2.weight",
+      "shape": [
+        3,
+        96
+      ],
+      "dtype": "float32",
+      "numel": 288,
+      "offset_bytes_fp32": 414720,
+      "offset_bytes_fp16": 207360
+    },
+    {
+      "name": "direction_head.2.bias",
+      "shape": [
+        3
+      ],
+      "dtype": "float32",
+      "numel": 3,
+      "offset_bytes_fp32": 415872,
+      "offset_bytes_fp16": 207936
+    },
+    {
+      "name": "scale_head.0.weight",
+      "shape": [
+        96,
+        96
+      ],
+      "dtype": "float32",
+      "numel": 9216,
+      "offset_bytes_fp32": 415884,
+      "offset_bytes_fp16": 207942
+    },
+    {
+      "name": "scale_head.0.bias",
+      "shape": [
+        96
+      ],
+      "dtype": "float32",
+      "numel": 96,
+      "offset_bytes_fp32": 452748,
+      "offset_bytes_fp16": 226374
+    },
+    {
+      "name": "scale_head.2.weight",
+      "shape": [
+        3,
+        96
+      ],
+      "dtype": "float32",
+      "numel": 288,
+      "offset_bytes_fp32": 453132,
+      "offset_bytes_fp16": 226566
+    },
+    {
+      "name": "scale_head.2.bias",
+      "shape": [
+        3
+      ],
+      "dtype": "float32",
+      "numel": 3,
+      "offset_bytes_fp32": 454284,
+      "offset_bytes_fp16": 227142
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "drapeform.batch-bake-readiness.v1",
+  "track_a_gate": {
+    "verified": false,
+    "evidence": "no bake report with mode=cuda_nedo + success status found"
+  },
+  "skus_queued": 1,
+  "pending": [
+    "printful:high-waisted-bikini"
+  ],
+  "queue_state": "/home/mehul/.cache/drapeform/bake-queue-state.json",
+  "thresholds": {
+    "max_seam_gap_mm": 2.0,
+    "max_dfg_bytes": 1500000,
+    "min_poster_bytes": 10240,
+    "nan_count": 0,
+    "penetrations": 0,
+    "require_webgl2_fallback": true
+  }
+}

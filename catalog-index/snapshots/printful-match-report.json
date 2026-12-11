@@ -1,0 +1,95 @@
+{
+ "schema": "drapeform.printful-match-report.v1",
+ "matched_exact": 15,
+ "local_garments": 22,
+ "matches": {
+  "bandeau-bikini-set": {
+   "printful_catalog_product_id": 870,
+   "confidence": "exact"
+  },
+  "bandeau-bikini-top": {
+   "printful_catalog_product_id": 871,
+   "confidence": "exact"
+  },
+  "biker-short": {
+   "printful_catalog_product_id": 507,
+   "confidence": "exact"
+  },
+  "capri-leggings": {
+   "printful_catalog_product_id": 221,
+   "confidence": "exact"
+  },
+  "cushioned-crew-socks": {
+   "printful_catalog_product_id": null,
+   "confidence": "nearest:502 (embroidered crew socks, different technique)"
+  },
+  "high-waisted-bikini-bottom": {
+   "printful_catalog_product_id": 470,
+   "confidence": "exact"
+  },
+  "high-waisted-bikini-set": {
+   "printful_catalog_product_id": 468,
+   "confidence": "exact"
+  },
+  "high-waisted-bikini-top": {
+   "printful_catalog_product_id": null,
+   "confidence": "unmatched (no standalone AOP high-waisted top)"
+  },
+  "knitted-cardigan": {
+   "printful_catalog_product_id": 781,
+   "confidence": "exact"
+  },
+  "legging-fabric-shorts": {
+   "printful_catalog_product_id": null,
+   "confidence": "unmatched"
+  },
+  "long-sleeve-crop-top": {
+   "printful_catalog_product_id": 631,
+   "confidence": "exact"
+  },
+  "long-sleeve-pajama": {
+   "printful_catalog_product_id": 827,
+   "confidence": "exact (top only)"
+  },
+  "mind-length-socks": {
+   "printful_catalog_product_id": null,
+   "confidence": "nearest:882 (sublimation socks)"
+  },
+  "short-sleeve-pajama": {
+   "printful_catalog_product_id": 828,
+   "confidence": "exact (top only)"
+  },
+  "string-bikini": {
+   "printful_catalog_product_id": 667,
+   "confidence": "exact"
+  },
+  "string-bikini-bottom": {
+   "printful_catalog_product_id": 669,
+   "confidence": "exact"
+  },
+  "unisex-athletic-long-shorts": {
+   "printful_catalog_product_id": 332,
+   "confidence": "exact"
+  },
+  "v-cut-bikini-bottom": {
+   "printful_catalog_product_id": 872,
+   "confidence": "exact"
+  },
+  "women-briefs": {
+   "printful_catalog_product_id": null,
+   "confidence": "nearest:428 (boxer briefs)"
+  },
+  "women-relaxed-shorts": {
+   "printful_catalog_product_id": null,
+   "confidence": "nearest:830 (pajama shorts)"
+  },
+  "womens-casual-shorts": {
+   "printful_catalog_product_id": null,
+   "confidence": "unmatched"
+  },
+  "yoga-capri-leggings": {
+   "printful_catalog_product_id": 280,
+   "confidence": "exact"
+  }
+ }
+}

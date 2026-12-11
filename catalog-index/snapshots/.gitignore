@@ -1,0 +1,3 @@
+# Raw provider catalog dumps are large and reproducible: keep them local.
+# The curated metadata snapshot (printful.snapshot.json) stays tracked.
+*.catalog.snapshot.json

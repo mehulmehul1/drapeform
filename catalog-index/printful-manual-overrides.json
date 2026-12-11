@@ -1,0 +1,53 @@
+{
+  "schema": "drapeform.printful-manual-overrides.v1",
+  "notes": "Human-reviewed resolution for local garments whose Printful counterpart was not matched by fuzzy slug matching. 'custom_unmatched' means no exact AOP catalog product exists for that local template; the nearest candidate is recorded for future re-checks.",
+  "overrides": {
+    "high-waisted-bikini-top": {
+      "printful_catalog_product_id": null,
+      "status": "custom_unmatched",
+      "nearest_candidate": 871,
+      "nearest_candidate_name": "All-Over Print Bandeau Bikini Top",
+      "reason": "Printful v2 catalog has no standalone AOP high-waisted bikini top; only the set (468) and bottom (470)."
+    },
+    "cushioned-crew-socks": {
+      "printful_catalog_product_id": null,
+      "status": "custom_unmatched",
+      "nearest_candidate": 502,
+      "nearest_candidate_name": "Embroidered Crew Socks | SOCCO SC200",
+      "reason": "Only embroidery/subimation socks are listed; the local AOP cushioned crew sock template has no AOP counterpart."
+    },
+    "mind-length-socks": {
+      "printful_catalog_product_id": null,
+      "status": "custom_unmatched",
+      "nearest_candidate": 882,
+      "nearest_candidate_name": "Sublimation Socks",
+      "reason": "Local mid-length socks are AOP; Printful lists sublimation socks only."
+    },
+    "women-briefs": {
+      "printful_catalog_product_id": null,
+      "status": "custom_unmatched",
+      "nearest_candidate": 428,
+      "nearest_candidate_name": "All-Over Print Boxer Briefs",
+      "reason": "No women's briefs in the v2 catalog; boxer briefs are a different pattern."
+    },
+    "women-relaxed-shorts": {
+      "printful_catalog_product_id": null,
+      "status": "custom_unmatched",
+      "nearest_candidate": 830,
+      "nearest_candidate_name": "All-Over Print Women's Pajama Shorts",
+      "reason": "No AOP relaxed shorts product; pajama shorts differ in panel topology (no waistband, no pockets)."
+    },
+    "womens-casual-shorts": {
+      "printful_catalog_product_id": null,
+      "status": "custom_unmatched",
+      "nearest_candidate": null,
+      "reason": "No AOP women's casual shorts in the v2 catalog."
+    },
+    "legging-fabric-shorts": {
+      "printful_catalog_product_id": null,
+      "status": "custom_unmatched",
+      "nearest_candidate": null,
+      "reason": "No legging-fabric shorts product in the v2 catalog."
+    }
+  }
+}

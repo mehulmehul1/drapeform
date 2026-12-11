@@ -1,0 +1,3468 @@
+{
+  "schema": "drapeform.local-templates-index.v1",
+  "generator": "packages/factory-python/scripts/index_local_templates.py",
+  "roots": [
+    {
+      "name": "printfiles",
+      "path_hint": "<LOCAL_TEMPLATES_PATH>/printfiles"
+    }
+  ],
+  "summary": {
+    "template_roots": 1,
+    "files_scanned": 331,
+    "unique_by_sha256": 195,
+    "duplicate_files": 136,
+    "total_bytes": 452408624,
+    "by_extension": {
+      ".ai": 5,
+      ".pdf": 12,
+      ".png": 218,
+      ".psd": 96
+    },
+    "garments": 22,
+    "auxiliary_only_skipped": [
+      "all-png",
+      "inside-label-2-5-1"
+    ]
+  },
+  "garments": [
+    {
+      "provider": "printful",
+      "garment_slug": "bandeau-bikini-set",
+      "panel_count": 5,
+      "panels": [
+        {
+          "panel_id": "bottom_back",
+          "canonical_path": "All_PNG_Templates/Bandeau_bikini_set_customer_template__Bandeau_bikini_bottom_back_customer_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 3900,
+          "dpi": 150.01239999999999,
+          "sha256": "ce30c6ad24e2f6283f4352e956868c0466cfbae757effdedfd0cbbd0ef2e9dc8",
+          "bytes": 568854,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 8759976.88293457,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                3892.3828125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "Bandeau_bikini_set_customer_template/Bandeau_bikini_bottom_back_customer_template.png",
+            "Bandeau_bikini_set_customer_template/Bandeau_bikini_bottom_back_customer_template.psd"
+          ]
+        },
+        {
+          "panel_id": "bottom_front",
+          "canonical_path": "All_PNG_Templates/Bandeau_bikini_set_customer_template__Bandeau_bikini_bottom_front_customer_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 3900,
+          "dpi": 150.01239999999999,
+          "sha256": "5f8b6b67502692245ee683053fed7133cd07b4c0b26b796453e5c20e5a6c5a3c",
+          "bytes": 524764,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 10664592.13256836,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                3892.3828125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "Bandeau_bikini_set_customer_template/Bandeau_bikini_bottom_front_customer_template.png",
+            "Bandeau_bikini_set_customer_template/Bandeau_bikini_bottom_front_customer_template.psd"
+          ]
+        },
+        {
+          "panel_id": "front",
+          "canonical_path": "All_PNG_Templates/Bandeau_bikini_set_customer_template__Bandeau_bikini_front_top_customer_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 3900,
+          "dpi": 150.01239999999999,
+          "sha256": "0b9aa85fe3087fab9fa8d7c7e46ccdb5daf752e00020ee1e747910eb1a26ca9c",
+          "bytes": 399107,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 10239526.290893555,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                3892.3828125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "Bandeau_bikini_set_customer_template/Bandeau_bikini_front_top_customer_template.png"
+          ]
+        },
+        {
+          "panel_id": "top_back",
+          "canonical_path": "All_PNG_Templates/Bandeau_bikini_set_customer_template__Bandeau_bikini_top_back_customer_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 3900,
+          "dpi": 150.01239999999999,
+          "sha256": "0fe3e8f1878efef59ad73e1885542239ad67f1b023f29aa3aed20860cb1695cd",
+          "bytes": 378599,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 11499928.321838379,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                3892.3828125
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 150972.06115722656,
+              "bbox_px": [
+                815.0390625,
+                1584.375,
+                3077.34375,
+                2285.15625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "Bandeau_bikini_set_customer_template/Bandeau_bikini_top_back_customer_template.png",
+            "Bandeau_bikini_set_customer_template/Bandeau_bikini_top_back_customer_template.psd"
+          ]
+        },
+        {
+          "panel_id": "top_front",
+          "canonical_path": "Bandeau_bikini_set_customer_template/Bandeau_bikini_top_front_customer_template.psd",
+          "ext": ".psd",
+          "width_px": 3900,
+          "height_px": 3900,
+          "dpi": null,
+          "sha256": "b191f106c14d839402ef8a3d1e056dc99b407d57d5604015bdd2622a0c4f984a",
+          "bytes": 3766434,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 10239526.290893555,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                3892.3828125
+              ]
+            }
+          ],
+          "duplicate_paths": []
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "All_PNG_Templates/Bandeau_bikini_set_customer_template__Inside_label_customer_template.png",
+          "ext": ".png",
+          "bytes": 9098,
+          "sha256": "6c54d5e21a36ad92c1be5f8b761b883cf417aa8429babe95e6d377d9bd3eb2f3",
+          "kind": "print_mark"
+        },
+        {
+          "path": "Bandeau_bikini_set_customer_template/Inside_label_customer_template.png",
+          "ext": ".png",
+          "bytes": 9098,
+          "sha256": "6c54d5e21a36ad92c1be5f8b761b883cf417aa8429babe95e6d377d9bd3eb2f3",
+          "kind": "print_mark"
+        },
+        {
+          "path": "Bandeau_bikini_set_customer_template/Inside_label_customer_template.psd",
+          "ext": ".psd",
+          "bytes": 74763,
+          "sha256": "9827f1a5ebf0fe6e44d75af5bb03c67519f06e8adb152969733bfb7429413d98",
+          "kind": "print_mark"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": []
+      },
+      "has_vector_cutline": false,
+      "file_count": 15
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "bandeau-bikini-top",
+      "panel_count": 3,
+      "panels": [
+        {
+          "panel_id": "front",
+          "canonical_path": "All_PNG_Templates/Bandeau_bikini_top_customer_template__Bandeau_bikini_front_top_customer_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 3900,
+          "dpi": 150.01239999999999,
+          "sha256": "0b9aa85fe3087fab9fa8d7c7e46ccdb5daf752e00020ee1e747910eb1a26ca9c",
+          "bytes": 399107,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 10239526.290893555,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                3892.3828125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "Bandeau_bikini_top_customer_template/Bandeau_bikini_front_top_customer_template.png"
+          ]
+        },
+        {
+          "panel_id": "top_back",
+          "canonical_path": "All_PNG_Templates/Bandeau_bikini_top_customer_template__Bandeau_bikini_top_back_customer_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 3900,
+          "dpi": 150.01239999999999,
+          "sha256": "0fe3e8f1878efef59ad73e1885542239ad67f1b023f29aa3aed20860cb1695cd",
+          "bytes": 378599,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 11499928.321838379,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                3892.3828125
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 150972.06115722656,
+              "bbox_px": [
+                815.0390625,
+                1584.375,
+                3077.34375,
+                2285.15625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "Bandeau_bikini_top_customer_template/Bandeau_bikini_top_back_customer_template.png",
+            "Bandeau_bikini_top_customer_template/Bandeau_bikini_top_back_customer_template.psd"
+          ]
+        },
+        {
+          "panel_id": "top_front",
+          "canonical_path": "Bandeau_bikini_top_customer_template/Bandeau_bikini_top_front_customer_template.psd",
+          "ext": ".psd",
+          "width_px": 3900,
+          "height_px": 3900,
+          "dpi": null,
+          "sha256": "b191f106c14d839402ef8a3d1e056dc99b407d57d5604015bdd2622a0c4f984a",
+          "bytes": 3766434,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 10239526.290893555,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                3892.3828125
+              ]
+            }
+          ],
+          "duplicate_paths": []
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "All_PNG_Templates/Bandeau_bikini_top_customer_template__Inside_label_customer_template.png",
+          "ext": ".png",
+          "bytes": 9098,
+          "sha256": "6c54d5e21a36ad92c1be5f8b761b883cf417aa8429babe95e6d377d9bd3eb2f3",
+          "kind": "print_mark"
+        },
+        {
+          "path": "Bandeau_bikini_top_customer_template/Inside_label_customer_template.png",
+          "ext": ".png",
+          "bytes": 9098,
+          "sha256": "6c54d5e21a36ad92c1be5f8b761b883cf417aa8429babe95e6d377d9bd3eb2f3",
+          "kind": "print_mark"
+        },
+        {
+          "path": "Bandeau_bikini_top_customer_template/Inside_label_customer_template.psd",
+          "ext": ".psd",
+          "bytes": 74763,
+          "sha256": "9827f1a5ebf0fe6e44d75af5bb03c67519f06e8adb152969733bfb7429413d98",
+          "kind": "print_mark"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": []
+      },
+      "has_vector_cutline": false,
+      "file_count": 9
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "biker-short",
+      "panel_count": 5,
+      "panels": [
+        {
+          "panel_id": "back",
+          "canonical_path": "All_PNG_Templates/AOP_Biker_Short_guideline__AOP_Biker_Shorts_back_waist_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 3000,
+          "dpi": 150.01239999999999,
+          "sha256": "64285bd73f341efb593bcda293f091e827392f1a13c5d8a67c74cf592e532a58",
+          "bytes": 269637,
+          "island_count": 3,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 7154926.872253417,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                2985.9375
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 120162.62054443358,
+              "bbox_px": [
+                1637.6953125,
+                883.59375,
+                2254.6875,
+                1173.046875
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 101711.76910400389,
+              "bbox_px": [
+                1211.1328125,
+                1850.9765625,
+                2681.25,
+                2803.125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_Biker_Short_guideline/Customer template/AOP_Biker_Shorts_back_waist_template.png",
+            "AOP_Biker_Short_guideline/Customer template/Photoshop/AOP_Biker_Shorts_back_waist_template.psd"
+          ]
+        },
+        {
+          "panel_id": "front",
+          "canonical_path": "All_PNG_Templates/AOP_Biker_Short_guideline__AOP_Biker_Shorts_front_waist_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 3000,
+          "dpi": 150.01239999999999,
+          "sha256": "f82560f4ab9bd83e1a0016c80c4d270c20afd175430646abb14d8693462434a1",
+          "bytes": 293506,
+          "island_count": 3,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 6368212.738037108,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                2985.9375
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 119060.21118164061,
+              "bbox_px": [
+                1645.3125,
+                891.2109375,
+                2247.0703125,
+                1180.6640625
+              ]
+            },
+            {
+              "label": 10,
+              "area_px_src": 73513.29803466797,
+              "bbox_px": [
+                875.9765625,
+                2087.109375,
+                3016.40625,
+                2803.125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_Biker_Short_guideline/Customer template/AOP_Biker_Shorts_front_waist_template.png",
+            "AOP_Biker_Short_guideline/Customer template/Photoshop/AOP_Biker_Shorts_front_waist_template.psd"
+          ]
+        },
+        {
+          "panel_id": "leg_left",
+          "canonical_path": "All_PNG_Templates/AOP_Biker_Short_guideline__AOP_Biker_Shorts_Left_leg_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 3000,
+          "dpi": null,
+          "sha256": "b24f01adc79da8eb459734d0026b9c98446db60a253907b403cd92fba5467556",
+          "bytes": 241245,
+          "island_count": 6,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 3008127.021789551,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                2985.9375
+              ]
+            },
+            {
+              "label": 17,
+              "area_px_src": 142326.85089111328,
+              "bbox_px": [
+                1645.3125,
+                883.59375,
+                2247.0703125,
+                1302.5390625
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 126661.03363037108,
+              "bbox_px": [
+                616.9921875,
+                182.8125,
+                3275.390625,
+                2704.1015625
+              ]
+            },
+            {
+              "label": 21,
+              "area_px_src": 30635.375976562496,
+              "bbox_px": [
+                1896.6796875,
+                1378.7109375,
+                2361.328125,
+                1508.203125
+              ]
+            },
+            {
+              "label": 24,
+              "area_px_src": 16013.946533203123,
+              "bbox_px": [
+                1645.3125,
+                1393.9453125,
+                1858.59375,
+                1477.734375
+              ]
+            },
+            {
+              "label": 18,
+              "area_px_src": 15491.752624511717,
+              "bbox_px": [
+                1645.3125,
+                1203.515625,
+                1835.7421875,
+                1302.5390625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_Biker_Short_guideline__Photoshop__AOP_Biker_Shorts_Left_leg_template.png",
+            "AOP_Biker_Short_guideline/Customer template/AOP_Biker_Shorts_Left_leg_template.png",
+            "AOP_Biker_Short_guideline/Customer template/Photoshop/AOP_Biker_Shorts_Left_leg_template.png"
+          ]
+        },
+        {
+          "panel_id": "leg_right",
+          "canonical_path": "All_PNG_Templates/AOP_Biker_Short_guideline__AOP_Biker_Shorts_Right_leg_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 3000,
+          "dpi": null,
+          "sha256": "c377b661b8e4d6978828b944f191ce1777dfe95fb15f920cfe256d891dab7713",
+          "bytes": 242118,
+          "island_count": 7,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 3008359.1079711914,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                2985.9375
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 126661.03363037108,
+              "bbox_px": [
+                616.9921875,
+                182.8125,
+                3275.390625,
+                2696.484375
+              ]
+            },
+            {
+              "label": 17,
+              "area_px_src": 119408.34045410155,
+              "bbox_px": [
+                1645.3125,
+                883.59375,
+                2247.0703125,
+                1195.8984375
+              ]
+            },
+            {
+              "label": 22,
+              "area_px_src": 30171.203613281246,
+              "bbox_px": [
+                1896.6796875,
+                1378.7109375,
+                2361.328125,
+                1500.5859375
+              ]
+            },
+            {
+              "label": 19,
+              "area_px_src": 23324.661254882812,
+              "bbox_px": [
+                1850.9765625,
+                1211.1328125,
+                2163.28125,
+                1310.15625
+              ]
+            },
+            {
+              "label": 25,
+              "area_px_src": 15665.817260742186,
+              "bbox_px": [
+                1645.3125,
+                1401.5625,
+                1858.59375,
+                1485.3515625
+              ]
+            },
+            {
+              "label": 18,
+              "area_px_src": 15433.73107910156,
+              "bbox_px": [
+                1645.3125,
+                1211.1328125,
+                1835.7421875,
+                1310.15625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_Biker_Short_guideline__Photoshop__AOP_Biker_Shorts_Right_leg_template.png",
+            "AOP_Biker_Short_guideline/Customer template/AOP_Biker_Shorts_Right_leg_template.png",
+            "AOP_Biker_Short_guideline/Customer template/Photoshop/AOP_Biker_Shorts_Right_leg_template.png"
+          ]
+        },
+        {
+          "panel_id": "pocket",
+          "canonical_path": "All_PNG_Templates/AOP_Biker_Short_guideline__AOP_Biker_Shorts_pocket_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 1500,
+          "dpi": 150.01239999999999,
+          "sha256": "4694f6c8ced8731ae935ff2100bb4b547654d594e31df8e60cef8ccc33addbf6",
+          "bytes": 177324,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 4021183.2046508784,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                1485.3515625
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 23150.596618652344,
+              "bbox_px": [
+                1850.9765625,
+                457.03125,
+                2163.28125,
+                556.0546875
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_Biker_Short_guideline/Customer template/AOP_Biker_Shorts_pocket_template.png",
+            "AOP_Biker_Short_guideline/Customer template/Photoshop/AOP_Biker_Shorts_pocket_template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "AOP_Biker_Short_guideline/Biker_shorts_guideline.pdf",
+          "ext": ".pdf",
+          "bytes": 385800,
+          "sha256": "6af4adb62450f7ef0d5120328ef4e525646002673f0c2ce0527086ca5f344f3a",
+          "kind": "guideline_pdf"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": [
+          "AOP_Biker_Short_guideline/Biker_shorts_guideline.pdf"
+        ]
+      },
+      "has_vector_cutline": true,
+      "file_count": 18
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "capri-leggings",
+      "panel_count": 1,
+      "panels": [
+        {
+          "panel_id": "main",
+          "canonical_path": "All_PNG_Templates/capri leggings__All-over-capri-leggings-template.png",
+          "ext": ".png",
+          "width_px": 7050,
+          "height_px": 5250,
+          "dpi": 150.01239999999999,
+          "sha256": "d172d29b005eb7464fc6d2b30a8a360c16c27c31529542ab857352c3d7741283",
+          "bytes": 1013060,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 12721021.785736086,
+              "bbox_px": [
+                0.0,
+                0.0,
+                7036.23046875,
+                5232.421875
+              ]
+            },
+            {
+              "label": 368,
+              "area_px_src": 79631.99615478516,
+              "bbox_px": [
+                1074.0234375,
+                4778.02734375,
+                1652.34375,
+                4970.80078125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "capri leggings/templates/All-over-capri-leggings-template.png",
+            "capri leggings/templates/All-over-capri-leggings-template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "capri leggings/All-over-Capri-Leggings-guideline.pdf",
+          "ext": ".pdf",
+          "bytes": 1042582,
+          "sha256": "19f6f7e6e4b5b9415bf5a4566f13dd55a00a2e02f10d75af6e482a7b6a1ae845",
+          "kind": "guideline_pdf"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": [
+          "capri leggings/All-over-Capri-Leggings-guideline.pdf"
+        ]
+      },
+      "has_vector_cutline": true,
+      "file_count": 4
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "cushioned-crew-socks",
+      "panel_count": 1,
+      "panels": [
+        {
+          "panel_id": "main",
+          "canonical_path": "cushioned crew socks/ThreadStudio_DTGSocks_Template.psd",
+          "ext": ".psd",
+          "width_px": 6100,
+          "height_px": 5253,
+          "dpi": null,
+          "sha256": "b6964fd0630f317c0928a64cfb7af654c3e97a51ff79c684e6238eead2ff2161",
+          "bytes": 19825068,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 15738848.876953125,
+              "bbox_px": [
+                0.0,
+                0.0,
+                2990.4296875,
+                5230.2734375
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 15738848.876953125,
+              "bbox_px": [
+                3097.65625,
+                0.0,
+                6088.0859375,
+                5230.2734375
+              ]
+            }
+          ],
+          "duplicate_paths": []
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "cushioned crew socks/ThreadStudio_DTGSocks_Template.ai",
+          "ext": ".ai",
+          "bytes": 649367,
+          "sha256": "87999a63fa6e92ef291082a4f159ed559d6e523f9b39c34d04283bbcc7aab1e6",
+          "kind": "source_vector"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [
+          "cushioned crew socks/ThreadStudio_DTGSocks_Template.ai"
+        ],
+        "pdf": []
+      },
+      "has_vector_cutline": true,
+      "file_count": 2
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "high-waisted-bikini-bottom",
+      "panel_count": 2,
+      "panels": [
+        {
+          "panel_id": "bottom_back",
+          "canonical_path": "AOP_High_Waisted_Bikini_Bottom_guideline/High_Waisted_Bikini_Bottom_Back_Template.png",
+          "ext": ".png",
+          "width_px": 3375,
+          "height_px": 2850,
+          "dpi": 150.01239999999999,
+          "sha256": "97ee1ed2a252c9a45774eb6b16d00867f47c0e748f5442d395288275a9b22e6e",
+          "bytes": 440570,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 4744065.999984741,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3368.408203125,
+                2841.064453125
+              ]
+            },
+            {
+              "label": 22,
+              "area_px_src": 25897.26448059082,
+              "bbox_px": [
+                1654.541015625,
+                777.83203125,
+                2023.681640625,
+                883.30078125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_High_Waisted_Bikini_Bottom_guideline__High_Waisted_Bikini_Bottom_Back_Template.png",
+            "All_PNG_Templates/AOP_High_Waisted_bikini_set_guideline__Bottom__High_Waisted_Bikini_Bottom_Back_Template.png",
+            "AOP_High_Waisted_Bikini_Bottom_guideline/High_Waisted_Bikini_Bottom_Back_Template.psd"
+          ]
+        },
+        {
+          "panel_id": "bottom_front",
+          "canonical_path": "AOP_High_Waisted_Bikini_Bottom_guideline/High_Waisted_Bikini_Bottom_Front_Template.png",
+          "ext": ".png",
+          "width_px": 3375,
+          "height_px": 2850,
+          "dpi": 150.01239999999999,
+          "sha256": "ae8b70224d23953d0192534983f5ecf402cedf30a782dba793b4ca980e3fa640",
+          "bytes": 412352,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 5505688.905715942,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3368.408203125,
+                2841.064453125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_High_Waisted_Bikini_Bottom_guideline__High_Waisted_Bikini_Bottom_Front_Template.png",
+            "All_PNG_Templates/AOP_High_Waisted_bikini_set_guideline__Bottom__High_Waisted_Bikini_Bottom_Front_Template.png",
+            "AOP_High_Waisted_Bikini_Bottom_guideline/High_Waisted_Bikini_Bottom_Front_Template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "AOP_High_Waisted_Bikini_Bottom_guideline/HIGH-WAISTED-BIKINI-BOTTOM-GUIDELINE.pdf",
+          "ext": ".pdf",
+          "bytes": 5515066,
+          "sha256": "c5c9cd3573565d3fa787e87d09069954d32b5c792a4056aecca4cabc6a540e46",
+          "kind": "guideline_pdf"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": [
+          "AOP_High_Waisted_Bikini_Bottom_guideline/HIGH-WAISTED-BIKINI-BOTTOM-GUIDELINE.pdf"
+        ]
+      },
+      "has_vector_cutline": true,
+      "file_count": 9
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "high-waisted-bikini-set",
+      "panel_count": 4,
+      "panels": [
+        {
+          "panel_id": "bottom_back",
+          "canonical_path": "AOP_High_Waisted_bikini_set_guideline/Bottom/High_Waisted_Bikini_Bottom_Back_Template.png",
+          "ext": ".png",
+          "width_px": 3375,
+          "height_px": 2850,
+          "dpi": 150.01239999999999,
+          "sha256": "97ee1ed2a252c9a45774eb6b16d00867f47c0e748f5442d395288275a9b22e6e",
+          "bytes": 440570,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 4744065.999984741,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3368.408203125,
+                2841.064453125
+              ]
+            },
+            {
+              "label": 22,
+              "area_px_src": 25897.26448059082,
+              "bbox_px": [
+                1654.541015625,
+                777.83203125,
+                2023.681640625,
+                883.30078125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_High_Waisted_bikini_set_guideline/Bottom/High_Waisted_Bikini_Bottom_Back_Template.psd"
+          ]
+        },
+        {
+          "panel_id": "bottom_front",
+          "canonical_path": "AOP_High_Waisted_bikini_set_guideline/Bottom/High_Waisted_Bikini_Bottom_Front_Template.png",
+          "ext": ".png",
+          "width_px": 3375,
+          "height_px": 2850,
+          "dpi": 150.01239999999999,
+          "sha256": "ae8b70224d23953d0192534983f5ecf402cedf30a782dba793b4ca980e3fa640",
+          "bytes": 412352,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 5505688.905715942,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3368.408203125,
+                2841.064453125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_High_Waisted_bikini_set_guideline/Bottom/High_Waisted_Bikini_Bottom_Front_Template.psd"
+          ]
+        },
+        {
+          "panel_id": "top_back",
+          "canonical_path": "All_PNG_Templates/AOP_High_Waisted_bikini_set_guideline__Top__High_Waisted_Bikini_Top_Back_Template.png",
+          "ext": ".png",
+          "width_px": 3375,
+          "height_px": 2850,
+          "dpi": 150.01239999999999,
+          "sha256": "51ffc9dde04ade1538c8737f0c30c8a73eb4b3edfa96f27e247c932d5530bffd",
+          "bytes": 274837,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 6409008.085727692,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3368.408203125,
+                2841.064453125
+              ]
+            },
+            {
+              "label": 18,
+              "area_px_src": 387242.31719970703,
+              "bbox_px": [
+                870.1171875,
+                1924.8046875,
+                2511.474609375,
+                2188.4765625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_High_Waisted_bikini_set_guideline/Top/High_Waisted_Bikini_Top_Back_Template.png",
+            "AOP_High_Waisted_bikini_set_guideline/Top/High_Waisted_Bikini_Top_Back_Template.psd"
+          ]
+        },
+        {
+          "panel_id": "top_front",
+          "canonical_path": "All_PNG_Templates/AOP_High_Waisted_bikini_set_guideline__Top__High_Waisted_Bikini_Top_Front_Template.png",
+          "ext": ".png",
+          "width_px": 3375,
+          "height_px": 2850,
+          "dpi": 150.01239999999999,
+          "sha256": "1f738deb9c312aa2b5605c77e6f5ac3b2beff4139316eb102b50718da8c32b7e",
+          "bytes": 458674,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 4936861.574649811,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3368.408203125,
+                2841.064453125
+              ]
+            },
+            {
+              "label": 7,
+              "area_px_src": 513947.7252960205,
+              "bbox_px": [
+                540.52734375,
+                962.40234375,
+                2827.880859375,
+                2280.76171875
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_High_Waisted_bikini_set_guideline/Top/High_Waisted_Bikini_Top_Front_Template.png",
+            "AOP_High_Waisted_bikini_set_guideline/Top/High_Waisted_Bikini_Top_Front_Template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "AOP_High_Waisted_bikini_set_guideline/HIGH-WAISTED-BIKINI-GUIDELINE.pdf",
+          "ext": ".pdf",
+          "bytes": 3957041,
+          "sha256": "4b23cc653e892abe33aa42baf6804a81c75121606721dd21e175560dea642cfd",
+          "kind": "guideline_pdf"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": [
+          "AOP_High_Waisted_bikini_set_guideline/HIGH-WAISTED-BIKINI-GUIDELINE.pdf"
+        ]
+      },
+      "has_vector_cutline": true,
+      "file_count": 11
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "high-waisted-bikini-top",
+      "panel_count": 2,
+      "panels": [
+        {
+          "panel_id": "top_back",
+          "canonical_path": "AOP_High_Waisted_bikini_top_guideline/High_Waisted_Bikini_Top_Back_Template.png",
+          "ext": ".png",
+          "width_px": 3375,
+          "height_px": 2850,
+          "dpi": 150.01239999999999,
+          "sha256": "51ffc9dde04ade1538c8737f0c30c8a73eb4b3edfa96f27e247c932d5530bffd",
+          "bytes": 274837,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 6409008.085727692,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3368.408203125,
+                2841.064453125
+              ]
+            },
+            {
+              "label": 18,
+              "area_px_src": 387242.31719970703,
+              "bbox_px": [
+                870.1171875,
+                1924.8046875,
+                2511.474609375,
+                2188.4765625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_High_Waisted_bikini_top_guideline__High_Waisted_Bikini_Top_Back_Template.png",
+            "AOP_High_Waisted_bikini_top_guideline/High_Waisted_Bikini_Top_Back_Template.psd"
+          ]
+        },
+        {
+          "panel_id": "top_front",
+          "canonical_path": "AOP_High_Waisted_bikini_top_guideline/High_Waisted_Bikini_Top_Front_Template.png",
+          "ext": ".png",
+          "width_px": 3375,
+          "height_px": 2850,
+          "dpi": 150.01239999999999,
+          "sha256": "1f738deb9c312aa2b5605c77e6f5ac3b2beff4139316eb102b50718da8c32b7e",
+          "bytes": 458674,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 4936861.574649811,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3368.408203125,
+                2841.064453125
+              ]
+            },
+            {
+              "label": 7,
+              "area_px_src": 513947.7252960205,
+              "bbox_px": [
+                540.52734375,
+                962.40234375,
+                2827.880859375,
+                2280.76171875
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_High_Waisted_bikini_top_guideline__High_Waisted_Bikini_Top_Front_Template.png",
+            "AOP_High_Waisted_bikini_top_guideline/High_Waisted_Bikini_Top_Front_Template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "AOP_High_Waisted_bikini_top_guideline/PADDED-BIKINI-TOP-GUIDELINE.pdf",
+          "ext": ".pdf",
+          "bytes": 4678631,
+          "sha256": "e27670598b25e6123a26b2b6de0e275735023c87feddab73021e545f30cf8568",
+          "kind": "guideline_pdf"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": [
+          "AOP_High_Waisted_bikini_top_guideline/PADDED-BIKINI-TOP-GUIDELINE.pdf"
+        ]
+      },
+      "has_vector_cutline": true,
+      "file_count": 7
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "knitted-cardigan",
+      "panel_count": 4,
+      "panels": [
+        {
+          "panel_id": "back",
+          "canonical_path": "All_PNG_Templates/Knitted_Cardigan_customer_templates__2XL__Knitted_cardigan_Back_2XL.png",
+          "ext": ".png",
+          "width_px": 576,
+          "height_px": 663,
+          "dpi": 96.012,
+          "sha256": "9118a42dbd1342c614ff4408e8297723309f9cc5e9442cfc618d40f12768dbc5",
+          "bytes": 38179,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 150793.30838012692,
+              "bbox_px": [
+                0.0,
+                0.0,
+                573.650390625,
+                661.705078125
+              ]
+            },
+            {
+              "label": 47,
+              "area_px_src": 12047.970829010008,
+              "bbox_px": [
+                139.8515625,
+                404.015625,
+                424.734375,
+                449.337890625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__2XS__Knitted_cardigan_Back_2XS.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__3XL__Knitted_cardigan_Back_3XL.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__3XS__Knitted_cardigan_Back_3XS.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__L__Knitted_cardigan_Back_L.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__M__Knitted_cardigan_Back_M.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__S__Knitted_cardigan_Back_S.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__XL__Knitted_cardigan_Back_XL.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__XS__Knitted_cardigan_Back_XS.png",
+            "Knitted_Cardigan_customer_templates/2XL/Knitted_cardigan_Back_2XL.png",
+            "Knitted_Cardigan_customer_templates/2XS/Knitted_cardigan_Back_2XS.png",
+            "Knitted_Cardigan_customer_templates/3XL/Knitted_cardigan_Back_3XL.png",
+            "Knitted_Cardigan_customer_templates/3XS/Knitted_cardigan_Back_3XS.png",
+            "Knitted_Cardigan_customer_templates/L/Knitted_cardigan_Back_L.png",
+            "Knitted_Cardigan_customer_templates/M/Knitted_cardigan_Back_M.png",
+            "Knitted_Cardigan_customer_templates/S/Knitted_cardigan_Back_S.png",
+            "Knitted_Cardigan_customer_templates/XL/Knitted_cardigan_Back_XL.png",
+            "Knitted_Cardigan_customer_templates/XS/Knitted_cardigan_Back_XS.png",
+            "Knitted_Cardigan_customer_templates/2XL/Knitted_cardigan_Back_2XL.psd",
+            "Knitted_Cardigan_customer_templates/2XS/Knitted_cardigan_Back_2XS.psd",
+            "Knitted_Cardigan_customer_templates/3XL/Knitted_cardigan_Back_3XL.psd",
+            "Knitted_Cardigan_customer_templates/3XS/Knitted_cardigan_Back_3XS.psd",
+            "Knitted_Cardigan_customer_templates/L/Knitted_cardigan_Back_L.psd",
+            "Knitted_Cardigan_customer_templates/M/Knitted_cardigan_Back_M.psd",
+            "Knitted_Cardigan_customer_templates/S/Knitted_cardigan_Back_S.psd",
+            "Knitted_Cardigan_customer_templates/XL/Knitted_cardigan_Back_XL.psd",
+            "Knitted_Cardigan_customer_templates/XS/Knitted_cardigan_Back_XS.psd"
+          ]
+        },
+        {
+          "panel_id": "front",
+          "canonical_path": "All_PNG_Templates/Knitted_Cardigan_customer_templates__2XL__Knitted_cardigan_Front_2XL.png",
+          "ext": ".png",
+          "width_px": 576,
+          "height_px": 663,
+          "dpi": 96.012,
+          "sha256": "a0480f4b4d9e5bb5ae6a10d1388274efcea67be9c561cb5de5d8d59dbcb54c19",
+          "bytes": 53517,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 190191.93365478513,
+              "bbox_px": [
+                0.0,
+                0.0,
+                573.650390625,
+                661.705078125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__2XS__Knitted_cardigan_Front_2XS.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__3XL__Knitted_cardigan_Front_3XL.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__3XS__Knitted_cardigan_Front_3XS.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__L__Knitted_cardigan_Front_L.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__M__Knitted_cardigan_Front_M.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__S__Knitted_cardigan_Front_S.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__XL__Knitted_cardigan_Front_XL.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__XS__Knitted_cardigan_Front_XS.png",
+            "Knitted_Cardigan_customer_templates/2XL/Knitted_cardigan_Front_2XL.png",
+            "Knitted_Cardigan_customer_templates/2XS/Knitted_cardigan_Front_2XS.png",
+            "Knitted_Cardigan_customer_templates/3XL/Knitted_cardigan_Front_3XL.png",
+            "Knitted_Cardigan_customer_templates/3XS/Knitted_cardigan_Front_3XS.png",
+            "Knitted_Cardigan_customer_templates/L/Knitted_cardigan_Front_L.png",
+            "Knitted_Cardigan_customer_templates/M/Knitted_cardigan_Front_M.png",
+            "Knitted_Cardigan_customer_templates/S/Knitted_cardigan_Front_S.png",
+            "Knitted_Cardigan_customer_templates/XL/Knitted_cardigan_Front_XL.png",
+            "Knitted_Cardigan_customer_templates/XS/Knitted_cardigan_Front_XS.png",
+            "Knitted_Cardigan_customer_templates/2XL/Knitted_cardigan_Front_2XL.psd",
+            "Knitted_Cardigan_customer_templates/2XS/Knitted_cardigan_Front_2XS.psd",
+            "Knitted_Cardigan_customer_templates/3XL/Knitted_cardigan_Front_3XL.psd",
+            "Knitted_Cardigan_customer_templates/3XS/Knitted_cardigan_Front_3XS.psd",
+            "Knitted_Cardigan_customer_templates/L/Knitted_cardigan_Front_L.psd",
+            "Knitted_Cardigan_customer_templates/M/Knitted_cardigan_Front_M.psd",
+            "Knitted_Cardigan_customer_templates/S/Knitted_cardigan_Front_S.psd",
+            "Knitted_Cardigan_customer_templates/XL/Knitted_cardigan_Front_XL.psd",
+            "Knitted_Cardigan_customer_templates/XS/Knitted_cardigan_Front_XS.psd"
+          ]
+        },
+        {
+          "panel_id": "sleeve_left",
+          "canonical_path": "All_PNG_Templates/Knitted_Cardigan_customer_templates__2XL__Knitted_cardigan_Left_Sleeve_2XL.png",
+          "ext": ".png",
+          "width_px": 576,
+          "height_px": 663,
+          "dpi": 96.012,
+          "sha256": "29ab86a246405eb04eaacf0e23eb9f4802c9cda4547f24bc0aee8069ec694f88",
+          "bytes": 43285,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 273333.83172225946,
+              "bbox_px": [
+                0.0,
+                0.0,
+                573.650390625,
+                661.705078125
+              ]
+            },
+            {
+              "label": 33,
+              "area_px_src": 12002.696617126463,
+              "bbox_px": [
+                142.44140625,
+                404.015625,
+                426.029296875,
+                449.337890625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__2XS__Knitted_cardigan_Left_sleeve_2XS.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__3XL__Knitted_cardigan_Left_Sleeve_3XL.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__3XS__Knitted_cardigan_Left_sleeve_3XS.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__L__Knitted_cardigan_Left_sleeve_L.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__M__Knitted_cardigan_Left_sleeve_M.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__S__Knitted_cardigan_Left_sleeve_S.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__XL__Knitted_cardigan_Left_Sleeve_XL.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__XS__Knitted_cardigan_Left_sleeve_XS.png",
+            "Knitted_Cardigan_customer_templates/2XL/Knitted_cardigan_Left_Sleeve_2XL.png",
+            "Knitted_Cardigan_customer_templates/2XS/Knitted_cardigan_Left_sleeve_2XS.png",
+            "Knitted_Cardigan_customer_templates/3XL/Knitted_cardigan_Left_Sleeve_3XL.png",
+            "Knitted_Cardigan_customer_templates/3XS/Knitted_cardigan_Left_sleeve_3XS.png",
+            "Knitted_Cardigan_customer_templates/L/Knitted_cardigan_Left_sleeve_L.png",
+            "Knitted_Cardigan_customer_templates/M/Knitted_cardigan_Left_sleeve_M.png",
+            "Knitted_Cardigan_customer_templates/S/Knitted_cardigan_Left_sleeve_S.png",
+            "Knitted_Cardigan_customer_templates/XL/Knitted_cardigan_Left_Sleeve_XL.png",
+            "Knitted_Cardigan_customer_templates/XS/Knitted_cardigan_Left_sleeve_XS.png",
+            "Knitted_Cardigan_customer_templates/2XL/Knitted_cardigan_Left_Sleeve_2XL.psd",
+            "Knitted_Cardigan_customer_templates/2XS/Knitted_cardigan_Left_sleeve_2XS.psd",
+            "Knitted_Cardigan_customer_templates/3XL/Knitted_cardigan_Left_Sleeve_3XL.psd",
+            "Knitted_Cardigan_customer_templates/3XS/Knitted_cardigan_Left_sleeve_3XS.psd",
+            "Knitted_Cardigan_customer_templates/L/Knitted_cardigan_Left_sleeve_L.psd",
+            "Knitted_Cardigan_customer_templates/M/Knitted_cardigan_Left_sleeve_M.psd",
+            "Knitted_Cardigan_customer_templates/S/Knitted_cardigan_Left_sleeve_S.psd",
+            "Knitted_Cardigan_customer_templates/XL/Knitted_cardigan_Left_Sleeve_XL.psd",
+            "Knitted_Cardigan_customer_templates/XS/Knitted_cardigan_Left_sleeve_XS.psd"
+          ]
+        },
+        {
+          "panel_id": "sleeve_right",
+          "canonical_path": "All_PNG_Templates/Knitted_Cardigan_customer_templates__2XL__Knitted_cardigan_Right_Sleeve_2XL.png",
+          "ext": ".png",
+          "width_px": 576,
+          "height_px": 663,
+          "dpi": 96.012,
+          "sha256": "95a5eae9921d9d9e4d9d75bf414556c0d87e3108821bcc71d4d5f617ec939407",
+          "bytes": 43673,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 273593.73923492426,
+              "bbox_px": [
+                0.0,
+                0.0,
+                573.650390625,
+                661.705078125
+              ]
+            },
+            {
+              "label": 38,
+              "area_px_src": 12042.940361022947,
+              "bbox_px": [
+                142.44140625,
+                404.015625,
+                427.32421875,
+                449.337890625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__2XS__Knitted_cardigan_Right_sleeve_2XS.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__3XL__Knitted_cardigan_Right_Sleeve_3XL.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__3XS__Knitted_cardigan_Right_sleeve_3XS.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__L__Knitted_cardigan_Right_sleeve_L.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__M__Knitted_cardigan_Right_sleeve_M.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__S__Knitted_cardigan_Right_sleeve_S.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__XL__Knitted_cardigan_Right_Sleeve_XL.png",
+            "All_PNG_Templates/Knitted_Cardigan_customer_templates__XS__Knitted_cardigan_Right_sleeve_XS.png",
+            "Knitted_Cardigan_customer_templates/2XL/Knitted_cardigan_Right_Sleeve_2XL.png",
+            "Knitted_Cardigan_customer_templates/2XS/Knitted_cardigan_Right_sleeve_2XS.png",
+            "Knitted_Cardigan_customer_templates/3XL/Knitted_cardigan_Right_Sleeve_3XL.png",
+            "Knitted_Cardigan_customer_templates/3XS/Knitted_cardigan_Right_sleeve_3XS.png",
+            "Knitted_Cardigan_customer_templates/L/Knitted_cardigan_Right_sleeve_L.png",
+            "Knitted_Cardigan_customer_templates/M/Knitted_cardigan_Right_sleeve_M.png",
+            "Knitted_Cardigan_customer_templates/S/Knitted_cardigan_Right_sleeve_S.png",
+            "Knitted_Cardigan_customer_templates/XL/Knitted_cardigan_Right_Sleeve_XL.png",
+            "Knitted_Cardigan_customer_templates/XS/Knitted_cardigan_Right_sleeve_XS.png",
+            "Knitted_Cardigan_customer_templates/2XL/Knitted_cardigan_Right_Sleeve_2XL.psd",
+            "Knitted_Cardigan_customer_templates/2XS/Knitted_cardigan_Right_sleeve_2XS.psd",
+            "Knitted_Cardigan_customer_templates/3XL/Knitted_cardigan_Right_Sleeve_3XL.psd",
+            "Knitted_Cardigan_customer_templates/3XS/Knitted_cardigan_Right_sleeve_3XS.psd",
+            "Knitted_Cardigan_customer_templates/L/Knitted_cardigan_Right_sleeve_L.psd",
+            "Knitted_Cardigan_customer_templates/M/Knitted_cardigan_Right_sleeve_M.psd",
+            "Knitted_Cardigan_customer_templates/S/Knitted_cardigan_Right_sleeve_S.psd",
+            "Knitted_Cardigan_customer_templates/XL/Knitted_cardigan_Right_Sleeve_XL.psd",
+            "Knitted_Cardigan_customer_templates/XS/Knitted_cardigan_Right_sleeve_XS.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": []
+      },
+      "has_vector_cutline": false,
+      "file_count": 108
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "legging-fabric-shorts",
+      "panel_count": 1,
+      "panels": [
+        {
+          "panel_id": "main",
+          "canonical_path": "All_PNG_Templates/legging fabric shorts__all_over_shorts_template.png",
+          "ext": ".png",
+          "width_px": 8400,
+          "height_px": 3300,
+          "dpi": 150.01239999999999,
+          "sha256": "d87e60cd178cda91f229225e20c4274e292a58aad6aae84e003475a1a475903a",
+          "bytes": 954335,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 9336796.875,
+              "bbox_px": [
+                0.0,
+                0.0,
+                8383.59375,
+                3281.25
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 52487.1826171875,
+              "bbox_px": [
+                951.5625,
+                295.3125,
+                2182.03125,
+                590.625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "legging fabric shorts/template/all_over_shorts_template.png",
+            "legging fabric shorts/template/all_over_shorts_template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "All_PNG_Templates/legging fabric shorts__allover-shorts-custom-logo.png",
+          "ext": ".png",
+          "bytes": 20237,
+          "sha256": "62fd74899fe0aa56ee22b7817f909a773839e7113fbdcdca06c563d50c1ebc06",
+          "kind": "print_mark"
+        },
+        {
+          "path": "legging fabric shorts/ALL_OVER_SHORTS_GUIDELINE.pdf",
+          "ext": ".pdf",
+          "bytes": 815801,
+          "sha256": "3db9e3e6f7422d8f82c48adae03b56737ded7e2c601f55623d3b9c55d0e53ba7",
+          "kind": "guideline_pdf"
+        },
+        {
+          "path": "legging fabric shorts/template/allover-shorts-custom-logo.png",
+          "ext": ".png",
+          "bytes": 20237,
+          "sha256": "62fd74899fe0aa56ee22b7817f909a773839e7113fbdcdca06c563d50c1ebc06",
+          "kind": "print_mark"
+        },
+        {
+          "path": "legging fabric shorts/template/allover-shorts-custom-logo.psd",
+          "ext": ".psd",
+          "bytes": 120314,
+          "sha256": "7c427a704430fc5f0df8fbd12cd2d46f12f031cfdced1f123c3308da4d2cd720",
+          "kind": "print_mark"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": [
+          "legging fabric shorts/ALL_OVER_SHORTS_GUIDELINE.pdf"
+        ]
+      },
+      "has_vector_cutline": true,
+      "file_count": 7
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "long-sleeve-crop-top",
+      "panel_count": 4,
+      "panels": [
+        {
+          "panel_id": "sleeve_left",
+          "canonical_path": "All_PNG_Templates/Long Sleeve Crop Top Guidelines__Long_sleeve_crop_top_LEFT_SLEEVE_template.png",
+          "ext": ".png",
+          "width_px": 4200,
+          "height_px": 5100,
+          "dpi": 150.01239999999999,
+          "sha256": "d6a1e9890145cd0c1a765b6efef9aee5f1dfd0de188fd9614ee2ee1915c930af",
+          "bytes": 461455,
+          "island_count": 3,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 11696979.10308838,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4183.59375,
+                5090.0390625
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 204195.3277587891,
+              "bbox_px": [
+                1255.078125,
+                258.984375,
+                2948.4375,
+                4751.3671875
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 119262.77160644533,
+              "bbox_px": [
+                1792.96875,
+                1902.5390625,
+                2390.625,
+                2191.40625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "Long Sleeve Crop Top Guidelines/Archive/Template/Long_sleeve_crop_top_LEFT_SLEEVE_template.png",
+            "Long Sleeve Crop Top Guidelines/Archive/Template/Long_sleeve_crop_top_LEFT_SLEEVE_template.psd"
+          ]
+        },
+        {
+          "panel_id": "sleeve_right",
+          "canonical_path": "All_PNG_Templates/Long Sleeve Crop Top Guidelines__Long_sleeve_crop_top_RIGHT_SLEEVE_template.png",
+          "ext": ".png",
+          "width_px": 4200,
+          "height_px": 5100,
+          "dpi": 150.01239999999999,
+          "sha256": "d9745b5eb49f16bd17880bb96c10995971948cffcdb9d7f21c532c65be0923ef",
+          "bytes": 463198,
+          "island_count": 3,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 11696979.10308838,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4183.59375,
+                5090.0390625
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 204195.3277587891,
+              "bbox_px": [
+                1235.15625,
+                258.984375,
+                2928.515625,
+                4751.3671875
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 119262.77160644533,
+              "bbox_px": [
+                1792.96875,
+                1902.5390625,
+                2390.625,
+                2191.40625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "Long Sleeve Crop Top Guidelines/Archive/Template/Long_sleeve_crop_top_RIGHT_SLEEVE_template.png",
+            "Long Sleeve Crop Top Guidelines/Archive/Template/Long_sleeve_crop_top_RIGHT_SLEEVE_template.psd"
+          ]
+        },
+        {
+          "panel_id": "top_back",
+          "canonical_path": "All_PNG_Templates/Long Sleeve Crop Top Guidelines__Long_sleeve_crop_top_BACK_template.png",
+          "ext": ".png",
+          "width_px": 4200,
+          "height_px": 5100,
+          "dpi": 150.01239999999999,
+          "sha256": "2115bc14ce33bef15ac5dc4578d0eb5fef86200f049b54bf2a40e2391550a745",
+          "bytes": 417904,
+          "island_count": 4,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 10696937.942504883,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4183.59375,
+                5090.0390625
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 153196.10595703125,
+              "bbox_px": [
+                926.3671875,
+                856.640625,
+                3257.2265625,
+                2848.828125
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 119262.77160644533,
+              "bbox_px": [
+                1792.96875,
+                1902.5390625,
+                2390.625,
+                2191.40625
+              ]
+            },
+            {
+              "label": 14,
+              "area_px_src": 84138.7939453125,
+              "bbox_px": [
+                1225.1953125,
+                3725.390625,
+                2958.3984375,
+                4133.7890625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "Long Sleeve Crop Top Guidelines/Archive/Template/Long_sleeve_crop_top_BACK_template.png",
+            "Long Sleeve Crop Top Guidelines/Archive/Template/Long_sleeve_crop_top_BACK_template.psd"
+          ]
+        },
+        {
+          "panel_id": "top_front",
+          "canonical_path": "All_PNG_Templates/Long Sleeve Crop Top Guidelines__Long_sleeve_crop_top_FRONT_template.png",
+          "ext": ".png",
+          "width_px": 4200,
+          "height_px": 5100,
+          "dpi": 150.01239999999999,
+          "sha256": "13b179e215e521780d895868ab73770310c0d24f86cacf0aad8ba28a1458031a",
+          "bytes": 431940,
+          "island_count": 4,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 10176527.59552002,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4183.59375,
+                5090.0390625
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 189808.38775634769,
+              "bbox_px": [
+                926.3671875,
+                1075.78125,
+                3257.2265625,
+                3058.0078125
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 119262.77160644533,
+              "bbox_px": [
+                1792.96875,
+                1902.5390625,
+                2390.625,
+                2191.40625
+              ]
+            },
+            {
+              "label": 21,
+              "area_px_src": 67370.56732177734,
+              "bbox_px": [
+                1225.1953125,
+                3725.390625,
+                2958.3984375,
+                4133.7890625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "Long Sleeve Crop Top Guidelines/Archive/Template/Long_sleeve_crop_top_FRONT_template.png",
+            "Long Sleeve Crop Top Guidelines/Archive/Template/Long_sleeve_crop_top_FRONT_template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "Long Sleeve Crop Top Guidelines/Archive/LSCP_guideline.pdf",
+          "ext": ".pdf",
+          "bytes": 11498123,
+          "sha256": "fd27d4c35a1cc7333ec2bb7e35f65a7de0dd8ab3d49b611eef346118f036d82e",
+          "kind": "guideline_pdf"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": [
+          "Long Sleeve Crop Top Guidelines/Archive/LSCP_guideline.pdf"
+        ]
+      },
+      "has_vector_cutline": true,
+      "file_count": 13
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "long-sleeve-pajama",
+      "panel_count": 6,
+      "panels": [
+        {
+          "panel_id": "back",
+          "canonical_path": "AOP_Long_Sleeve_Pajama_guideline/Long_sleeve_pajama_BACK_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 5250,
+          "dpi": 150.01239999999999,
+          "sha256": "740da6e6fdd39c1e91dad15934d998b3aeb2be4e2031b9f6e0b4b0752bc121bd",
+          "bytes": 490931,
+          "island_count": 6,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 6891150.712966919,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4480.95703125,
+                5239.74609375
+              ]
+            },
+            {
+              "label": 36,
+              "area_px_src": 349599.12300109863,
+              "bbox_px": [
+                1445.80078125,
+                2727.5390625,
+                3004.39453125,
+                2973.6328125
+              ]
+            },
+            {
+              "label": 4,
+              "area_px_src": 234047.41287231445,
+              "bbox_px": [
+                717.7734375,
+                974.12109375,
+                3763.18359375,
+                4942.3828125
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 52676.43928527832,
+              "bbox_px": [
+                2050.78125,
+                256.34765625,
+                2676.26953125,
+                358.88671875
+              ]
+            },
+            {
+              "label": 9,
+              "area_px_src": 39533.61511230469,
+              "bbox_px": [
+                2419.921875,
+                1466.30859375,
+                2983.88671875,
+                1558.59375
+              ]
+            },
+            {
+              "label": 12,
+              "area_px_src": 35433.053970336914,
+              "bbox_px": [
+                2430.17578125,
+                1630.37109375,
+                2901.85546875,
+                1763.671875
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_Long_Sleeve_Pajama_guideline__Long_sleeve_pajama_BACK_template.png",
+            "AOP_Long_Sleeve_Pajama_guideline/Long_sleeve_pajama_BACK_template.psd"
+          ]
+        },
+        {
+          "panel_id": "front",
+          "canonical_path": "AOP_Long_Sleeve_Pajama_guideline/Long_sleeve_pajama_FRONT_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 5250,
+          "dpi": 150.01239999999999,
+          "sha256": "b60ee1cba1013c84c25d9cbb44954f6040b7c45a511a24718a336244d955ddcf",
+          "bytes": 525596,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 9296708.106994629,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4480.95703125,
+                5239.74609375
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_Long_Sleeve_Pajama_guideline__Long_sleeve_pajama_FRONT_template.png",
+            "AOP_Long_Sleeve_Pajama_guideline/Long_sleeve_pajama_FRONT_template.psd"
+          ]
+        },
+        {
+          "panel_id": "sleeve_details",
+          "canonical_path": "AOP_Long_Sleeve_Pajama_guideline/Long_sleeve_pajama_DETAILS_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 5250,
+          "dpi": 150.01239999999999,
+          "sha256": "dffe66667d744392f2fd5f78e2440be5fc7e0e0dd115617700704c533b37d93b",
+          "bytes": 510931,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 18161280.155181885,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4480.95703125,
+                5239.74609375
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_Long_Sleeve_Pajama_guideline__Long_sleeve_pajama_DETAILS_template.png",
+            "AOP_Long_Sleeve_Pajama_guideline/Long_sleeve_pajama_DETAILS_template.psd"
+          ]
+        },
+        {
+          "panel_id": "sleeve_left",
+          "canonical_path": "AOP_Long_Sleeve_Pajama_guideline/Long_sleeve_pajama_LEFT_SLEEVE_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 5250,
+          "dpi": 150.01239999999999,
+          "sha256": "eef14eda742ffe4e6578a3fa4bffc9433e75be63757b7a331eadfcd4b6bfda5e",
+          "bytes": 496999,
+          "island_count": 3,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 15057575.941085815,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4480.95703125,
+                5239.74609375
+              ]
+            },
+            {
+              "label": 33,
+              "area_px_src": 349599.12300109863,
+              "bbox_px": [
+                1445.80078125,
+                2727.5390625,
+                3004.39453125,
+                2973.6328125
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 241407.3944091797,
+              "bbox_px": [
+                1107.421875,
+                881.8359375,
+                3373.53515625,
+                4316.89453125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_Long_Sleeve_Pajama_guideline__Long_sleeve_pajama_LEFT_SLEEVE_template.png",
+            "AOP_Long_Sleeve_Pajama_guideline/Long_sleeve_pajama_LEFT_SLEEVE_template.psd"
+          ]
+        },
+        {
+          "panel_id": "sleeve_pocket",
+          "canonical_path": "AOP_Long_Sleeve_Pajama_guideline/Long_sleeve_pajama_POCKET_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 1500,
+          "dpi": 150.01239999999999,
+          "sha256": "ba3b41d14c1069c9118ab9b4c3cda72ee1861234b134590b662216cd12df8335",
+          "bytes": 150840,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 6071431.159973144,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4491.2109375,
+                1485.3515625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_Long_Sleeve_Pajama_guideline__Long_sleeve_pajama_POCKET_template.png",
+            "AOP_Long_Sleeve_Pajama_guideline/Long_sleeve_pajama_POCKET_template.psd"
+          ]
+        },
+        {
+          "panel_id": "sleeve_right",
+          "canonical_path": "AOP_Long_Sleeve_Pajama_guideline/Long_sleeve_pajama_RIGHT_SLEEVE_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 5250,
+          "dpi": 150.01239999999999,
+          "sha256": "855643cd4ef28ded92a7dc6a7a1c194461ca0a898036e5af0f02d75c537248a8",
+          "bytes": 501083,
+          "island_count": 3,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 15057786.226272583,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4480.95703125,
+                5239.74609375
+              ]
+            },
+            {
+              "label": 34,
+              "area_px_src": 349599.12300109863,
+              "bbox_px": [
+                1445.80078125,
+                2727.5390625,
+                3004.39453125,
+                2973.6328125
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 219432.59239196777,
+              "bbox_px": [
+                1107.421875,
+                881.8359375,
+                3373.53515625,
+                4316.89453125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_Long_Sleeve_Pajama_guideline__Long_sleeve_pajama_RIGHT_SLEEVE_template.png",
+            "AOP_Long_Sleeve_Pajama_guideline/Long_sleeve_pajama_RIGHT_SLEEVE_template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "AOP_Long_Sleeve_Pajama_guideline/AOP_Long_Sleeve_Pajama_guideline.pdf",
+          "ext": ".pdf",
+          "bytes": 24152839,
+          "sha256": "d74641d0bc20167b90d9dc508f7356b491a044b7c21d96762fa1e2968ff50dfe",
+          "kind": "guideline_pdf"
+        },
+        {
+          "path": "AOP_Long_Sleeve_Pajama_guideline/branding.png",
+          "ext": ".png",
+          "bytes": 34619,
+          "sha256": "9bc1f88e47207fb7011a3c950a995dd414a0292d1164c36346f560bc2dd847ff",
+          "kind": "print_mark"
+        },
+        {
+          "path": "AOP_Long_Sleeve_Pajama_guideline/branding.psd",
+          "ext": ".psd",
+          "bytes": 338505,
+          "sha256": "50dae9df290b8759b093f27335396e1eeea5467a91ad0ebe564f77b973c7b9b3",
+          "kind": "print_mark"
+        },
+        {
+          "path": "All_PNG_Templates/AOP_Long_Sleeve_Pajama_guideline__branding.png",
+          "ext": ".png",
+          "bytes": 34619,
+          "sha256": "9bc1f88e47207fb7011a3c950a995dd414a0292d1164c36346f560bc2dd847ff",
+          "kind": "print_mark"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": [
+          "AOP_Long_Sleeve_Pajama_guideline/AOP_Long_Sleeve_Pajama_guideline.pdf"
+        ]
+      },
+      "has_vector_cutline": true,
+      "file_count": 22
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "mind-length-socks",
+      "panel_count": 1,
+      "panels": [
+        {
+          "panel_id": "main",
+          "canonical_path": "mind length socks/Colorway_MidLengthSocks_Template.psd",
+          "ext": ".psd",
+          "width_px": 2648,
+          "height_px": 2114,
+          "dpi": null,
+          "sha256": "6429d9fdf0ad5d57c349bb583ac18eab02841d2ac56aa16aa6368b0535ab7a96",
+          "bytes": 3601212,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 2695585.775390625,
+              "bbox_px": [
+                0.0,
+                0.0,
+                1272.28125,
+                2104.953125
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 2695585.775390625,
+              "bbox_px": [
+                1370.546875,
+                0.0,
+                2642.828125,
+                2104.953125
+              ]
+            }
+          ],
+          "duplicate_paths": []
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "mind length socks/Colorway_MidLengthSocks_Template.ai",
+          "ext": ".ai",
+          "bytes": 463706,
+          "sha256": "baccee3bfbdf7f9d7fde60beb989d3eab8378a6e239691b5007e57328657e1cf",
+          "kind": "source_vector"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [
+          "mind length socks/Colorway_MidLengthSocks_Template.ai"
+        ],
+        "pdf": []
+      },
+      "has_vector_cutline": true,
+      "file_count": 2
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "short-sleeve-pajama",
+      "panel_count": 8,
+      "panels": [
+        {
+          "panel_id": "back",
+          "canonical_path": "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeva_Pajama_BACK_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 5400,
+          "dpi": 150.01239999999999,
+          "sha256": "5cc8d1da247aeb351d3573d60f622d71f1f6bd5e8ab7ee79e9a4f0dc84a4c461",
+          "bytes": 652763,
+          "island_count": 5,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 8358093.566894531,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4482.421875,
+                5389.453125
+              ]
+            },
+            {
+              "label": 38,
+              "area_px_src": 369861.6027832031,
+              "bbox_px": [
+                1423.828125,
+                2805.46875,
+                3026.953125,
+                3058.59375
+              ]
+            },
+            {
+              "label": 5,
+              "area_px_src": 232484.43603515625,
+              "bbox_px": [
+                791.015625,
+                1086.328125,
+                3691.40625,
+                4883.203125
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 93994.90356445312,
+              "bbox_px": [
+                1107.421875,
+                158.203125,
+                3375.0,
+                548.4375
+              ]
+            },
+            {
+              "label": 4,
+              "area_px_src": 55729.522705078125,
+              "bbox_px": [
+                2046.09375,
+                263.671875,
+                2689.453125,
+                369.140625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_Short_Sleeve_Pajama_guideline__AOP_Short_Sleeva_Pajama_BACK_template.png",
+            "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeva_Pajama_BACK_template.psd"
+          ]
+        },
+        {
+          "panel_id": "details",
+          "canonical_path": "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeva_Pajama_DETAILS_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 5400,
+          "dpi": 150.01239999999999,
+          "sha256": "3c0c3ed66d9a05bedb3989fb159d5c5db2be1b5009472cd24c49b7146a228688",
+          "bytes": 518462,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 18862496.795654297,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4482.421875,
+                5389.453125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeva_Pajama_DETAILS_template.psd"
+          ]
+        },
+        {
+          "panel_id": "front",
+          "canonical_path": "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeva_Pajama_FRONT_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 5400,
+          "dpi": 150.01239999999999,
+          "sha256": "c8513a925812e29074b9e79c03b4daacad00b235e23037ae1f068d059ae1998c",
+          "bytes": 667313,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 10763361.96899414,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4482.421875,
+                5389.453125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_Short_Sleeve_Pajama_guideline__AOP_Short_Sleeva_Pajama_FRONT_template.png",
+            "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeva_Pajama_FRONT_template.psd"
+          ]
+        },
+        {
+          "panel_id": "pocket",
+          "canonical_path": "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeva_Pajama_POCKET_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 1650,
+          "dpi": 150.01239999999999,
+          "sha256": "fb01a60dd2f0daee85e42ed0533cdbd0efe1416c2552a81a719d3c1f4ffce962",
+          "bytes": 152001,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 6747734.069824218,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4491.2109375,
+                1634.765625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeva_Pajama_POCKET_template.psd"
+          ]
+        },
+        {
+          "panel_id": "sleeve_details",
+          "canonical_path": "All_PNG_Templates/AOP_Short_Sleeve_Pajama_guideline__AOP_Short_Sleeva_Pajama_DETAILS_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 5400,
+          "dpi": 150.01239999999999,
+          "sha256": "3c0c3ed66d9a05bedb3989fb159d5c5db2be1b5009472cd24c49b7146a228688",
+          "bytes": 518462,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 18862496.795654297,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4482.421875,
+                5389.453125
+              ]
+            }
+          ],
+          "duplicate_paths": []
+        },
+        {
+          "panel_id": "sleeve_left",
+          "canonical_path": "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeva_Pajama_LEFT_SLEEVE_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 1650,
+          "dpi": 150.01239999999999,
+          "sha256": "ad5820368eea7af87dd3750e8844585c3a87491897d80695fd154bf5441e3e06",
+          "bytes": 250526,
+          "island_count": 3,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 4123555.183410644,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4491.2109375,
+                1634.765625
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 233210.56365966794,
+              "bbox_px": [
+                1230.46875,
+                219.7265625,
+                3278.3203125,
+                1283.203125
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 21165.84777832031,
+              "bbox_px": [
+                2126.953125,
+                70.3125,
+                2513.671875,
+                131.8359375
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_Short_Sleeve_Pajama_guideline__AOP_Short_Sleeva_Pajama_LEFT_SLEEVE_template.png",
+            "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeva_Pajama_LEFT_SLEEVE_template.psd"
+          ]
+        },
+        {
+          "panel_id": "sleeve_pocket",
+          "canonical_path": "All_PNG_Templates/AOP_Short_Sleeve_Pajama_guideline__AOP_Short_Sleeva_Pajama_POCKET_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 1650,
+          "dpi": 150.01239999999999,
+          "sha256": "fb01a60dd2f0daee85e42ed0533cdbd0efe1416c2552a81a719d3c1f4ffce962",
+          "bytes": 152001,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 6747734.069824218,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4491.2109375,
+                1634.765625
+              ]
+            }
+          ],
+          "duplicate_paths": []
+        },
+        {
+          "panel_id": "sleeve_right",
+          "canonical_path": "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeva_Pajama_RIGHT_SLEEVE_template.png",
+          "ext": ".png",
+          "width_px": 4500,
+          "height_px": 1650,
+          "dpi": 150.01239999999999,
+          "sha256": "5ee8f07955e67d5e63737a7475efb73c3d6828d89c5bd645c0de61b28f8f14d9",
+          "bytes": 252752,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 4138154.9835205073,
+              "bbox_px": [
+                0.0,
+                0.0,
+                4491.2109375,
+                1634.765625
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 232978.82080078122,
+              "bbox_px": [
+                1212.890625,
+                219.7265625,
+                3260.7421875,
+                1283.203125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_Short_Sleeve_Pajama_guideline__AOP_Short_Sleeva_Pajama_RIGHT_SLEEVE_template.png",
+            "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeva_Pajama_RIGHT_SLEEVE_template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeve_Pajama_guideline.pdf",
+          "ext": ".pdf",
+          "bytes": 24396999,
+          "sha256": "8d11e56eacc42074dbaacde2bdd6a201873a78ad9848e6ab9f2e6f2f5ca6fce1",
+          "kind": "guideline_pdf"
+        },
+        {
+          "path": "AOP_Short_Sleeve_Pajama_guideline/branding.png",
+          "ext": ".png",
+          "bytes": 34619,
+          "sha256": "9bc1f88e47207fb7011a3c950a995dd414a0292d1164c36346f560bc2dd847ff",
+          "kind": "print_mark"
+        },
+        {
+          "path": "AOP_Short_Sleeve_Pajama_guideline/branding.psd",
+          "ext": ".psd",
+          "bytes": 338505,
+          "sha256": "50dae9df290b8759b093f27335396e1eeea5467a91ad0ebe564f77b973c7b9b3",
+          "kind": "print_mark"
+        },
+        {
+          "path": "All_PNG_Templates/AOP_Short_Sleeve_Pajama_guideline__branding.png",
+          "ext": ".png",
+          "bytes": 34619,
+          "sha256": "9bc1f88e47207fb7011a3c950a995dd414a0292d1164c36346f560bc2dd847ff",
+          "kind": "print_mark"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": [
+          "AOP_Short_Sleeve_Pajama_guideline/AOP_Short_Sleeve_Pajama_guideline.pdf"
+        ]
+      },
+      "has_vector_cutline": true,
+      "file_count": 22
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "string-bikini",
+      "panel_count": 2,
+      "panels": [
+        {
+          "panel_id": "bottom",
+          "canonical_path": "AOP_String_bikini_guidelines/String_Bikini_Bottom_customer_template.png",
+          "ext": ".png",
+          "width_px": 7500,
+          "height_px": 3300,
+          "dpi": 150.01239999999999,
+          "sha256": "bc621e438e2f8b896f4bd0d625f11ec4ec3af59e481ffdeacecd3bba6a167d8a",
+          "bytes": 671529,
+          "island_count": 4,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 14479851.722717283,
+              "bbox_px": [
+                0.0,
+                0.0,
+                7485.3515625,
+                3281.25
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 167369.84252929685,
+              "bbox_px": [
+                952.1484375,
+                703.125,
+                2783.203125,
+                3120.1171875
+              ]
+            },
+            {
+              "label": 4,
+              "area_px_src": 162434.5779418945,
+              "bbox_px": [
+                4526.3671875,
+                791.015625,
+                6708.984375,
+                2651.3671875
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 94199.18060302733,
+              "bbox_px": [
+                3281.25,
+                117.1875,
+                4218.75,
+                234.375
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_String_bikini_guidelines/String_Bikini_Bottom_customer_template.psd"
+          ]
+        },
+        {
+          "panel_id": "top",
+          "canonical_path": "AOP_String_bikini_guidelines/String_Bikini_Top_customer_template.png",
+          "ext": ".png",
+          "width_px": 7500,
+          "height_px": 3300,
+          "dpi": 150.01239999999999,
+          "sha256": "9f0b6d93457b179157de27333f4be3afddadd7e5218de82342d809716a1d8ba4",
+          "bytes": 579215,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 18330430.984497067,
+              "bbox_px": [
+                0.0,
+                0.0,
+                7485.3515625,
+                3281.25
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 94199.18060302733,
+              "bbox_px": [
+                3281.25,
+                117.1875,
+                4218.75,
+                234.375
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_String_bikini_guidelines__String_Bikini_Top_customer_template.png",
+            "AOP_String_bikini_guidelines/String_Bikini_Top_customer_template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "AOP_String_bikini_guidelines/Inside_label_customer_template.png",
+          "ext": ".png",
+          "bytes": 9098,
+          "sha256": "6c54d5e21a36ad92c1be5f8b761b883cf417aa8429babe95e6d377d9bd3eb2f3",
+          "kind": "print_mark"
+        },
+        {
+          "path": "AOP_String_bikini_guidelines/Inside_label_customer_template.psd",
+          "ext": ".psd",
+          "bytes": 74763,
+          "sha256": "9827f1a5ebf0fe6e44d75af5bb03c67519f06e8adb152969733bfb7429413d98",
+          "kind": "print_mark"
+        },
+        {
+          "path": "AOP_String_bikini_guidelines/String bikini guideline.pdf",
+          "ext": ".pdf",
+          "bytes": 9267221,
+          "sha256": "c109f5f55cc5282a7240f9836d154288886f95bd12cfb892cd7507912a185b09",
+          "kind": "guideline_pdf"
+        },
+        {
+          "path": "All_PNG_Templates/AOP_String_bikini_guidelines__Inside_label_customer_template.png",
+          "ext": ".png",
+          "bytes": 9098,
+          "sha256": "6c54d5e21a36ad92c1be5f8b761b883cf417aa8429babe95e6d377d9bd3eb2f3",
+          "kind": "print_mark"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": [
+          "AOP_String_bikini_guidelines/String bikini guideline.pdf"
+        ]
+      },
+      "has_vector_cutline": true,
+      "file_count": 9
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "string-bikini-bottom",
+      "panel_count": 1,
+      "panels": [
+        {
+          "panel_id": "bottom",
+          "canonical_path": "AOP_String_bikini_bottom_guidelines/String_Bikini_Bottom_customer_template.png",
+          "ext": ".png",
+          "width_px": 7500,
+          "height_px": 3300,
+          "dpi": 150.01239999999999,
+          "sha256": "bc621e438e2f8b896f4bd0d625f11ec4ec3af59e481ffdeacecd3bba6a167d8a",
+          "bytes": 671529,
+          "island_count": 4,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 14479851.722717283,
+              "bbox_px": [
+                0.0,
+                0.0,
+                7485.3515625,
+                3281.25
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 167369.84252929685,
+              "bbox_px": [
+                952.1484375,
+                703.125,
+                2783.203125,
+                3120.1171875
+              ]
+            },
+            {
+              "label": 4,
+              "area_px_src": 162434.5779418945,
+              "bbox_px": [
+                4526.3671875,
+                791.015625,
+                6708.984375,
+                2651.3671875
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 94199.18060302733,
+              "bbox_px": [
+                3281.25,
+                117.1875,
+                4218.75,
+                234.375
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_String_bikini_bottom_guidelines__String_Bikini_Bottom_customer_template.png",
+            "All_PNG_Templates/AOP_String_bikini_guidelines__String_Bikini_Bottom_customer_template.png",
+            "AOP_String_bikini_bottom_guidelines/String_Bikini_Bottom_customer_template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "AOP_String_bikini_bottom_guidelines/Inside_label_customer_template.png",
+          "ext": ".png",
+          "bytes": 9098,
+          "sha256": "6c54d5e21a36ad92c1be5f8b761b883cf417aa8429babe95e6d377d9bd3eb2f3",
+          "kind": "print_mark"
+        },
+        {
+          "path": "AOP_String_bikini_bottom_guidelines/Inside_label_customer_template.psd",
+          "ext": ".psd",
+          "bytes": 74763,
+          "sha256": "9827f1a5ebf0fe6e44d75af5bb03c67519f06e8adb152969733bfb7429413d98",
+          "kind": "print_mark"
+        },
+        {
+          "path": "AOP_String_bikini_bottom_guidelines/String bikini bottom guideline.pdf",
+          "ext": ".pdf",
+          "bytes": 7508794,
+          "sha256": "da77c6c160b74f349f702397fb934ea61a3746eaa809f6f0c21f0a80da7e1062",
+          "kind": "guideline_pdf"
+        },
+        {
+          "path": "All_PNG_Templates/AOP_String_bikini_bottom_guidelines__Inside_label_customer_template.png",
+          "ext": ".png",
+          "bytes": 9098,
+          "sha256": "6c54d5e21a36ad92c1be5f8b761b883cf417aa8429babe95e6d377d9bd3eb2f3",
+          "kind": "print_mark"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": [
+          "AOP_String_bikini_bottom_guidelines/String bikini bottom guideline.pdf"
+        ]
+      },
+      "has_vector_cutline": true,
+      "file_count": 8
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "unisex-athletic-long-shorts",
+      "panel_count": 2,
+      "panels": [
+        {
+          "panel_id": "back",
+          "canonical_path": "AOP_unisex_athletic_long_shorts/Unisex_long_shorts_Back_template.png",
+          "ext": ".png",
+          "width_px": 7922,
+          "height_px": 4650,
+          "dpi": 150.01239999999999,
+          "sha256": "2e89ab42b7be35dd18cd695b7ea04cb2262a8d5dfdf941fbc5627a75600c27ad",
+          "bytes": 916748,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 13097024.922897339,
+              "bbox_px": [
+                0.0,
+                0.0,
+                7906.52734375,
+                4626.32421875
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_unisex_athletic_long_shorts__Unisex_long_shorts_Back_template.png",
+            "AOP_unisex_athletic_long_shorts/Unisex_long_shorts_Back_template.psd"
+          ]
+        },
+        {
+          "panel_id": "front",
+          "canonical_path": "AOP_unisex_athletic_long_shorts/Unisex_long_shorts_Front_template.png",
+          "ext": ".png",
+          "width_px": 7922,
+          "height_px": 4650,
+          "dpi": 150.01239999999999,
+          "sha256": "fdef27b80739456d604991adcf2cb3d510fa5701c923c422969269f5e6b08808",
+          "bytes": 804913,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 15539415.261672974,
+              "bbox_px": [
+                0.0,
+                0.0,
+                7906.52734375,
+                4626.32421875
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/AOP_unisex_athletic_long_shorts__Unisex_long_shorts_Front_template.png",
+            "AOP_unisex_athletic_long_shorts/Unisex_long_shorts_Front_template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "AOP_unisex_athletic_long_shorts/allover_print_unisex_athletic_LONG_shorts_GUIDELINE.pdf",
+          "ext": ".pdf",
+          "bytes": 1072900,
+          "sha256": "21c7c20845b4e35de20d355855ed407315d47c0b7e9002b6c1a65cc519a2b96a",
+          "kind": "guideline_pdf"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": [
+          "AOP_unisex_athletic_long_shorts/allover_print_unisex_athletic_LONG_shorts_GUIDELINE.pdf"
+        ]
+      },
+      "has_vector_cutline": true,
+      "file_count": 7
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "v-cut-bikini-bottom",
+      "panel_count": 2,
+      "panels": [
+        {
+          "panel_id": "bottom_back",
+          "canonical_path": "All_PNG_Templates/V-cut_bikini_bottom_customer_template__V-cut_bikini_bottom_back_customer_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 3900,
+          "dpi": 150.01239999999999,
+          "sha256": "6dd1f867e91c43851c159a1fc434474e0ee0d3847b86f4d29bcf8f99c979e595",
+          "bytes": 574319,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 8734157.29522705,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                3892.3828125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "V-cut_bikini_bottom_customer_template/V-cut_bikini_bottom_back_customer_template.png",
+            "V-cut_bikini_bottom_customer_template/V-cut_bikini_bottom_back_customer_template.psd"
+          ]
+        },
+        {
+          "panel_id": "bottom_front",
+          "canonical_path": "All_PNG_Templates/V-cut_bikini_bottom_customer_template__V-cut_bikini_bottom_front_customer_template.png",
+          "ext": ".png",
+          "width_px": 3900,
+          "height_px": 3900,
+          "dpi": 150.01239999999999,
+          "sha256": "b5b2b9316a2e51494f9b2db9660b493b33d5f2a3792460fc47d9af944f130f0c",
+          "bytes": 529103,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 10671844.825744629,
+              "bbox_px": [
+                0.0,
+                0.0,
+                3892.3828125,
+                3892.3828125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "V-cut_bikini_bottom_customer_template/V-cut_bikini_bottom_front_customer_template.png",
+            "V-cut_bikini_bottom_customer_template/V-cut_bikini_bottom_front_customer_template.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "All_PNG_Templates/V-cut_bikini_bottom_customer_template__Inside_label_customer_template.png",
+          "ext": ".png",
+          "bytes": 9098,
+          "sha256": "6c54d5e21a36ad92c1be5f8b761b883cf417aa8429babe95e6d377d9bd3eb2f3",
+          "kind": "print_mark"
+        },
+        {
+          "path": "V-cut_bikini_bottom_customer_template/Inside_label_customer_template.png",
+          "ext": ".png",
+          "bytes": 9098,
+          "sha256": "6c54d5e21a36ad92c1be5f8b761b883cf417aa8429babe95e6d377d9bd3eb2f3",
+          "kind": "print_mark"
+        },
+        {
+          "path": "V-cut_bikini_bottom_customer_template/Inside_label_customer_template.psd",
+          "ext": ".psd",
+          "bytes": 74763,
+          "sha256": "9827f1a5ebf0fe6e44d75af5bb03c67519f06e8adb152969733bfb7429413d98",
+          "kind": "print_mark"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": []
+      },
+      "has_vector_cutline": false,
+      "file_count": 9
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "women-briefs",
+      "panel_count": 1,
+      "panels": [
+        {
+          "panel_id": "main",
+          "canonical_path": "women briefs/Generic_WomensBriefs_Template.psd",
+          "ext": ".psd",
+          "width_px": 5130,
+          "height_px": 6943,
+          "dpi": null,
+          "sha256": "e467b8706d9e52e193a53f9e6efee6e8890464cb1b698a0ace3a560b440d63a4",
+          "bytes": 19287874,
+          "island_count": 3,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 14381362.566158295,
+              "bbox_px": [
+                0.0,
+                0.0,
+                5085.205078125,
+                2807.033203125
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 10407165.783519745,
+              "bbox_px": [
+                0.0,
+                2996.880859375,
+                4637.70703125,
+                5220.810546875
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 2065802.6400222778,
+              "bbox_px": [
+                0.0,
+                5410.658203125,
+                1410.296875,
+                6848.076171875
+              ]
+            }
+          ],
+          "duplicate_paths": []
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "women briefs/Generic_WomensBriefs_Template.ai",
+          "ext": ".ai",
+          "bytes": 486636,
+          "sha256": "8c06661d40f6a5990d4840baa64f1b970b2ae0dc9c3384e7c291da5727c06239",
+          "kind": "source_vector"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [
+          "women briefs/Generic_WomensBriefs_Template.ai"
+        ],
+        "pdf": []
+      },
+      "has_vector_cutline": true,
+      "file_count": 2
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "women-relaxed-shorts",
+      "panel_count": 3,
+      "panels": [
+        {
+          "panel_id": "back",
+          "canonical_path": "All_PNG_Templates/women relaxed shorts__Back Left Panel.png",
+          "ext": ".png",
+          "width_px": 2962,
+          "height_px": 2336,
+          "dpi": null,
+          "sha256": "5aac85f7f1db31aa2904a9772446e0a08dc7b8fb836ff76fefe352cb5b67ba95",
+          "bytes": 218981,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 1435945.9488677976,
+              "bbox_px": [
+                0.0,
+                0.0,
+                2956.21484375,
+                2325.6328125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/women relaxed shorts__Back Right Panel.png",
+            "women relaxed shorts/PNG/Back Left Panel.png",
+            "women relaxed shorts/PNG/Back Right Panel.png"
+          ]
+        },
+        {
+          "panel_id": "front",
+          "canonical_path": "All_PNG_Templates/women relaxed shorts__Front Left Panel.png",
+          "ext": ".png",
+          "width_px": 2371,
+          "height_px": 1907,
+          "dpi": null,
+          "sha256": "1f395f30cebfa9654900a4d83e220465dd986c03eab984e9d30c0a1c5947d86d",
+          "bytes": 142694,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 1028752.75440979,
+              "bbox_px": [
+                0.0,
+                0.0,
+                2366.369140625,
+                1898.65234375
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/women relaxed shorts__Front Right Panel.png",
+            "women relaxed shorts/PNG/Front Left Panel.png",
+            "women relaxed shorts/PNG/Front Right Panel.png"
+          ]
+        },
+        {
+          "panel_id": "waistband",
+          "canonical_path": "All_PNG_Templates/women relaxed shorts__Waistband.png",
+          "ext": ".png",
+          "width_px": 7818,
+          "height_px": 650,
+          "dpi": null,
+          "sha256": "dc360592765eb5b895823216e11790c7daf5d7a7adab947571aa434349df74f2",
+          "bytes": 48668,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 3630046.0035552974,
+              "bbox_px": [
+                0.0,
+                0.0,
+                7802.73046875,
+                626.05078125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "women relaxed shorts/PNG/Waistband.png"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "All_PNG_Templates/women relaxed shorts__INFO.png",
+          "ext": ".png",
+          "bytes": 35282,
+          "sha256": "5cac16d810c66085a5c6ded73dc85fa662c02b3b6843838e054802f07937cb0a",
+          "kind": "print_mark"
+        },
+        {
+          "path": "women relaxed shorts/ArtsAdd_WomenAOPRelaxedShorts_Template.psd",
+          "ext": ".psd",
+          "bytes": 24190330,
+          "sha256": "af57cb2fb617b0300995b657d5c4a4d06ae511eea032e31fc5e8ea8aef795902",
+          "kind": "composite_overview"
+        },
+        {
+          "path": "women relaxed shorts/ArtsAdd__WomenAOPRelaxedShorts_Template.ai",
+          "ext": ".ai",
+          "bytes": 697919,
+          "sha256": "01c3d297baab52ef337610234a605f1a7b477ef17be41594816fea3ed89cc990",
+          "kind": "source_vector"
+        },
+        {
+          "path": "women relaxed shorts/PNG/INFO.png",
+          "ext": ".png",
+          "bytes": 35282,
+          "sha256": "5cac16d810c66085a5c6ded73dc85fa662c02b3b6843838e054802f07937cb0a",
+          "kind": "print_mark"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [
+          "women relaxed shorts/ArtsAdd__WomenAOPRelaxedShorts_Template.ai"
+        ],
+        "pdf": []
+      },
+      "has_vector_cutline": true,
+      "file_count": 14
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "womens-casual-shorts",
+      "panel_count": 5,
+      "panels": [
+        {
+          "panel_id": "left_pocket",
+          "canonical_path": "All_PNG_Templates/womens casual shorts__SmartPrintee_WomensAllOverPrintCasualShorts_Template_LeftPocket.png",
+          "ext": ".png",
+          "width_px": 1093,
+          "height_px": 1318,
+          "dpi": 150.01239999999999,
+          "sha256": "62cfd12927ffa6ef84752ac5e92814f0e0160e6edcd05968fecc864e894b248f",
+          "bytes": 93400,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 427111.0164489746,
+              "bbox_px": [
+                0.0,
+                0.0,
+                1088.89453125,
+                1315.42578125
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 2219.9117279052734,
+              "bbox_px": [
+                414.44921875,
+                460.78515625,
+                471.08203125,
+                530.2890625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "womens casual shorts/PNG/SmartPrintee_WomensAllOverPrintCasualShorts_Template_LeftPocket.png"
+          ]
+        },
+        {
+          "panel_id": "leg_left",
+          "canonical_path": "All_PNG_Templates/womens casual shorts__SmartPrintee_WomensAllOverPrintCasualShorts_Template_LeftLegBack.png",
+          "ext": ".png",
+          "width_px": 2552,
+          "height_px": 2367,
+          "dpi": 150.01239999999999,
+          "sha256": "714f23bb78782ee19933c3b14ab5ec65c2f30a44b06d9f01bbc12ac8e4eea43e",
+          "bytes": 185637,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 1134550.680419922,
+              "bbox_px": [
+                0.0,
+                0.0,
+                2547.015625,
+                2357.609375
+              ]
+            },
+            {
+              "label": 5,
+              "area_px_src": 8173.674072265626,
+              "bbox_px": [
+                961.984375,
+                991.890625,
+                1121.484375,
+                1086.59375
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/womens casual shorts__SmartPrintee_WomensAllOverPrintCasualShorts_Template_LeftLegFront.png",
+            "womens casual shorts/PNG/SmartPrintee_WomensAllOverPrintCasualShorts_Template_LeftLegBack.png",
+            "womens casual shorts/PNG/SmartPrintee_WomensAllOverPrintCasualShorts_Template_LeftLegFront.png"
+          ]
+        },
+        {
+          "panel_id": "leg_right",
+          "canonical_path": "All_PNG_Templates/womens casual shorts__SmartPrintee_WomensAllOverPrintCasualShorts_Template_RightLegBack.png",
+          "ext": ".png",
+          "width_px": 2553,
+          "height_px": 2367,
+          "dpi": 150.01239999999999,
+          "sha256": "c29455651f3c28865411daa6be20367cf504986feccf640467a432fb9d15f09c",
+          "bytes": 184164,
+          "island_count": 1,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 1135489.7278633118,
+              "bbox_px": [
+                0.0,
+                0.0,
+                2548.013671875,
+                2358.533203125
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "All_PNG_Templates/womens casual shorts__SmartPrintee_WomensAllOverPrintCasualShorts_Template_RightLegFront.png",
+            "womens casual shorts/PNG/SmartPrintee_WomensAllOverPrintCasualShorts_Template_RightLegBack.png",
+            "womens casual shorts/PNG/SmartPrintee_WomensAllOverPrintCasualShorts_Template_RightLegFront.png"
+          ]
+        },
+        {
+          "panel_id": "right_pocket",
+          "canonical_path": "All_PNG_Templates/womens casual shorts__SmartPrintee_WomensAllOverPrintCasualShorts_Template_RightPocket.png",
+          "ext": ".png",
+          "width_px": 1093,
+          "height_px": 1318,
+          "dpi": 150.01239999999999,
+          "sha256": "842937bc2131d845bb38d3e56f95df5f8736c532cf7cb2b2d2292ced09a4080a",
+          "bytes": 96993,
+          "island_count": 3,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 425832.08222961426,
+              "bbox_px": [
+                0.0,
+                0.0,
+                1088.89453125,
+                1315.42578125
+              ]
+            },
+            {
+              "label": 8,
+              "area_px_src": 2750.0399017333984,
+              "bbox_px": [
+                720.78125,
+                471.08203125,
+                792.859375,
+                530.2890625
+              ]
+            },
+            {
+              "label": 10,
+              "area_px_src": 2153.645706176758,
+              "bbox_px": [
+                373.26171875,
+                481.37890625,
+                414.44921875,
+                548.30859375
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "womens casual shorts/PNG/SmartPrintee_WomensAllOverPrintCasualShorts_Template_RightPocket.png"
+          ]
+        },
+        {
+          "panel_id": "waistband",
+          "canonical_path": "All_PNG_Templates/womens casual shorts__SmartPrintee_WomensAllOverPrintCasualShorts_Template_Waistband.png",
+          "ext": ".png",
+          "width_px": 6334,
+          "height_px": 603,
+          "dpi": 150.01239999999999,
+          "sha256": "472ea5c034617a9b45a919bd3447a150f51b14279ff936308cef536afd0af9ae",
+          "bytes": 50781,
+          "island_count": 11,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 1439072.361251831,
+              "bbox_px": [
+                0.0,
+                0.0,
+                6321.62890625,
+                581.44140625
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 22038.330322265625,
+              "bbox_px": [
+                1670.09765625,
+                247.421875,
+                1979.375,
+                321.6484375
+              ]
+            },
+            {
+              "label": 8,
+              "area_px_src": 20813.978637695312,
+              "bbox_px": [
+                2944.3203125,
+                247.421875,
+                3278.33984375,
+                321.6484375
+              ]
+            },
+            {
+              "label": 12,
+              "area_px_src": 15151.352096557617,
+              "bbox_px": [
+                4144.31640625,
+                247.421875,
+                4379.3671875,
+                321.6484375
+              ]
+            },
+            {
+              "label": 5,
+              "area_px_src": 14539.176254272461,
+              "bbox_px": [
+                2127.828125,
+                247.421875,
+                2325.765625,
+                321.6484375
+              ]
+            },
+            {
+              "label": 9,
+              "area_px_src": 12855.692687988281,
+              "bbox_px": [
+                3562.875,
+                247.421875,
+                3760.8125,
+                321.6484375
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 12243.516845703125,
+              "bbox_px": [
+                1484.53125,
+                247.421875,
+                1645.35546875,
+                321.6484375
+              ]
+            },
+            {
+              "label": 14,
+              "area_px_src": 11631.341003417969,
+              "bbox_px": [
+                4564.93359375,
+                247.421875,
+                4750.5,
+                321.6484375
+              ]
+            },
+            {
+              "label": 6,
+              "area_px_src": 11325.25308227539,
+              "bbox_px": [
+                2548.4453125,
+                247.421875,
+                2696.8984375,
+                321.6484375
+              ]
+            },
+            {
+              "label": 16,
+              "area_px_src": 8876.549713134766,
+              "bbox_px": [
+                3303.08203125,
+                259.79296875,
+                3451.53515625,
+                321.6484375
+              ]
+            },
+            {
+              "label": 17,
+              "area_px_src": 8570.461791992188,
+              "bbox_px": [
+                3859.78125,
+                259.79296875,
+                4008.234375,
+                321.6484375
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "womens casual shorts/PNG/SmartPrintee_WomensAllOverPrintCasualShorts_Template_Waistband.png"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "All_PNG_Templates/womens casual shorts__SmartPrintee_WomensAllOverPrintCasualShorts_Template_INFO.png",
+          "ext": ".png",
+          "bytes": 106643,
+          "sha256": "0d9b7a5d56a55f176a114a1eef0057922661387f5de1b4566ea1ec103f9f5018",
+          "kind": "print_mark"
+        },
+        {
+          "path": "womens casual shorts/PNG/SmartPrintee_WomensAllOverPrintCasualShorts_Template_INFO.png",
+          "ext": ".png",
+          "bytes": 106643,
+          "sha256": "0d9b7a5d56a55f176a114a1eef0057922661387f5de1b4566ea1ec103f9f5018",
+          "kind": "print_mark"
+        },
+        {
+          "path": "womens casual shorts/SmartPrintee_WomensAllOverPrintCasualShorts_Template.ai",
+          "ext": ".ai",
+          "bytes": 684994,
+          "sha256": "600ea5630a2f17e70d5582e52577d97349da1c69413068b9e885bcf2748b5219",
+          "kind": "source_vector"
+        },
+        {
+          "path": "womens casual shorts/SmartPrintee_WomensAllOverPrintCasualShorts_Template.psd",
+          "ext": ".psd",
+          "bytes": 34498895,
+          "sha256": "ef88f8fb72b4c76925aa04478db26de93b765d5d850b42d1b64009aa0ad60511",
+          "kind": "composite_overview"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [
+          "womens casual shorts/SmartPrintee_WomensAllOverPrintCasualShorts_Template.ai"
+        ],
+        "pdf": []
+      },
+      "has_vector_cutline": true,
+      "file_count": 18
+    },
+    {
+      "provider": "printful",
+      "garment_slug": "yoga-capri-leggings",
+      "panel_count": 3,
+      "panels": [
+        {
+          "panel_id": "back",
+          "canonical_path": "All_PNG_Templates/AOP_Yoga_Capri_leggings_templates__YOGA_CAPRI_LEGGINGS_Back belt_template.png",
+          "ext": ".png",
+          "width_px": 3000,
+          "height_px": 1050,
+          "dpi": 150.01239999999999,
+          "sha256": "e205263e30d9efd68a1ac5ea5cfb700120d6a807e04acf799ac811f261fb6ef7",
+          "bytes": 144047,
+          "island_count": 3,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 1760284.423828125,
+              "bbox_px": [
+                0.0,
+                0.0,
+                2994.140625,
+                1042.96875
+              ]
+            },
+            {
+              "label": 4,
+              "area_px_src": 50022.125244140625,
+              "bbox_px": [
+                908.203125,
+                369.140625,
+                2085.9375,
+                708.984375
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 13904.571533203125,
+              "bbox_px": [
+                1400.390625,
+                222.65625,
+                1593.75,
+                316.40625
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_Yoga_Capri_leggings_templates/Templates/YOGA_CAPRI_LEGGINGS_Back belt_template.png",
+            "AOP_Yoga_Capri_leggings_templates/Templates/YOGA_CAPRI_LEGGINGS_Back belt_template.psd"
+          ]
+        },
+        {
+          "panel_id": "front",
+          "canonical_path": "All_PNG_Templates/AOP_Yoga_Capri_leggings_templates__YOGA_CAPRI_LEGGINGS_front_belt_template.png",
+          "ext": ".png",
+          "width_px": 3000,
+          "height_px": 1050,
+          "dpi": 150.01239999999999,
+          "sha256": "f9ad8f0865417f3eaaea1c072768d75d2b66a12e228233b16d674d1bcef1cbb8",
+          "bytes": 209635,
+          "island_count": 5,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 1213714.599609375,
+              "bbox_px": [
+                0.0,
+                0.0,
+                2994.140625,
+                1042.96875
+              ]
+            },
+            {
+              "label": 3,
+              "area_px_src": 60802.459716796875,
+              "bbox_px": [
+                662.109375,
+                404.296875,
+                2326.171875,
+                820.3125
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 12565.61279296875,
+              "bbox_px": [
+                1406.25,
+                351.5625,
+                1587.890625,
+                439.453125
+              ]
+            },
+            {
+              "label": 8,
+              "area_px_src": 9338.37890625,
+              "bbox_px": [
+                1664.0625,
+                533.203125,
+                1921.875,
+                574.21875
+              ]
+            },
+            {
+              "label": 5,
+              "area_px_src": 7999.420166015625,
+              "bbox_px": [
+                1060.546875,
+                533.203125,
+                1318.359375,
+                574.21875
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_Yoga_Capri_leggings_templates/Templates/YOGA_CAPRI_LEGGINGS_front_belt_template.png",
+            "AOP_Yoga_Capri_leggings_templates/Templates/YOGA_CAPRI_LEGGINGS_front_belt_template.psd"
+          ]
+        },
+        {
+          "panel_id": "main",
+          "canonical_path": "All_PNG_Templates/AOP_Yoga_Capri_leggings_templates__Capri_Yoga_leggings.png",
+          "ext": ".png",
+          "width_px": 7050,
+          "height_px": 4950,
+          "dpi": 150.01239999999999,
+          "sha256": "aec99b9ef26e7af5d216205f53892743f48939a70c7721de8a6c3ee906fc8fc6",
+          "bytes": 1043438,
+          "island_count": 2,
+          "islands": [
+            {
+              "label": 1,
+              "area_px_src": 12052871.41799927,
+              "bbox_px": [
+                0.0,
+                0.0,
+                7036.23046875,
+                4929.4921875
+              ]
+            },
+            {
+              "label": 2,
+              "area_px_src": 410673.5801696778,
+              "bbox_px": [
+                537.01171875,
+                275.390625,
+                3015.52734375,
+                4557.71484375
+              ]
+            }
+          ],
+          "duplicate_paths": [
+            "AOP_Yoga_Capri_leggings_templates/Templates/Capri_Yoga_leggings.png",
+            "AOP_Yoga_Capri_leggings_templates/Templates/Capri_Yoga_leggings.psd"
+          ]
+        }
+      ],
+      "auxiliary_files": [
+        {
+          "path": "AOP_Yoga_Capri_leggings_templates/Templates/allover-capri-yoga-leggings-custom-logo.png",
+          "ext": ".png",
+          "bytes": 20231,
+          "sha256": "2c7c5d96ccf9a96c2458c5e08bd9782321712d1085da289fbbdb2a04757db821",
+          "kind": "print_mark"
+        },
+        {
+          "path": "AOP_Yoga_Capri_leggings_templates/Templates/allover-capri-yoga-leggings-custom-logo.psd",
+          "ext": ".psd",
+          "bytes": 120314,
+          "sha256": "7c427a704430fc5f0df8fbd12cd2d46f12f031cfdced1f123c3308da4d2cd720",
+          "kind": "print_mark"
+        },
+        {
+          "path": "All_PNG_Templates/AOP_Yoga_Capri_leggings_templates__allover-capri-yoga-leggings-custom-logo.png",
+          "ext": ".png",
+          "bytes": 20231,
+          "sha256": "2c7c5d96ccf9a96c2458c5e08bd9782321712d1085da289fbbdb2a04757db821",
+          "kind": "print_mark"
+        }
+      ],
+      "vector_cutlines": {
+        "ai": [],
+        "pdf": []
+      },
+      "has_vector_cutline": false,
+      "file_count": 12
+    }
+  ]
+}

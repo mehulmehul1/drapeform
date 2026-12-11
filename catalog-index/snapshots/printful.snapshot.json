@@ -1,0 +1,4072 @@
+{
+ "provider": "printful",
+ "source": "https://api.printful.com/v2/catalog-products",
+ "fetched_note": "metadata snapshot; no credentials; sizes in provider units (inches) as returned",
+ "items": [
+  {
+   "id": 870,
+   "name": "All-Over Print Bandeau Bikini",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "Made for beach days, pool hangs, and soaking up the sun. This bandeau bikini is soft, stretchy, and effortlessly flattering. Designed for movement, lounging, and everything in between.\n\n\u2022 78% polyester, 22% elastane for fulfillment in the US\n\u2022 88%\u00a0 recycled polyester, 12% elastane for fulfillment in EU\n\u2022 Fabric weight: 8.56 oz./yd.\u00b2 (290 g/m\u00b2) in the US\n\u2022 Fabric weight: 6.78 oz./yd.\u00b2 (230 g/m\u00b2) in EU\n\u2022 UPF 50+ sun protection\n\u2022 Soft, stretchy, moisture-wicking fabric\n\u2022 Strapless top\n\u2022 V-cut bikini bottom with high leg cut\n\u2022 The fabric is OEKO-TEX 100 standard certified\n\u2022 The recycled content of this product is certified under GRS (Global Recycled Standard)\n\u2022 Blank product components sourced from Mexico and Spain",
+   "sizes": [
+    "2XS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL",
+    "6XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "description": "<p>This size guide shows body measurements. We suggest ordering a size up when your measurements are between sizes.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/34/3485a985550ccced62fa37606438dca4_l?v=1749470429",
+     "image_description": "<p><strong>A Chest</strong></p>\n<p>Put one end of the tape measure on the fullest part of the chest and bring the tape around the back (under the armpits, over the shoulder blades) to where you started.</p>\n<p>\u00a0</p>\n<p><strong>B Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Chest",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "31.50"
+        },
+        {
+         "size": "XS",
+         "value": "33.07"
+        },
+        {
+         "size": "S",
+         "value": "34.65"
+        },
+        {
+         "size": "M",
+         "value": "36.22"
+        },
+        {
+         "size": "L",
+         "value": "39.37"
+        },
+        {
+         "size": "XL",
+         "value": "42.52"
+        },
+        {
+         "size": "2XL",
+         "value": "45.67"
+        },
+        {
+         "size": "3XL",
+         "value": "48.82"
+        },
+        {
+         "size": "4XL",
+         "value": "51.97"
+        },
+        {
+         "size": "5XL",
+         "value": "55.12"
+        },
+        {
+         "size": "6XL",
+         "value": "58.27"
+        }
+       ]
+      },
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "33.86"
+        },
+        {
+         "size": "XS",
+         "value": "35.43"
+        },
+        {
+         "size": "S",
+         "value": "37.01"
+        },
+        {
+         "size": "M",
+         "value": "38.58"
+        },
+        {
+         "size": "L",
+         "value": "41.73"
+        },
+        {
+         "size": "XL",
+         "value": "44.88"
+        },
+        {
+         "size": "2XL",
+         "value": "48.03"
+        },
+        {
+         "size": "3XL",
+         "value": "51.18"
+        },
+        {
+         "size": "4XL",
+         "value": "54.33"
+        },
+        {
+         "size": "5XL",
+         "value": "57.48"
+        },
+        {
+         "size": "6XL",
+         "value": "60.63"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "description": "<ul>\n<li>This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they\u2019re custom-made by hand.</li>\n<li>The bottom edge of the bra cup line is measured when it\u2019s laid flat following the curved line.</li>\n</ul>",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/a4/a43574a3ecdb18e99d48af8c3d42d969_l?v=1749470429",
+     "image_description": "<p><strong>A </strong>- Top width (front)</p>\n<p><strong>B</strong> - Top height (front)</p>\n<p><strong>C</strong> - Top height (back)</p>\n<p><strong>D</strong> - \u00a0Hip/bottom opening width</p>\n<p><strong>E </strong>- Bottom front rise height</p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "9.84"
+        },
+        {
+         "size": "XS",
+         "value": "10.24"
+        },
+        {
+         "size": "S",
+         "value": "10.63"
+        },
+        {
+         "size": "M",
+         "value": "11.02"
+        },
+        {
+         "size": "L",
+         "value": "12.60"
+        },
+        {
+         "size": "XL",
+         "value": "14.17"
+        },
+        {
+         "size": "2XL",
+         "value": "15.75"
+        },
+        {
+         "size": "3XL",
+         "value": "17.32"
+        },
+        {
+         "size": "4XL",
+         "value": "18.90"
+        },
+        {
+         "size": "5XL",
+         "value": "20.47"
+        },
+        {
+         "size": "6XL",
+         "value": "22.05"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "5.31"
+        },
+        {
+         "size": "XS",
+         "value": "5.51"
+        },
+        {
+         "size": "S",
+         "value": "5.71"
+        },
+        {
+         "size": "M",
+         "value": "5.91"
+        },
+        {
+         "size": "L",
+         "value": "6.50"
+        },
+        {
+         "size": "XL",
+         "value": "7.09"
+        },
+        {
+         "size": "2XL",
+         "value": "7.68"
+        },
+        {
+         "size": "3XL",
+         "value": "8.27"
+        },
+        {
+         "size": "4XL",
+         "value": "8.86"
+        },
+        {
+         "size": "5XL",
+         "value": "9.45"
+        },
+        {
+         "size": "6XL",
+         "value": "10.04"
+        }
+       ]
+      },
+      {
+       "type_label": "C",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "3.15"
+        },
+        {
+         "size": "XS",
+         "value": "3.35"
+        },
+        {
+         "size": "S",
+         "value": "3.54"
+        },
+        {
+         "size": "M",
+         "value": "3.74"
+        },
+        {
+         "size": "L",
+         "value": "4.13"
+        },
+        {
+         "size": "XL",
+         "value": "4.53"
+        },
+        {
+         "size": "2XL",
+         "value": "4.92"
+        },
+        {
+         "size": "3XL",
+         "value": "5.31"
+        },
+        {
+         "size": "4XL",
+         "value": "5.71"
+        },
+        {
+         "size": "5XL",
+         "value": "6.10"
+        },
+        {
+         "size": "6XL",
+         "value": "6.50"
+        }
+       ]
+      },
+      {
+       "type_label": "D",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "12.80"
+        },
+        {
+         "size": "XS",
+         "value": "13.39"
+        },
+        {
+         "size": "S",
+         "value": "13.98"
+        },
+        {
+         "size": "M",
+         "value": "14.57"
+        },
+        {
+         "size": "L",
+         "value": "15.55"
+        },
+        {
+         "size": "XL",
+         "value": "16.54"
+        },
+        {
+         "size": "2XL",
+         "value": "17.52"
+        },
+        {
+         "size": "3XL",
+         "value": "18.50"
+        },
+        {
+         "size": "4XL",
+         "value": "19.49"
+        },
+        {
+         "size": "5XL",
+         "value": "20.47"
+        },
+        {
+         "size": "6XL",
+         "value": "21.46"
+        }
+       ]
+      },
+      {
+       "type_label": "E",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "8.07"
+        },
+        {
+         "size": "XS",
+         "value": "8.27"
+        },
+        {
+         "size": "S",
+         "value": "8.46"
+        },
+        {
+         "size": "M",
+         "value": "8.66"
+        },
+        {
+         "size": "L",
+         "value": "9.45"
+        },
+        {
+         "size": "XL",
+         "value": "10.24"
+        },
+        {
+         "size": "2XL",
+         "value": "11.02"
+        },
+        {
+         "size": "3XL",
+         "value": "11.81"
+        },
+        {
+         "size": "4XL",
+         "value": "12.60"
+        },
+        {
+         "size": "5XL",
+         "value": "13.39"
+        },
+        {
+         "size": "6XL",
+         "value": "14.17"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "top_front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "top_back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "bottom_front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "bottom_back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "lining_top",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "lining_bottom",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "bandeau-bikini-set"
+  },
+  {
+   "id": 871,
+   "name": "All-Over Print Bandeau Bikini Top",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "This bandeau top is soft, snug, and strapless\u2014perfect for tanning, layering, or lounging. It\u2019s double-layered for comfort and has UPF 50+ sun protection.\n\n\u2022 78% polyester, 22% elastane for fulfillment in the US\n\u2022 88%\u00a0 recycled polyester, 12% elastane for fulfillment in EU\n\u2022 Fabric weight: 8.56 oz./yd.\u00b2 (290 g/m\u00b2) in the US\n\u2022 Fabric weight: 6.78 oz./yd.\u00b2 (230 g/m\u00b2) in EU\n\u2022 UPF 50+ sun protection\n\u2022 Soft, stretchy, moisture-wicking fabric\n\u2022 The fabric is OEKO-TEX 100 standard certified\n\u2022 The recycled content of this product is certified under GRS (Global Recycled Standard)\n\u2022 Blank product components sourced from Mexico and Spain",
+   "sizes": [
+    "2XS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL",
+    "6XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "description": "<p>This size guide shows body measurements. We suggest ordering a size up when your measurements are between sizes.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/4c/4c8c97638cd03c24111a3394ad825b6d_l?v=1749472194",
+     "image_description": "<p><strong>A Chest</strong></p>\n<p>Put one end of the tape measure on the fullest part of the chest and bring the tape around the back (under the armpits, over the shoulder blades) to where you started.</p>",
+     "measurements": [
+      {
+       "type_label": "Chest",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "31.50"
+        },
+        {
+         "size": "XS",
+         "value": "33.07"
+        },
+        {
+         "size": "S",
+         "value": "34.65"
+        },
+        {
+         "size": "M",
+         "value": "36.22"
+        },
+        {
+         "size": "L",
+         "value": "39.37"
+        },
+        {
+         "size": "XL",
+         "value": "42.52"
+        },
+        {
+         "size": "2XL",
+         "value": "45.67"
+        },
+        {
+         "size": "3XL",
+         "value": "48.82"
+        },
+        {
+         "size": "4XL",
+         "value": "51.97"
+        },
+        {
+         "size": "5XL",
+         "value": "55.12"
+        },
+        {
+         "size": "6XL",
+         "value": "58.27"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "description": "<ul>\n<li>This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they\u2019re custom-made by hand.</li>\n<li>The bottom edge of the bra cup line is measured when it\u2019s laid flat following the curved line.</li>\n</ul>",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/11/11f1501f193a72faa498dd5f32e80d79_l?v=1749472194",
+     "image_description": "<p><strong>A </strong>- Top width (front)</p>\n<p><strong>B</strong> - Top height (front)</p>\n<p><strong>C</strong> - Top height (back)</p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "9.84"
+        },
+        {
+         "size": "XS",
+         "value": "10.24"
+        },
+        {
+         "size": "S",
+         "value": "10.63"
+        },
+        {
+         "size": "M",
+         "value": "11.02"
+        },
+        {
+         "size": "L",
+         "value": "12.60"
+        },
+        {
+         "size": "XL",
+         "value": "14.17"
+        },
+        {
+         "size": "2XL",
+         "value": "15.75"
+        },
+        {
+         "size": "3XL",
+         "value": "17.32"
+        },
+        {
+         "size": "4XL",
+         "value": "18.90"
+        },
+        {
+         "size": "5XL",
+         "value": "20.47"
+        },
+        {
+         "size": "6XL",
+         "value": "22.05"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "5.31"
+        },
+        {
+         "size": "XS",
+         "value": "5.51"
+        },
+        {
+         "size": "S",
+         "value": "5.71"
+        },
+        {
+         "size": "M",
+         "value": "5.91"
+        },
+        {
+         "size": "L",
+         "value": "6.50"
+        },
+        {
+         "size": "XL",
+         "value": "7.09"
+        },
+        {
+         "size": "2XL",
+         "value": "7.68"
+        },
+        {
+         "size": "3XL",
+         "value": "8.27"
+        },
+        {
+         "size": "4XL",
+         "value": "8.86"
+        },
+        {
+         "size": "5XL",
+         "value": "9.45"
+        },
+        {
+         "size": "6XL",
+         "value": "10.04"
+        }
+       ]
+      },
+      {
+       "type_label": "C",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "3.15"
+        },
+        {
+         "size": "XS",
+         "value": "3.35"
+        },
+        {
+         "size": "S",
+         "value": "3.54"
+        },
+        {
+         "size": "M",
+         "value": "3.74"
+        },
+        {
+         "size": "L",
+         "value": "4.13"
+        },
+        {
+         "size": "XL",
+         "value": "4.53"
+        },
+        {
+         "size": "2XL",
+         "value": "4.92"
+        },
+        {
+         "size": "3XL",
+         "value": "5.31"
+        },
+        {
+         "size": "4XL",
+         "value": "5.71"
+        },
+        {
+         "size": "5XL",
+         "value": "6.10"
+        },
+        {
+         "size": "6XL",
+         "value": "6.50"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "top_front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "top_back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "lining_top",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "bandeau-bikini-top"
+  },
+  {
+   "id": 507,
+   "name": "All-Over Print Biker Shorts",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "Get yourself a pair of these high-waisted, flattering biker shorts to experience true comfort and style. The versatile shorts will look stunning with all kinds of outfits\u2014be it active or streetwear!\n\n\u2022 78% polyester, 22% elastane for fulfillment in the US\n\u2022 84% polyester, 16% elastane for fulfillment in EU\n\u2022 Fabric weight: 8.56 oz./yd.\u00b2 (290 g/m\u00b2) in the US\n\u2022 Fabric weight: 6.78 oz./yd.\u00b2 (230 g/m\u00b2) in EU\n\u2022 Double-layered waistband with a pocket in the back for a phone and keys\n\u2022 High-waisted fit\n\u2022 Butt-lifting cut\n\u2022 Flattering length that looks good on all body types\n\u2022 Blank product components sourced from Mexico and China\n\nPlease note: contact with rough surfaces should be avoided since that can pull out the white fibers in the fabric, damaging the shorts.",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "description": "<p>This size guide shows body measurements. We suggest ordering a size up when your measurements are between sizes.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/5a/5aedb503720849cb5c0d5cd6724287ae_l?v=1674212952",
+     "image_description": "<p>For all horizontal measurements, please keep the tape measure parallel to the ground.</p>\n<p>&nbsp;</p>\n<p><strong>A Waist</strong></p>\n<p>Place the tape on the narrowest part of the waist and measure around.</p>\n<p>&nbsp;</p>\n<p><strong>B Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Waist",
+       "values": [
+        {
+         "size": "XS",
+         "value": "25.20"
+        },
+        {
+         "size": "S",
+         "value": "26.77"
+        },
+        {
+         "size": "M",
+         "value": "28.35"
+        },
+        {
+         "size": "L",
+         "value": "31.50"
+        },
+        {
+         "size": "XL",
+         "value": "34.65"
+        },
+        {
+         "size": "2XL",
+         "value": "37.80"
+        },
+        {
+         "size": "3XL",
+         "value": "40.94"
+        }
+       ]
+      },
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "XS",
+         "value": "35.43"
+        },
+        {
+         "size": "S",
+         "value": "37.01"
+        },
+        {
+         "size": "M",
+         "value": "38.58"
+        },
+        {
+         "size": "L",
+         "value": "41.73"
+        },
+        {
+         "size": "XL",
+         "value": "44.88"
+        },
+        {
+         "size": "2XL",
+         "value": "48.03"
+        },
+        {
+         "size": "3XL",
+         "value": "51.18"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "description": "<p>This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they&rsquo;re custom-made by hand.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/37/379a524542bbaa7226ad3c7f0f79f33d_l?v=1674212952",
+     "image_description": "<p><strong>A</strong>&nbsp;1/2 waist width</p>\n<p><strong>B</strong> inseam length</p>\n<p><strong>C</strong>&nbsp;front rise</p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "XS",
+         "value": "9.84"
+        },
+        {
+         "size": "S",
+         "value": "10.63"
+        },
+        {
+         "size": "M",
+         "value": "11.42"
+        },
+        {
+         "size": "L",
+         "value": "12.99"
+        },
+        {
+         "size": "XL",
+         "value": "14.57"
+        },
+        {
+         "size": "2XL",
+         "value": "16.14"
+        },
+        {
+         "size": "3XL",
+         "value": "17.72"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "XS",
+         "value": "9.06"
+        },
+        {
+         "size": "S",
+         "value": "9.25"
+        },
+        {
+         "size": "M",
+         "value": "9.45"
+        },
+        {
+         "size": "L",
+         "value": "9.65"
+        },
+        {
+         "size": "XL",
+         "value": "9.84"
+        },
+        {
+         "size": "2XL",
+         "value": "10.04"
+        },
+        {
+         "size": "3XL",
+         "value": "10.24"
+        }
+       ]
+      },
+      {
+       "type_label": "C",
+       "values": [
+        {
+         "size": "XS",
+         "value": "10.43"
+        },
+        {
+         "size": "S",
+         "value": "10.63"
+        },
+        {
+         "size": "M",
+         "value": "10.83"
+        },
+        {
+         "size": "L",
+         "value": "11.02"
+        },
+        {
+         "size": "XL",
+         "value": "11.22"
+        },
+        {
+         "size": "2XL",
+         "value": "11.42"
+        },
+        {
+         "size": "3XL",
+         "value": "11.61"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "leg_right",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "leg_left",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "belt_front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "belt_back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "pocket",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "biker-short"
+  },
+  {
+   "id": 221,
+   "name": "All-Over Print Capri Leggings",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "Super soft and comfortable capri leggings. \n\n\u2022 78% polyester, 22% elastane for fulfillment in the US\n\u2022 84% polyester, 16% elastane for fulfillment in EU\n\u2022 Fabric weight: 8.56 oz./yd.\u00b2 (290 g/m\u00b2) in the US\n\u2022 Fabric weight: 6.78 oz./yd.\u00b2 (230 g/m\u00b2) in EU\n\u2022 Material has a four-way stretch, which means fabric stretches and recovers on the cross and lengthwise grains\n\u2022 Made with a smooth, comfortable microfiber yarn\n\u2022 Precision-cut and hand-sewn after printing\n\u2022 Blank product components sourced from Mexico and China",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "description": "<p><span style=\"font-size: 10pt; font-family: Arial;\" data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;This size guide shows body measurements. We suggest ordering a size down when your measurements are between sizes.&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:2951,&quot;3&quot;:{&quot;1&quot;:0},&quot;4&quot;:{&quot;1&quot;:2,&quot;2&quot;:13624051},&quot;5&quot;:{&quot;1&quot;:[{&quot;1&quot;:2,&quot;2&quot;:0,&quot;5&quot;:{&quot;1&quot;:2,&quot;2&quot;:0}},{&quot;1&quot;:0,&quot;2&quot;:0,&quot;3&quot;:3},{&quot;1&quot;:1,&quot;2&quot;:0,&quot;4&quot;:3}]},&quot;10&quot;:0,&quot;11&quot;:4,&quot;12&quot;:0,&quot;14&quot;:{&quot;1&quot;:2,&quot;2&quot;:0}}\">This size guide shows body measurements. We suggest ordering a size down when your measurements are between sizes.</span></p>",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/46/461126d152df9d8ae1abd7b1969ec674_l?v=1674225916",
+     "image_description": "<p>For all horizontal measurements, please keep the tape measure parallel to the ground.</p>\n<p>&nbsp;</p>\n<p><strong>A Waist</strong></p>\n<p>Place the tape on the narrowest part of the waist and measure around.</p>\n<p>&nbsp;</p>\n<p><strong>B Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Waist",
+       "values": [
+        {
+         "size": "XS",
+         "value": "25.20"
+        },
+        {
+         "size": "S",
+         "value": "26.77"
+        },
+        {
+         "size": "M",
+         "value": "28.35"
+        },
+        {
+         "size": "L",
+         "value": "31.50"
+        },
+        {
+         "size": "XL",
+         "value": "34.65"
+        }
+       ]
+      },
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "XS",
+         "value": "35.43"
+        },
+        {
+         "size": "S",
+         "value": "37.01"
+        },
+        {
+         "size": "M",
+         "value": "38.58"
+        },
+        {
+         "size": "L",
+         "value": "41.73"
+        },
+        {
+         "size": "XL",
+         "value": "44.88"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "description": "<p>This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they&rsquo;re custom-made by hand.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/5c/5c273a12d2dd2bac15fd786f32a0359b_l?v=1674225916",
+     "image_description": "<p><strong>A</strong>&nbsp;1/2 waist width</p>\n<p><strong>B</strong>&nbsp;Inseam length</p>\n<p><strong>C</strong>&nbsp;<span style=\"font-family: Arial; font-size: 10pt;\">front rise</span></p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "XS",
+         "value": "11.81"
+        },
+        {
+         "size": "S",
+         "value": "12.60"
+        },
+        {
+         "size": "M",
+         "value": "13.39"
+        },
+        {
+         "size": "L",
+         "value": "14.96"
+        },
+        {
+         "size": "XL",
+         "value": "16.54"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "XS",
+         "value": "18.50"
+        },
+        {
+         "size": "S",
+         "value": "19.29"
+        },
+        {
+         "size": "M",
+         "value": "20.08"
+        },
+        {
+         "size": "L",
+         "value": "21.26"
+        },
+        {
+         "size": "XL",
+         "value": "22.44"
+        }
+       ]
+      },
+      {
+       "type_label": "C",
+       "values": [
+        {
+         "size": "XS",
+         "value": "7.87"
+        },
+        {
+         "size": "S",
+         "value": "8.27"
+        },
+        {
+         "size": "M",
+         "value": "8.66"
+        },
+        {
+         "size": "L",
+         "value": "9.06"
+        },
+        {
+         "size": "XL",
+         "value": "9.45"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "default",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "capri-leggings"
+  },
+  {
+   "id": 470,
+   "name": "All-Over Print High-Waisted Bikini Bottom",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "Get this high-waisted bikini bottom and match it with your favorite swimsuit top. It\u2019s comfortable, high-waisted, and double-layered\u2014perfect for an adventurous beach day or a chill spa visit!\n\n\u2022 78% polyester, 22% elastane for fulfillment in the US\n\u2022 88%\u00a0 recycled polyester, 12% elastane for fulfillment in EU\n\u2022 Fabric weight: 8.56 oz./yd.\u00b2 (290 g/m\u00b2) in the US\n\u2022 Fabric weight: 6.78 oz./yd.\u00b2 (230 g/m\u00b2) in EU\n\u2022 Double-layered and non-reversible\n\u2022 Tear-away care label \n\u2022 Zig-zag stitching\n\u2022 Blank product components sourced from Mexico and Spain",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "description": "<p>This size guide shows body measurements. We suggest ordering a size up when your measurements are between sizes.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/8a/8a4bc6f6dfd6521c5bde7be46f54ddc8_l?v=1652962719",
+     "image_description": "<p>For all horizontal measurements, please keep the tape measure parallel to the ground.</p>\n<p>&nbsp;</p>\n<p><strong>A Waist</strong></p>\n<p>Place the tape on the narrowest part of the waist and measure around.</p>\n<p>&nbsp;</p>\n<p><strong>B Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Waist",
+       "values": [
+        {
+         "size": "XS",
+         "value": "25.20"
+        },
+        {
+         "size": "S",
+         "value": "26.77"
+        },
+        {
+         "size": "M",
+         "value": "28.35"
+        },
+        {
+         "size": "L",
+         "value": "31.50"
+        },
+        {
+         "size": "XL",
+         "value": "34.65"
+        },
+        {
+         "size": "2XL",
+         "value": "37.80"
+        },
+        {
+         "size": "3XL",
+         "value": "40.94"
+        }
+       ]
+      },
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "XS",
+         "value": "35.43"
+        },
+        {
+         "size": "S",
+         "value": "37.01"
+        },
+        {
+         "size": "M",
+         "value": "38.58"
+        },
+        {
+         "size": "L",
+         "value": "41.73"
+        },
+        {
+         "size": "XL",
+         "value": "44.88"
+        },
+        {
+         "size": "2XL",
+         "value": "48.03"
+        },
+        {
+         "size": "3XL",
+         "value": "51.18"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "description": "<p><span style=\"color: #555555; font-family: ProximaNova, sans-serif; font-size: 15px;\">This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they&rsquo;re custom-made by hand.</span></p>",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/77/77e7b8fdae1238763722cf3aa3955797_l?v=1652962719",
+     "image_description": "<p><strong>A</strong> - 1/2 waist</p>\n<p><strong>B</strong> - Bottom height</p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "XS",
+         "value": "12.20"
+        },
+        {
+         "size": "S",
+         "value": "12.99"
+        },
+        {
+         "size": "M",
+         "value": "13.78"
+        },
+        {
+         "size": "L",
+         "value": "15.35"
+        },
+        {
+         "size": "XL",
+         "value": "16.93"
+        },
+        {
+         "size": "2XL",
+         "value": "18.50"
+        },
+        {
+         "size": "3XL",
+         "value": "20.08"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "XS",
+         "value": "11.42"
+        },
+        {
+         "size": "S",
+         "value": "11.61"
+        },
+        {
+         "size": "M",
+         "value": "11.81"
+        },
+        {
+         "size": "L",
+         "value": "12.01"
+        },
+        {
+         "size": "XL",
+         "value": "12.20"
+        },
+        {
+         "size": "2XL",
+         "value": "12.60"
+        },
+        {
+         "size": "3XL",
+         "value": "12.99"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "bottom_front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "bottom_back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "lining_bottom",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "high-waisted-bikini-bottom"
+  },
+  {
+   "id": 468,
+   "name": "All-Over Print High-Waisted Bikini",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "It\u2019s too easy to fall in love with this bikini set. Removable pads and its double-layer make it comfy to wear all day by the pool or at the beach.\n\n\u2022 78% polyester, 22% elastane for fulfillment in the US\n\u2022 88%\u00a0 recycled polyester, 12% elastane for fulfillment in EU\n\u2022 Fabric weight: 8.56 oz./yd.\u00b2 (290 g/m\u00b2) in the US\n\u2022 Fabric weight: 6.78 oz./yd.\u00b2 (230 g/m\u00b2) in EU\n\u2022 Double-layered and non-reversible\n\u2022 Removable padding\n\u2022 Tear-away care label\n\u2022 Zig-zag stitching\n\u2022 Blank product components in the EU sourced from Spain, Germany, Taiwan, Vietnam, Cambodia, and Lithuania\n\u2022 Blank product components sourced from Mexico and Spain",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "description": "<p>This size guide shows body measurements. We suggest ordering a size up when your measurements are between sizes.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/ce/ce80c9057c5af3b6edbdfcd52129c1eb_l?v=1674466866",
+     "image_description": "<p>For all horizontal measurements, please keep the tape measure parallel to the ground.</p>\n<p>&nbsp;</p>\n<p><strong>A Chest</strong></p>\n<p>Put one end of the tape measure on the fullest part of the chest and bring the tape around the back (under the armpits, over the shoulder blades) to where you started.</p>\n<p>&nbsp;</p>\n<p><strong>B Waist</strong></p>\n<p>Place the tape on the narrowest part of the waist and measure around.</p>\n<p>&nbsp;</p>\n<p><strong>C Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Chest",
+       "values": [
+        {
+         "size": "XS",
+         "value": "33.07"
+        },
+        {
+         "size": "S",
+         "value": "34.65"
+        },
+        {
+         "size": "M",
+         "value": "36.22"
+        },
+        {
+         "size": "L",
+         "value": "39.37"
+        },
+        {
+         "size": "XL",
+         "value": "42.52"
+        },
+        {
+         "size": "2XL",
+         "value": "45.67"
+        },
+        {
+         "size": "3XL",
+         "value": "48.82"
+        }
+       ]
+      },
+      {
+       "type_label": "Waist",
+       "values": [
+        {
+         "size": "XS",
+         "value": "25.20"
+        },
+        {
+         "size": "S",
+         "value": "26.77"
+        },
+        {
+         "size": "M",
+         "value": "28.35"
+        },
+        {
+         "size": "L",
+         "value": "31.50"
+        },
+        {
+         "size": "XL",
+         "value": "34.65"
+        },
+        {
+         "size": "2XL",
+         "value": "37.80"
+        },
+        {
+         "size": "3XL",
+         "value": "40.94"
+        }
+       ]
+      },
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "XS",
+         "value": "35.43"
+        },
+        {
+         "size": "S",
+         "value": "37.01"
+        },
+        {
+         "size": "M",
+         "value": "38.58"
+        },
+        {
+         "size": "L",
+         "value": "41.73"
+        },
+        {
+         "size": "XL",
+         "value": "44.88"
+        },
+        {
+         "size": "2XL",
+         "value": "48.03"
+        },
+        {
+         "size": "3XL",
+         "value": "51.18"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "description": "<p><span style=\"color: #555555; font-family: ProximaNova, sans-serif; font-size: 15px;\">This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they&rsquo;re custom-made by hand.</span></p>",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/9d/9dd8453eb9dda6c8ff3ae59dcacc40fe_l?v=1674466866",
+     "image_description": "<p><strong>A</strong> - Top front length</p>\n<p><strong>B</strong> - 1/2 top width</p>\n<p><strong>C</strong> - 1/2 waist</p>\n<p><strong>D</strong> - Bottom height</p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "XS",
+         "value": "10.24"
+        },
+        {
+         "size": "S",
+         "value": "10.63"
+        },
+        {
+         "size": "M",
+         "value": "11.02"
+        },
+        {
+         "size": "L",
+         "value": "11.42"
+        },
+        {
+         "size": "XL",
+         "value": "11.81"
+        },
+        {
+         "size": "2XL",
+         "value": "12.60"
+        },
+        {
+         "size": "3XL",
+         "value": "13.39"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "XS",
+         "value": "11.81"
+        },
+        {
+         "size": "S",
+         "value": "12.60"
+        },
+        {
+         "size": "M",
+         "value": "13.39"
+        },
+        {
+         "size": "L",
+         "value": "14.96"
+        },
+        {
+         "size": "XL",
+         "value": "16.54"
+        },
+        {
+         "size": "2XL",
+         "value": "18.11"
+        },
+        {
+         "size": "3XL",
+         "value": "19.69"
+        }
+       ]
+      },
+      {
+       "type_label": "C",
+       "values": [
+        {
+         "size": "XS",
+         "value": "12.20"
+        },
+        {
+         "size": "S",
+         "value": "12.99"
+        },
+        {
+         "size": "M",
+         "value": "13.78"
+        },
+        {
+         "size": "L",
+         "value": "15.35"
+        },
+        {
+         "size": "XL",
+         "value": "16.93"
+        },
+        {
+         "size": "2XL",
+         "value": "18.50"
+        },
+        {
+         "size": "3XL",
+         "value": "20.08"
+        }
+       ]
+      },
+      {
+       "type_label": "D",
+       "values": [
+        {
+         "size": "XS",
+         "value": "11.42"
+        },
+        {
+         "size": "S",
+         "value": "11.61"
+        },
+        {
+         "size": "M",
+         "value": "11.81"
+        },
+        {
+         "size": "L",
+         "value": "12.01"
+        },
+        {
+         "size": "XL",
+         "value": "12.20"
+        },
+        {
+         "size": "2XL",
+         "value": "12.60"
+        },
+        {
+         "size": "3XL",
+         "value": "12.99"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "top_front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "top_back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "bottom_front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "bottom_back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "lining_top",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "lining_bottom",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "high-waisted-bikini-set"
+  },
+  {
+   "id": 781,
+   "name": "Unisex Knitted Cardigan",
+   "type": "KNITWEAR",
+   "model": "",
+   "description": "This soft, comfortable cardigan is made to be your go-to piece, season after season. The lightweight fabric gives it a cozy feel, while the relaxed fit makes it ideal for layering. The jacquard knit adds a luxurious texture and modern look.\n\n\u2022 55% cotton, 45% polyester\n\u2022 Fabric weight: 13.27 oz./yd.\u00b2 (450 g/m\u00b2)\n\u2022 Lightweight and soft fabric\n\u2022 Unisex sizing\n\u2022 Blank product sourced and fulfilled in China\n\nDisclaimers:\n\u2022 Due to the design\u2019s color combinations, individual colors might appear slightly different in real life compared to the photo.\n\u2022 The cardigan may shrink slightly after the first wash.\n\u2022 For best results, follow the care instructions, and wash at 30\u201340\u00b0C.",
+   "sizes": [
+    "2XS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/92/92635c1987fc51649a51bf2c36f58ca8_l?v=1741688296",
+     "image_description": "<p>For all horizontal measurements, please keep the tape measure parallel to the ground.</p>\n<p>\u00a0</p>\n<p><strong>A Chest</strong></p>\n<p>Put one end of the tape measure on the fullest part of the chest and bring the tape around the back (under the armpits, over the shoulder blades) to where you started.</p>\n<p>\u00a0</p>\n<p><strong>B Waist</strong></p>\n<p>Place the tape on the narrowest part of the waist and measure around.</p>\n<p>\u00a0</p>\n<p><strong>C Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Chest",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "34.65"
+        },
+        {
+         "size": "XS",
+         "value": "36.22"
+        },
+        {
+         "size": "S",
+         "value": "37.80"
+        },
+        {
+         "size": "M",
+         "value": "39.37"
+        },
+        {
+         "size": "L",
+         "value": "42.52"
+        },
+        {
+         "size": "XL",
+         "value": "45.67"
+        },
+        {
+         "size": "2XL",
+         "value": "48.82"
+        },
+        {
+         "size": "3XL",
+         "value": "51.97"
+        }
+       ]
+      },
+      {
+       "type_label": "Waist",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "28.35"
+        },
+        {
+         "size": "XS",
+         "value": "29.92"
+        },
+        {
+         "size": "S",
+         "value": "31.50"
+        },
+        {
+         "size": "M",
+         "value": "33.07"
+        },
+        {
+         "size": "L",
+         "value": "36.22"
+        },
+        {
+         "size": "XL",
+         "value": "39.37"
+        },
+        {
+         "size": "2XL",
+         "value": "42.52"
+        },
+        {
+         "size": "3XL",
+         "value": "45.67"
+        }
+       ]
+      },
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "35.43"
+        },
+        {
+         "size": "XS",
+         "value": "37.01"
+        },
+        {
+         "size": "S",
+         "value": "38.58"
+        },
+        {
+         "size": "M",
+         "value": "40.16"
+        },
+        {
+         "size": "L",
+         "value": "43.31"
+        },
+        {
+         "size": "XL",
+         "value": "46.46"
+        },
+        {
+         "size": "2XL",
+         "value": "49.61"
+        },
+        {
+         "size": "3XL",
+         "value": "52.76"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/e1/e1542d4922df4b94cc81c8762f8fa71f_l?v=1741688296",
+     "image_description": "<p><strong>A</strong>\u00a0- 1/2 chest width</p>\n<p><strong>B</strong>\u00a0-\u00a0 Length</p>\n<p><strong>C</strong> - Sleeve length</p>",
+     "measurements": [
+      {
+       "type_label": "Width",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "17.375"
+        },
+        {
+         "size": "XS",
+         "value": "18.5"
+        },
+        {
+         "size": "S",
+         "value": "19.5"
+        },
+        {
+         "size": "M",
+         "value": "20.5"
+        },
+        {
+         "size": "L",
+         "value": "22"
+        },
+        {
+         "size": "XL",
+         "value": "23.62"
+        },
+        {
+         "size": "2XL",
+         "value": "25.25"
+        },
+        {
+         "size": "3XL",
+         "value": "26.75"
+        }
+       ]
+      },
+      {
+       "type_label": "Length",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "23.62"
+        },
+        {
+         "size": "XS",
+         "value": "24.75"
+        },
+        {
+         "size": "S",
+         "value": "25.75"
+        },
+        {
+         "size": "M",
+         "value": "26.75"
+        },
+        {
+         "size": "L",
+         "value": "27.75"
+        },
+        {
+         "size": "XL",
+         "value": "28.75"
+        },
+        {
+         "size": "2XL",
+         "value": "29.75"
+        },
+        {
+         "size": "3XL",
+         "value": "30.125"
+        }
+       ]
+      },
+      {
+       "type_label": "Sleeve length",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "22.5"
+        },
+        {
+         "size": "XS",
+         "value": "23.62"
+        },
+        {
+         "size": "S",
+         "value": "24.75"
+        },
+        {
+         "size": "M",
+         "value": "25.62"
+        },
+        {
+         "size": "L",
+         "value": "26"
+        },
+        {
+         "size": "XL",
+         "value": "26.37"
+        },
+        {
+         "size": "2XL",
+         "value": "26.75"
+        },
+        {
+         "size": "3XL",
+         "value": "27"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "front",
+     "technique": "knitting"
+    },
+    {
+     "placement": "back",
+     "technique": "knitting"
+    },
+    {
+     "placement": "sleeve_right",
+     "technique": "knitting"
+    },
+    {
+     "placement": "sleeve_left",
+     "technique": "knitting"
+    },
+    {
+     "placement": "mockup",
+     "technique": "knitting"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "knitwear",
+     "display_name": "Knitting",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "knitted-cardigan"
+  },
+  {
+   "id": 631,
+   "name": "All-Over Print Long Sleeve Crop Top",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "This long-sleeve crop top is made of recycled polyester and elastane, making it an eco-friendly choice for swimming, sports, or athleisure outfits.  The crop top has a tear-away care label and a wide, double-layered waistline band for a comfortable fit. \n\n\u2022 78% polyester, 22% elastane for fulfillment in the US\n\u2022 88%\u00a0 recycled polyester, 12% elastane for fulfillment in EU\n\u2022 Fabric weight: 8.56 oz./yd.\u00b2 (290 g/m\u00b2) in the US\n\u2022 Fabric weight: 6.78 oz./yd.\u00b2 (230 g/m\u00b2) in EU\n\u2022 UPF 50+\n\u2022 Trendy, cropped fit\n\u2022 Wide, double-layered waistline band\n\u2022 Raglan sleeves\n\u2022 Tear-away care label\n\u2022 Size up if you\u2019re between sizes as this fabric can be tight on the body\n\u2022 Blank product components sourced from Mexico and Spain",
+   "sizes": [
+    "2XS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL",
+    "6XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "description": "<p>This size guide shows body measurements. We suggest ordering a size up when your measurements are between sizes.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/ce/cefc98b78df621e3d46c1a5d58c96d70_l?v=1666942932",
+     "image_description": "<p>For all horizontal measurements, please keep the tape measure parallel to the ground.</p>\n<p>&nbsp;</p>\n<p><strong>A Chest</strong></p>\n<p>Put one end of the tape measure on the fullest part of the chest and bring the tape around the back (under the armpits, over the shoulder blades) to where you started.</p>\n<p>&nbsp;</p>\n<p><strong>B Waist</strong></p>\n<p>Place the tape on the narrowest part of the waist and measure around.</p>",
+     "measurements": [
+      {
+       "type_label": "Chest",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "31.50"
+        },
+        {
+         "size": "XS",
+         "value": "33.07"
+        },
+        {
+         "size": "S",
+         "value": "34.65"
+        },
+        {
+         "size": "M",
+         "value": "36.22"
+        },
+        {
+         "size": "L",
+         "value": "39.37"
+        },
+        {
+         "size": "XL",
+         "value": "42.52"
+        },
+        {
+         "size": "2XL",
+         "value": "45.67"
+        },
+        {
+         "size": "3XL",
+         "value": "48.82"
+        },
+        {
+         "size": "4XL",
+         "value": "51.97"
+        },
+        {
+         "size": "5XL",
+         "value": "55.12"
+        },
+        {
+         "size": "6XL",
+         "value": "58.27"
+        }
+       ]
+      },
+      {
+       "type_label": "Waist",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "23.62"
+        },
+        {
+         "size": "XS",
+         "value": "25.20"
+        },
+        {
+         "size": "S",
+         "value": "26.77"
+        },
+        {
+         "size": "M",
+         "value": "28.35"
+        },
+        {
+         "size": "L",
+         "value": "31.50"
+        },
+        {
+         "size": "XL",
+         "value": "34.65"
+        },
+        {
+         "size": "2XL",
+         "value": "37.80"
+        },
+        {
+         "size": "3XL",
+         "value": "40.94"
+        },
+        {
+         "size": "4XL",
+         "value": "44.09"
+        },
+        {
+         "size": "5XL",
+         "value": "47.24"
+        },
+        {
+         "size": "6XL",
+         "value": "50.39"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "description": "<p><span style=\"color: #555555; font-family: ProximaNova, sans-serif; font-size: 15px;\">This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they&rsquo;re custom-made by hand. </span></p>\n<p><span style=\"color: #555555; font-family: ProximaNova, sans-serif; font-size: 15px;\">This product runs tight, therefore we suggest ordering a size up for a more comfortable fit.&nbsp;</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/9c/9ca0122014b69a3c52d2af3fb0314004_l?v=1666942932",
+     "image_description": "<p><strong>A</strong> - 1/2 chest width</p>\n<p><strong>B</strong>&nbsp;- 1/2 top width</p>\n<p><strong>C</strong> - Length</p>\n<p><strong>D</strong>&nbsp;- Sleeve length</p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "13.39"
+        },
+        {
+         "size": "XS",
+         "value": "14.17"
+        },
+        {
+         "size": "S",
+         "value": "14.96"
+        },
+        {
+         "size": "M",
+         "value": "15.75"
+        },
+        {
+         "size": "L",
+         "value": "17.32"
+        },
+        {
+         "size": "XL",
+         "value": "18.90"
+        },
+        {
+         "size": "2XL",
+         "value": "20.47"
+        },
+        {
+         "size": "3XL",
+         "value": "22.05"
+        },
+        {
+         "size": "4XL",
+         "value": "23.62"
+        },
+        {
+         "size": "5XL",
+         "value": "25.20"
+        },
+        {
+         "size": "6XL",
+         "value": "26.77"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "9.65"
+        },
+        {
+         "size": "XS",
+         "value": "10.24"
+        },
+        {
+         "size": "S",
+         "value": "10.83"
+        },
+        {
+         "size": "M",
+         "value": "11.42"
+        },
+        {
+         "size": "L",
+         "value": "12.80"
+        },
+        {
+         "size": "XL",
+         "value": "14.17"
+        },
+        {
+         "size": "2XL",
+         "value": "15.55"
+        },
+        {
+         "size": "3XL",
+         "value": "16.93"
+        },
+        {
+         "size": "4XL",
+         "value": "18.31"
+        },
+        {
+         "size": "5XL",
+         "value": "19.69"
+        },
+        {
+         "size": "6XL",
+         "value": "21.06"
+        }
+       ]
+      },
+      {
+       "type_label": "C",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "14.96"
+        },
+        {
+         "size": "XS",
+         "value": "15.35"
+        },
+        {
+         "size": "S",
+         "value": "15.75"
+        },
+        {
+         "size": "M",
+         "value": "16.14"
+        },
+        {
+         "size": "L",
+         "value": "16.73"
+        },
+        {
+         "size": "XL",
+         "value": "17.32"
+        },
+        {
+         "size": "2XL",
+         "value": "17.91"
+        },
+        {
+         "size": "3XL",
+         "value": "18.50"
+        },
+        {
+         "size": "4XL",
+         "value": "19.09"
+        },
+        {
+         "size": "5XL",
+         "value": "19.69"
+        },
+        {
+         "size": "6XL",
+         "value": "20.28"
+        }
+       ]
+      },
+      {
+       "type_label": "D",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "24.80"
+        },
+        {
+         "size": "XS",
+         "value": "25.20"
+        },
+        {
+         "size": "S",
+         "value": "25.59"
+        },
+        {
+         "size": "M",
+         "value": "25.98"
+        },
+        {
+         "size": "L",
+         "value": "26.57"
+        },
+        {
+         "size": "XL",
+         "value": "27.17"
+        },
+        {
+         "size": "2XL",
+         "value": "27.76"
+        },
+        {
+         "size": "3XL",
+         "value": "28.35"
+        },
+        {
+         "size": "4XL",
+         "value": "28.94"
+        },
+        {
+         "size": "5XL",
+         "value": "29.53"
+        },
+        {
+         "size": "6XL",
+         "value": "30.12"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "sleeve_right",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "sleeve_left",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "long-sleeve-crop-top"
+  },
+  {
+   "id": 827,
+   "name": "All-Over Print Women's Long Sleeve Pajama Top",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "This silky pajama top is ideal for a cozy day when you want to feel both comfortable and elegant. It features a relaxed fit, chest pocket, and elegant piping detail.\n\n\u2022 100% polyester\n\u2022 Fabric weight: 2.65 oz./yd.\u00b2 (90 g/m\u00b2)\n\u2022 Relaxed fit\n\u2022 Chest pocket\n\u2022 Decorative piping around the collar, chest pocket, and cuffs\n\u2022 Blank product sourced from China",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/81/812556970bf9e3a94fe6d91ec649d176_l?v=1741100149",
+     "image_description": "<p>For all horizontal measurements, please keep the tape measure parallel to the ground.</p>\n<p>\u00a0</p>\n<p><strong>A Chest</strong></p>\n<p>Put one end of the tape measure on the fullest part of the chest and bring the tape around the back (under the armpits, over the shoulder blades) to where you started.</p>\n<p>\u00a0</p>\n<p><strong>B Waist</strong></p>\n<p>Place the tape on the narrowest part of the waist and measure around.</p>\n<p>\u00a0</p>\n<p><strong>C Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Chest",
+       "values": [
+        {
+         "size": "XS",
+         "value": "33.07"
+        },
+        {
+         "size": "S",
+         "value": "34.65"
+        },
+        {
+         "size": "M",
+         "value": "36.22"
+        },
+        {
+         "size": "L",
+         "value": "39.37"
+        },
+        {
+         "size": "XL",
+         "value": "42.52"
+        },
+        {
+         "size": "2XL",
+         "value": "45.67"
+        }
+       ]
+      },
+      {
+       "type_label": "Waist",
+       "values": [
+        {
+         "size": "XS",
+         "value": "25.20"
+        },
+        {
+         "size": "S",
+         "value": "26.77"
+        },
+        {
+         "size": "M",
+         "value": "28.35"
+        },
+        {
+         "size": "L",
+         "value": "31.50"
+        },
+        {
+         "size": "XL",
+         "value": "34.65"
+        },
+        {
+         "size": "2XL",
+         "value": "37.80"
+        }
+       ]
+      },
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "XS",
+         "value": "35.43"
+        },
+        {
+         "size": "S",
+         "value": "37.01"
+        },
+        {
+         "size": "M",
+         "value": "38.58"
+        },
+        {
+         "size": "L",
+         "value": "41.73"
+        },
+        {
+         "size": "XL",
+         "value": "44.88"
+        },
+        {
+         "size": "2XL",
+         "value": "48.03"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/91/91cb1273db747330f68da266f65cc980_l?v=1741100149",
+     "image_description": "<p>Measurements are provided by suppliers. Product measurements may vary by up to 2\" (5 cm).</p>\n<p>Pro tip! Measure one of your products at home and compare with the measurements you see in this guide.</p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "XS",
+         "value": "19.5"
+        },
+        {
+         "size": "S",
+         "value": "20.5"
+        },
+        {
+         "size": "M",
+         "value": "21.5"
+        },
+        {
+         "size": "L",
+         "value": "22.5"
+        },
+        {
+         "size": "XL",
+         "value": "24"
+        },
+        {
+         "size": "2XL",
+         "value": "25.5"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "XS",
+         "value": "24.5"
+        },
+        {
+         "size": "S",
+         "value": "25"
+        },
+        {
+         "size": "M",
+         "value": "25.5"
+        },
+        {
+         "size": "L",
+         "value": "26"
+        },
+        {
+         "size": "XL",
+         "value": "26.5"
+        },
+        {
+         "size": "2XL",
+         "value": "27"
+        }
+       ]
+      },
+      {
+       "type_label": "C",
+       "values": [
+        {
+         "size": "XS",
+         "value": "22.5"
+        },
+        {
+         "size": "S",
+         "value": "23"
+        },
+        {
+         "size": "M",
+         "value": "23.5"
+        },
+        {
+         "size": "L",
+         "value": "24"
+        },
+        {
+         "size": "XL",
+         "value": "24.25"
+        },
+        {
+         "size": "2XL",
+         "value": "24.5"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "details",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "pocket",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "sleeve_left",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "sleeve_right",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "long-sleeve-pajama"
+  },
+  {
+   "id": 828,
+   "name": "All-Over Print Women's Short Sleeve Pajama Top",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "This silky-feel pajama top is wonderful as part of nightwear and doubles as stylish loungewear. The high-quality satin material will make you feel comfy, beautiful, and pampered.\n\n\u2022 100% Polyester\n\u2022 Luxurious, silky-feel fabric\n\u2022 Fabric weight: 2.65 oz./yd.\u00b2 (90 g/m\u00b2)\n\u2022 Relaxed fit\n\u2022 Blank product sourced from China",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/81/81e92509a38a513feaad656f6e4cf9ff_l?v=1741100161",
+     "image_description": "<p>For all horizontal measurements, please keep the tape measure parallel to the ground.</p>\n<p>\u00a0</p>\n<p><strong>A Chest</strong></p>\n<p>Put one end of the tape measure on the fullest part of the chest and bring the tape around the back (under the armpits, over the shoulder blades) to where you started.</p>\n<p>\u00a0</p>\n<p><strong>B Waist</strong></p>\n<p>Place the tape on the narrowest part of the waist and measure around.</p>\n<p>\u00a0</p>\n<p><strong>C Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Chest",
+       "values": [
+        {
+         "size": "XS",
+         "value": "33.07"
+        },
+        {
+         "size": "S",
+         "value": "34.65"
+        },
+        {
+         "size": "M",
+         "value": "36.22"
+        },
+        {
+         "size": "L",
+         "value": "39.37"
+        },
+        {
+         "size": "XL",
+         "value": "42.52"
+        },
+        {
+         "size": "2XL",
+         "value": "45.67"
+        }
+       ]
+      },
+      {
+       "type_label": "Waist",
+       "values": [
+        {
+         "size": "XS",
+         "value": "25.20"
+        },
+        {
+         "size": "S",
+         "value": "26.77"
+        },
+        {
+         "size": "M",
+         "value": "28.35"
+        },
+        {
+         "size": "L",
+         "value": "31.50"
+        },
+        {
+         "size": "XL",
+         "value": "34.65"
+        },
+        {
+         "size": "2XL",
+         "value": "37.80"
+        }
+       ]
+      },
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "XS",
+         "value": "35.43"
+        },
+        {
+         "size": "S",
+         "value": "37.01"
+        },
+        {
+         "size": "M",
+         "value": "38.58"
+        },
+        {
+         "size": "L",
+         "value": "41.73"
+        },
+        {
+         "size": "XL",
+         "value": "44.88"
+        },
+        {
+         "size": "2XL",
+         "value": "48.03"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/8e/8ebb218e8cc2225dd0ef3e773da7bf58_l?v=1741100161",
+     "image_description": "<p>Measurements are provided by suppliers. Product measurements may vary by up to 2\" (5 cm).</p>\n<p>Pro tip! Measure one of your products at home and compare with the measurements you see in this guide.</p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "XS",
+         "value": "19.5"
+        },
+        {
+         "size": "S",
+         "value": "20.5"
+        },
+        {
+         "size": "M",
+         "value": "21.5"
+        },
+        {
+         "size": "L",
+         "value": "22.75"
+        },
+        {
+         "size": "XL",
+         "value": "24"
+        },
+        {
+         "size": "2XL",
+         "value": "25.5"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "XS",
+         "value": "24.5"
+        },
+        {
+         "size": "S",
+         "value": "25"
+        },
+        {
+         "size": "M",
+         "value": "25.5"
+        },
+        {
+         "size": "L",
+         "value": "26"
+        },
+        {
+         "size": "XL",
+         "value": "26.5"
+        },
+        {
+         "size": "2XL",
+         "value": "27"
+        }
+       ]
+      },
+      {
+       "type_label": "C",
+       "values": [
+        {
+         "size": "XS",
+         "value": "8"
+        },
+        {
+         "size": "S",
+         "value": "8.25"
+        },
+        {
+         "size": "M",
+         "value": "8.5"
+        },
+        {
+         "size": "L",
+         "value": "8.75"
+        },
+        {
+         "size": "XL",
+         "value": "9"
+        },
+        {
+         "size": "2XL",
+         "value": "9.25"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "pocket",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "sleeve_left",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "sleeve_right",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "details",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "short-sleeve-pajama"
+  },
+  {
+   "id": 667,
+   "name": "All-Over Print String Bikini",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "Stay comfortable and stylish all summer with this All-Over Print Recycled String Bikini set. It\u2019s made from soft recycled polyester with double-layering and UPF 50+. Style the straps how you like, and get ready to swim! \n\n\u2022 78% polyester, 22% elastane for fulfillment in the US\n\u2022 88%\u00a0 recycled polyester, 12% elastane for fulfillment in EU\n\u2022 Fabric weight: 8.56 oz./yd.\u00b2 (290 g/m\u00b2) in the US\n\u2022 Fabric weight: 6.78 oz./yd.\u00b2 (230 g/m\u00b2) in EU\n\u2022 Soft and stretchy material with UPF 50+\n\u2022 Sizes up to 6XL\n\u2022 Bikini top comes with removable padding for comfort\n\u2022 Multiple ways to tie and style the bikini set\n\u2022 Color design options for swimwear lining\n\u2022 Blank product components sourced from Mexico and Spain\n\nDisclaimers: \n\u2022 Due to the 2-layered construction and internal stitching, a visible stitch may appear in the crotch seam of the bikini bottom. This is a normal part of the manufacturing process and does not impact the quality or performance of the product.\n\u2022 To make your All-Over Print Recycled String Bikini last longer, thoroughly rinse it off after each use and get rid of any chlorine/salt residue.",
+   "sizes": [
+    "2XS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL",
+    "6XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "description": "<p>This size guide shows body measurements. We suggest ordering a size up when your measurements are between sizes.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/58/58ffd8ac9dafa53e92a3c22d7ee39540_l?v=1685012835",
+     "image_description": "<p><strong>A Chest</strong></p>\n<p>Put one end of the tape measure on the fullest part of the chest and bring the tape around the back (under the armpits, over the shoulder blades) to where you started.</p>\n<p>&nbsp;</p>\n<p><strong>B Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Chest",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "31.50"
+        },
+        {
+         "size": "XS",
+         "value": "33.07"
+        },
+        {
+         "size": "S",
+         "value": "34.65"
+        },
+        {
+         "size": "M",
+         "value": "36.22"
+        },
+        {
+         "size": "L",
+         "value": "39.37"
+        },
+        {
+         "size": "XL",
+         "value": "42.52"
+        },
+        {
+         "size": "2XL",
+         "value": "45.67"
+        },
+        {
+         "size": "3XL",
+         "value": "48.82"
+        },
+        {
+         "size": "4XL",
+         "value": "51.97"
+        },
+        {
+         "size": "5XL",
+         "value": "55.12"
+        },
+        {
+         "size": "6XL",
+         "value": "58.27"
+        }
+       ]
+      },
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "33.86"
+        },
+        {
+         "size": "XS",
+         "value": "35.43"
+        },
+        {
+         "size": "S",
+         "value": "37.01"
+        },
+        {
+         "size": "M",
+         "value": "38.58"
+        },
+        {
+         "size": "L",
+         "value": "41.73"
+        },
+        {
+         "size": "XL",
+         "value": "44.88"
+        },
+        {
+         "size": "2XL",
+         "value": "48.03"
+        },
+        {
+         "size": "3XL",
+         "value": "51.18"
+        },
+        {
+         "size": "4XL",
+         "value": "54.33"
+        },
+        {
+         "size": "5XL",
+         "value": "57.48"
+        },
+        {
+         "size": "6XL",
+         "value": "60.63"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "description": "<ul>\n<li>This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they&rsquo;re custom-made by hand.</li>\n<li>The bottom edge of the bra cup line is measured when it&rsquo;s laid flat following the curved line.</li>\n<li>The back piece of the bikini bottom is 1&ndash;1.2&Prime; (2.5&ndash;3 cm) wider than the front piece.</li>\n</ul>",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/ad/ad076d1fd0ddc074fcad484b54cfbe03_l?v=1685012835",
+     "image_description": "<p><strong>A</strong>&nbsp;- Bra cup length</p>\n<p><strong>B</strong>&nbsp;- Bra cup width</p>\n<p><strong>C</strong> - Back width</p>\n<p><strong>D</strong>&nbsp;- Bottom height</p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "6.5"
+        },
+        {
+         "size": "XS",
+         "value": "6.7"
+        },
+        {
+         "size": "S",
+         "value": "7.1"
+        },
+        {
+         "size": "M",
+         "value": "7.3"
+        },
+        {
+         "size": "L",
+         "value": "7.9"
+        },
+        {
+         "size": "XL",
+         "value": "8.5"
+        },
+        {
+         "size": "2XL",
+         "value": "9.1"
+        },
+        {
+         "size": "3XL",
+         "value": "9.6"
+        },
+        {
+         "size": "4XL",
+         "value": "10.2"
+        },
+        {
+         "size": "5XL",
+         "value": "10.8"
+        },
+        {
+         "size": "6XL",
+         "value": "11.4"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "7.1"
+        },
+        {
+         "size": "XS",
+         "value": "7.5"
+        },
+        {
+         "size": "S",
+         "value": "7.9"
+        },
+        {
+         "size": "M",
+         "value": "8.3"
+        },
+        {
+         "size": "L",
+         "value": "9.1"
+        },
+        {
+         "size": "XL",
+         "value": "9.8"
+        },
+        {
+         "size": "2XL",
+         "value": "10.6"
+        },
+        {
+         "size": "3XL",
+         "value": "11.4"
+        },
+        {
+         "size": "4XL",
+         "value": "12.2"
+        },
+        {
+         "size": "5XL",
+         "value": "13"
+        },
+        {
+         "size": "6XL",
+         "value": "13.8"
+        }
+       ]
+      },
+      {
+       "type_label": "C",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "9.6"
+        },
+        {
+         "size": "XS",
+         "value": "10.4"
+        },
+        {
+         "size": "S",
+         "value": "11.2"
+        },
+        {
+         "size": "M",
+         "value": "12.0"
+        },
+        {
+         "size": "L",
+         "value": "13.6"
+        },
+        {
+         "size": "XL",
+         "value": "15.2"
+        },
+        {
+         "size": "2XL",
+         "value": "16.7"
+        },
+        {
+         "size": "3XL",
+         "value": "18.3"
+        },
+        {
+         "size": "4XL",
+         "value": "19.9"
+        },
+        {
+         "size": "5XL",
+         "value": "21.5"
+        },
+        {
+         "size": "6XL",
+         "value": "23.0"
+        }
+       ]
+      },
+      {
+       "type_label": "D",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "9.4"
+        },
+        {
+         "size": "XS",
+         "value": "9.6"
+        },
+        {
+         "size": "S",
+         "value": "9.8"
+        },
+        {
+         "size": "M",
+         "value": "10.0"
+        },
+        {
+         "size": "L",
+         "value": "10.4"
+        },
+        {
+         "size": "XL",
+         "value": "11.2"
+        },
+        {
+         "size": "2XL",
+         "value": "12.0"
+        },
+        {
+         "size": "3XL",
+         "value": "12.8"
+        },
+        {
+         "size": "4XL",
+         "value": "13.6"
+        },
+        {
+         "size": "5XL",
+         "value": "14.4"
+        },
+        {
+         "size": "6XL",
+         "value": "15.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "top",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "bottom",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "lining_top",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "lining_bottom",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "string-bikini"
+  },
+  {
+   "id": 669,
+   "name": "All-Over Print String Bikini Bottom",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "Did someone say sunbathing time? This summer, sit back and relax by the poolside wearing this versatile All-Over Print Recycled String Bikini Bottom. Enjoy the soft, stretchy recycled polyester piece with UPF 50+ and straps you can tighten for a better fit!\n\n\u2022 78% polyester, 22% elastane for fulfillment in the US\n\u2022 88%\u00a0 recycled polyester, 12% elastane for fulfillment in EU\n\u2022 Fabric weight: 8.56 oz./yd.\u00b2 (290 g/m\u00b2) in the US\n\u2022 Fabric weight: 6.78 oz./yd.\u00b2 (230 g/m\u00b2) in EU\n\u2022 Flexible bikini straps\n\u2022 Soft and stretchy material with UPF 50+\n\u2022 Sizes up to 6XL\n\u2022 Color design options for swimwear lining\n\u2022 Blank product components sourced from Mexico and Spain\n\nDisclaimer: \n\u2022 Due to the 2-layered construction and internal stitching, a visible stitch may appear in the crotch seam of the bikini bottom. This is a normal part of the manufacturing process and does not impact the quality or performance of the product.\n\u2022 To make your All-Over Print Recycled String Bikini Bottom last longer, thoroughly rinse it off after each use and get rid of any chlorine/salt residue.",
+   "sizes": [
+    "2XS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL",
+    "6XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "description": "<p>This size guide shows body measurements. We suggest ordering a size up when your measurements are between sizes.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/bf/bff20b1c27f319ce57742a4369b58e38_l?v=1744636095",
+     "image_description": "<p><strong>A Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "33.9"
+        },
+        {
+         "size": "XS",
+         "value": "35.4"
+        },
+        {
+         "size": "S",
+         "value": "37.0"
+        },
+        {
+         "size": "M",
+         "value": "38.6"
+        },
+        {
+         "size": "L",
+         "value": "41.7"
+        },
+        {
+         "size": "XL",
+         "value": "44.9"
+        },
+        {
+         "size": "2XL",
+         "value": "48.0"
+        },
+        {
+         "size": "3XL",
+         "value": "51.2"
+        },
+        {
+         "size": "4XL",
+         "value": "54.3"
+        },
+        {
+         "size": "5XL",
+         "value": "57.5"
+        },
+        {
+         "size": "6XL",
+         "value": "60.6"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "description": "<ul>\n<li>This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they&rsquo;re custom-made by hand.</li>\n<li>The back piece of the bikini bottom is 1&ndash;1.2&Prime; (2.5&ndash;3 cm) wider than the front piece.</li>\n</ul>",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/f7/f72cd5c7a58f1eaab0cb7d85e9be9f8e_l?v=1744636095",
+     "image_description": "<p><strong>A</strong>&nbsp;- 1/2 waist</p>\n<p><strong>B</strong>&nbsp;- Bottom height</p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "9.6"
+        },
+        {
+         "size": "XS",
+         "value": "10.4"
+        },
+        {
+         "size": "S",
+         "value": "11.2"
+        },
+        {
+         "size": "M",
+         "value": "12.0"
+        },
+        {
+         "size": "L",
+         "value": "13.6"
+        },
+        {
+         "size": "XL",
+         "value": "15.2"
+        },
+        {
+         "size": "2XL",
+         "value": "16.7"
+        },
+        {
+         "size": "3XL",
+         "value": "18.3"
+        },
+        {
+         "size": "4XL",
+         "value": "19.9"
+        },
+        {
+         "size": "5XL",
+         "value": "21.5"
+        },
+        {
+         "size": "6XL",
+         "value": "23.0"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "9.4"
+        },
+        {
+         "size": "XS",
+         "value": "9.6"
+        },
+        {
+         "size": "S",
+         "value": "9.8"
+        },
+        {
+         "size": "M",
+         "value": "10.0"
+        },
+        {
+         "size": "L",
+         "value": "10.4"
+        },
+        {
+         "size": "XL",
+         "value": "11.2"
+        },
+        {
+         "size": "2XL",
+         "value": "12.0"
+        },
+        {
+         "size": "3XL",
+         "value": "12.8"
+        },
+        {
+         "size": "4XL",
+         "value": "13.6"
+        },
+        {
+         "size": "5XL",
+         "value": "14.4"
+        },
+        {
+         "size": "6XL",
+         "value": "15.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "bottom",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "lining_bottom",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "string-bikini-bottom"
+  },
+  {
+   "id": 332,
+   "name": "All-Over Print Unisex Athletic Long Shorts",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "Sports outfits can be a lot of hassle, but with these long shorts there's no need for that. Just throw on a pair and go running, swimming, weight-lifting, or participate in any other activity that pops in your mind. These shorts won't let you down!\n\n\u2022 91% recycled polyester, 9% spandex\n\u2022 Fabric weight: 5.13 oz. /yd. \u00b2 (174 g/m\u00b2)\n\u2022 Four-way stretch moisture-wicking microfiber fabric\n\u2022 Breathable and fast-drying material\n\u2022 UPF50+ protection\n\u2022 6.3\" (16 cm)inseam\n\u2022 Elastic waistband with a flat white drawstring\n\u2022 Mesh side pockets\n\u2022 No inner lining\n\u2022 Blank product components sourced from China",
+   "sizes": [
+    "2XS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL",
+    "6XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "description": "<p>This size guide shows body measurements. We suggest ordering a size up when your measurements are between sizes.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/ba/bae96d7adf3b91286127f343790ce7d3_l?v=1678949421",
+     "image_description": "<p>For all horizontal measurements, please keep the tape measure parallel to the ground.</p>\n<p>&nbsp;</p>\n<p><strong>A Waist</strong></p>\n<p>Place the tape on the narrowest part of the waist and measure around.</p>\n<p>&nbsp;</p>\n<p><strong>B Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Waist",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "28.35"
+        },
+        {
+         "size": "XS",
+         "value": "29.92"
+        },
+        {
+         "size": "S",
+         "value": "31.50"
+        },
+        {
+         "size": "M",
+         "value": "33.07"
+        },
+        {
+         "size": "L",
+         "value": "36.22"
+        },
+        {
+         "size": "XL",
+         "value": "39.37"
+        },
+        {
+         "size": "2XL",
+         "value": "42.52"
+        },
+        {
+         "size": "3XL",
+         "value": "45.67"
+        },
+        {
+         "size": "4XL",
+         "value": "48.82"
+        },
+        {
+         "size": "5XL",
+         "value": "51.97"
+        },
+        {
+         "size": "6XL",
+         "value": "55.12"
+        }
+       ]
+      },
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "35.43"
+        },
+        {
+         "size": "XS",
+         "value": "37.01"
+        },
+        {
+         "size": "S",
+         "value": "38.58"
+        },
+        {
+         "size": "M",
+         "value": "40.16"
+        },
+        {
+         "size": "L",
+         "value": "43.31"
+        },
+        {
+         "size": "XL",
+         "value": "46.46"
+        },
+        {
+         "size": "2XL",
+         "value": "49.61"
+        },
+        {
+         "size": "3XL",
+         "value": "52.76"
+        },
+        {
+         "size": "4XL",
+         "value": "55.91"
+        },
+        {
+         "size": "5XL",
+         "value": "59.06"
+        },
+        {
+         "size": "6XL",
+         "value": "62.20"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "description": "<p>This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they&rsquo;re custom-made by hand.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/5f/5f171d57f15c89c12699773af7260142_l?v=1678949421",
+     "image_description": "<p><strong>A</strong>&nbsp;1/2 waist width</p>\n<p><strong>B</strong>&nbsp;Inseam length</p>\n<p><strong>C</strong>&nbsp;<span style=\"font-family: Arial; font-size: 10pt;\">front rise</span></p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "11.02"
+        },
+        {
+         "size": "XS",
+         "value": "11.81"
+        },
+        {
+         "size": "S",
+         "value": "12.60"
+        },
+        {
+         "size": "M",
+         "value": "13.39"
+        },
+        {
+         "size": "L",
+         "value": "14.96"
+        },
+        {
+         "size": "XL",
+         "value": "16.54"
+        },
+        {
+         "size": "2XL",
+         "value": "18.11"
+        },
+        {
+         "size": "3XL",
+         "value": "19.69"
+        },
+        {
+         "size": "4XL",
+         "value": "21.26"
+        },
+        {
+         "size": "5XL",
+         "value": "22.83"
+        },
+        {
+         "size": "6XL",
+         "value": "24.41"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "6.10"
+        },
+        {
+         "size": "XS",
+         "value": "6.30"
+        },
+        {
+         "size": "S",
+         "value": "6.30"
+        },
+        {
+         "size": "M",
+         "value": "6.30"
+        },
+        {
+         "size": "L",
+         "value": "6.30"
+        },
+        {
+         "size": "XL",
+         "value": "6.30"
+        },
+        {
+         "size": "2XL",
+         "value": "6.30"
+        },
+        {
+         "size": "3XL",
+         "value": "6.30"
+        },
+        {
+         "size": "4XL",
+         "value": "6.30"
+        },
+        {
+         "size": "5XL",
+         "value": "6.30"
+        },
+        {
+         "size": "6XL",
+         "value": "6.30"
+        }
+       ]
+      },
+      {
+       "type_label": "C",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "11.22"
+        },
+        {
+         "size": "XS",
+         "value": "11.42"
+        },
+        {
+         "size": "S",
+         "value": "12.20"
+        },
+        {
+         "size": "M",
+         "value": "12.99"
+        },
+        {
+         "size": "L",
+         "value": "13.58"
+        },
+        {
+         "size": "XL",
+         "value": "13.98"
+        },
+        {
+         "size": "2XL",
+         "value": "14.37"
+        },
+        {
+         "size": "3XL",
+         "value": "14.96"
+        },
+        {
+         "size": "4XL",
+         "value": "15.35"
+        },
+        {
+         "size": "5XL",
+         "value": "15.75"
+        },
+        {
+         "size": "6XL",
+         "value": "16.14"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "unisex-athletic-long-shorts"
+  },
+  {
+   "id": 872,
+   "name": "All-Over Print V-Cut Bikini Bottom",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "These V-cut bikini bottoms bring the heat with a flattering high-leg cut. The double-layered, soft fabric offers a comfortable fit, while UPF 50+ protection makes them perfect for sunny days.\n\n\u2022 78% polyester, 22% elastane for fulfillment in the US\n\u2022 88%\u00a0 recycled polyester, 12% elastane for fulfillment in EU\n\u2022 Fabric weight: 8.56 oz./yd.\u00b2 (290 g/m\u00b2) in the US\n\u2022 Fabric weight: 6.78 oz./yd.\u00b2 (230 g/m\u00b2) in EU\n\u2022 UPF 50+ sun protection\n\u2022 Soft, stretchy, moisture-wicking fabric\n\u2022 The fabric is OEKO-TEX 100 standard certified\n\u2022 The recycled content of this product is certified under GRS (Global Recycled Standard)\n\u2022 Blank product components sourced from Mexico and Spain",
+   "sizes": [
+    "2XS",
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL",
+    "6XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "description": "<p>This size guide shows body measurements. We suggest ordering a size up when your measurements are between sizes.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/1d/1daa80caf9da8da9d439d264b0a4c2bc_l?v=1773493931",
+     "image_description": "<p><strong>A Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "33.86"
+        },
+        {
+         "size": "XS",
+         "value": "35.43"
+        },
+        {
+         "size": "S",
+         "value": "37.01"
+        },
+        {
+         "size": "M",
+         "value": "38.58"
+        },
+        {
+         "size": "L",
+         "value": "41.73"
+        },
+        {
+         "size": "XL",
+         "value": "44.88"
+        },
+        {
+         "size": "2XL",
+         "value": "48.03"
+        },
+        {
+         "size": "3XL",
+         "value": "51.18"
+        },
+        {
+         "size": "4XL",
+         "value": "54.33"
+        },
+        {
+         "size": "5XL",
+         "value": "57.48"
+        },
+        {
+         "size": "6XL",
+         "value": "60.63"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "description": "<ul>\n<li>This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they\u2019re custom-made by hand.</li>\n<li>The bottom edge of the bra cup line is measured when it\u2019s laid flat following the curved line.</li>\n</ul>",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/77/778fdc0aa56cce99d2aff4848830caba_l?v=1773493931",
+     "image_description": "<p>\u00a0</p>\n<p><strong>A </strong>- Bottom front rise height</p>\n<p><strong>B</strong> - \u00a0Hip/bottom opening width</p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "8.07"
+        },
+        {
+         "size": "XS",
+         "value": "8.27"
+        },
+        {
+         "size": "S",
+         "value": "8.46"
+        },
+        {
+         "size": "M",
+         "value": "8.66"
+        },
+        {
+         "size": "L",
+         "value": "9.45"
+        },
+        {
+         "size": "XL",
+         "value": "10.24"
+        },
+        {
+         "size": "2XL",
+         "value": "11.02"
+        },
+        {
+         "size": "3XL",
+         "value": "11.81"
+        },
+        {
+         "size": "4XL",
+         "value": "12.60"
+        },
+        {
+         "size": "5XL",
+         "value": "13.39"
+        },
+        {
+         "size": "6XL",
+         "value": "14.17"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "2XS",
+         "value": "12.80"
+        },
+        {
+         "size": "XS",
+         "value": "13.39"
+        },
+        {
+         "size": "S",
+         "value": "13.98"
+        },
+        {
+         "size": "M",
+         "value": "14.57"
+        },
+        {
+         "size": "L",
+         "value": "15.55"
+        },
+        {
+         "size": "XL",
+         "value": "16.54"
+        },
+        {
+         "size": "2XL",
+         "value": "17.52"
+        },
+        {
+         "size": "3XL",
+         "value": "18.50"
+        },
+        {
+         "size": "4XL",
+         "value": "19.49"
+        },
+        {
+         "size": "5XL",
+         "value": "20.47"
+        },
+        {
+         "size": "6XL",
+         "value": "21.46"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "bottom_front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "bottom_back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "lining_bottom",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "v-cut-bikini-bottom"
+  },
+  {
+   "id": 280,
+   "name": "All-Over Print Yoga Capri Leggings",
+   "type": "CUT-SEW",
+   "model": "",
+   "description": "These yoga capri leggings with a high, elastic waistband are the perfect choice for yoga, the gym, or simply a comfortable evening at home.\n\n\u2022 78% polyester, 22% elastane for fulfillment in the US\n\u2022 84% polyester, 16% elastane for fulfillment in EU\n\u2022 Fabric weight: 8.56 oz./yd.\u00b2 (290 g/m\u00b2) in the US\n\u2022 Fabric weight: 6.78 oz./yd.\u00b2 (230 g/m\u00b2) in EU\n\u2022 Very soft four-way stretch fabric\n\u2022 Comfortable high waistband\n\u2022 Mid-calf length\n\u2022 Flat seam and coverstitch\n\u2022 Blank product components sourced from Mexico and China\n\nDisclaimers: \n\u2022 In areas where the fabric is double-layered (like pockets), details from the inner fabric layer may subtly show through, especially with lighter designs.\n\u2022 Please note that contact with rough surfaces should be avoided since they can pull out the white fibers in the fabric, damaging the leggings.",
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "size_tables": [
+    {
+     "type": "measure_yourself",
+     "unit": "inches",
+     "description": "<p><span style=\"font-size: 10pt; font-family: Arial;\" data-sheets-value=\"{&quot;1&quot;:2,&quot;2&quot;:&quot;This size guide shows body measurements. We suggest ordering a size down when your measurements are between sizes.&quot;}\" data-sheets-userformat=\"{&quot;2&quot;:2951,&quot;3&quot;:{&quot;1&quot;:0},&quot;4&quot;:{&quot;1&quot;:2,&quot;2&quot;:13624051},&quot;5&quot;:{&quot;1&quot;:[{&quot;1&quot;:2,&quot;2&quot;:0,&quot;5&quot;:{&quot;1&quot;:2,&quot;2&quot;:0}},{&quot;1&quot;:0,&quot;2&quot;:0,&quot;3&quot;:3},{&quot;1&quot;:1,&quot;2&quot;:0,&quot;4&quot;:3}]},&quot;10&quot;:0,&quot;11&quot;:4,&quot;12&quot;:0,&quot;14&quot;:{&quot;1&quot;:2,&quot;2&quot;:0}}\">This size guide shows body measurements. We suggest ordering a size down when your measurements are between sizes.</span></p>",
+     "image_url": "https://files.cdn.printful.com/upload/measure-yourself/b8/b842f1de5b85556f90771d7470e65d00_l?v=1674225806",
+     "image_description": "<p>For all horizontal measurements, please keep the tape measure parallel to the ground.</p>\n<p>&nbsp;</p>\n<p><strong>A Waist</strong></p>\n<p>Place the tape on the narrowest part of the waist and measure around.</p>\n<p>&nbsp;</p>\n<p><strong>B Hips</strong></p>\n<p>Put the beginning of the tape measure on one hip and bring the tape across the fullest part of the hips back to where you started measuring.</p>",
+     "measurements": [
+      {
+       "type_label": "Waist",
+       "values": [
+        {
+         "size": "XS",
+         "value": "25.20"
+        },
+        {
+         "size": "S",
+         "value": "26.77"
+        },
+        {
+         "size": "M",
+         "value": "28.35"
+        },
+        {
+         "size": "L",
+         "value": "31.50"
+        },
+        {
+         "size": "XL",
+         "value": "34.65"
+        }
+       ]
+      },
+      {
+       "type_label": "Hips",
+       "values": [
+        {
+         "size": "XS",
+         "value": "35.43"
+        },
+        {
+         "size": "S",
+         "value": "37.01"
+        },
+        {
+         "size": "M",
+         "value": "38.58"
+        },
+        {
+         "size": "L",
+         "value": "41.73"
+        },
+        {
+         "size": "XL",
+         "value": "44.88"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "product_measure",
+     "unit": "inches",
+     "description": "<p>This size guide shows product measurements taken when products are laid flat. Actual product measurements may vary by up to 1\" because they&rsquo;re custom-made by hand.</p>",
+     "image_url": "https://files.cdn.printful.com/upload/product-measure/c3/c3236f650d7cb5c2f23f804138e025a4_l?v=1674225806",
+     "image_description": "<p><strong>A</strong>&nbsp;1/2 waist width</p>\n<p><strong>B</strong>&nbsp;Inseam length</p>\n<p><strong>C</strong>&nbsp;<span style=\"font-family: Arial; font-size: 10pt;\">front rise</span></p>",
+     "measurements": [
+      {
+       "type_label": "A",
+       "values": [
+        {
+         "size": "XS",
+         "value": "9.84"
+        },
+        {
+         "size": "S",
+         "value": "10.63"
+        },
+        {
+         "size": "M",
+         "value": "11.42"
+        },
+        {
+         "size": "L",
+         "value": "12.6"
+        },
+        {
+         "size": "XL",
+         "value": "13.78"
+        }
+       ]
+      },
+      {
+       "type_label": "B",
+       "values": [
+        {
+         "size": "XS",
+         "value": "18.9"
+        },
+        {
+         "size": "S",
+         "value": "19.69"
+        },
+        {
+         "size": "M",
+         "value": "20.47"
+        },
+        {
+         "size": "L",
+         "value": "21.65"
+        },
+        {
+         "size": "XL",
+         "value": "22.83"
+        }
+       ]
+      },
+      {
+       "type_label": "C",
+       "values": [
+        {
+         "size": "XS",
+         "value": "9.84"
+        },
+        {
+         "size": "S",
+         "value": "10.24"
+        },
+        {
+         "size": "M",
+         "value": "10.63"
+        },
+        {
+         "size": "L",
+         "value": "11.42"
+        },
+        {
+         "size": "XL",
+         "value": "12.2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "placements": [
+    {
+     "placement": "default",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "belt_front",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "belt_back",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "mockup",
+     "technique": "cut-sew"
+    },
+    {
+     "placement": "label_inside",
+     "technique": "cut-sew"
+    }
+   ],
+   "techniques": [
+    {
+     "key": "cut-sew",
+     "display_name": "All-over synthetic",
+     "is_default": true
+    }
+   ],
+   "_local_garment_slug": "yoga-capri-leggings"
+  }
+ ]
+}
