@@ -46,6 +46,14 @@
       "manifest": "PROJECTS/drapeform-catalog/manifest.json",
       "completed_at": "2026-12-12"
     },
+    "extraction_aop": {
+      "specs": "catalog-extracted/specs (182/182 product_spec.json; 158 with product size charts, 148 body charts; GSM parsed 144, archetype defaults 38; lined 47)",
+      "templates": "catalog-extracted/templates (182/182 SKUs with >=1 clean panel, 984 clean panels; vector SVG 116 SKUs, PNG masks 174, PSD masks 9; needs_review [])",
+      "report": "catalog-extracted/extraction_report.json",
+      "archetypes": {"crewneck_tee_top": 55, "unclassified_aop": 31, "leggings_pants": 23, "hoodie_sweatshirt": 20, "shorts_swim_trunks": 14, "dress_skirt": 10, "bikini_two_piece": 9, "sports_bra_crop": 6, "button_up_shirt_pajama": 6, "jacket_bomber_windbreaker": 5, "one_piece_swimsuit": 3},
+      "completed_at": "2026-12-12",
+      "next": "Script 3: garment-blueprint.json per SKU"
+    },
     "downloaded": [
       {
         "catalog_external_id": "1367",
