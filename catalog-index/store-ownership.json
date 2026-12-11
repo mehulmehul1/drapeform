@@ -32,8 +32,20 @@
   },
   "drapeform_studio_catalog": {
     "download_root": "PROJECTS/drapeform-catalog",
-    "source": "Printful dashboard guideline zips (public S3 download links via logged-in dashboard)",
+    "source": "Printful dashboard guideline zips (public S3 download links via logged-in dashboard, internal GraphQL getGuidelinesAndTemplates replayed in Comet browser context)",
     "catalog_product_count": 599,
+    "bulk_downloads": {
+      "lane": "aop_cut_and_sew",
+      "total": 183,
+      "downloaded": 182,
+      "no_zip": 1,
+      "no_zip_note": "high-waisted-bikini is a slug-id record (our built bikini); its guideline templates already exist in own-store pussydukaan/printfiles. Numeric bikini set/top/bottom catalog products were downloaded in this run.",
+      "folders": 220,
+      "files": 1559,
+      "bytes": 3664898173,
+      "manifest": "PROJECTS/drapeform-catalog/manifest.json",
+      "completed_at": "2026-12-12"
+    },
     "downloaded": [
       {
         "catalog_external_id": "1367",
