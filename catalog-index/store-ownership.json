@@ -1,0 +1,48 @@
+{
+  "marked_at": "2026-12-12",
+  "note": "Existing pussydukaan/printfiles garments are Mehul's own Printful store templates. Drapeform Studio catalog downloads are separate (drapeform-catalog/).",
+  "own_store": {
+    "owner": "mehul (pussydukaan store)",
+    "source_archive": "PROJECTS/pussydukaan/printfiles",
+    "garment_count": 22,
+    "garments": [
+      "bandeau-bikini-set",
+      "bandeau-bikini-top",
+      "biker-short",
+      "capri-leggings",
+      "cushioned-crew-socks",
+      "high-waisted-bikini-bottom",
+      "high-waisted-bikini-set",
+      "high-waisted-bikini-top",
+      "knitted-cardigan",
+      "legging-fabric-shorts",
+      "long-sleeve-crop-top",
+      "long-sleeve-pajama",
+      "mind-length-socks",
+      "short-sleeve-pajama",
+      "string-bikini",
+      "string-bikini-bottom",
+      "unisex-athletic-long-shorts",
+      "v-cut-bikini-bottom",
+      "women-briefs",
+      "women-relaxed-shorts",
+      "womens-casual-shorts",
+      "yoga-capri-leggings"
+    ]
+  },
+  "drapeform_studio_catalog": {
+    "download_root": "PROJECTS/drapeform-catalog",
+    "source": "Printful dashboard guideline zips (public S3 download links via logged-in dashboard)",
+    "catalog_product_count": 599,
+    "downloaded": [
+      {
+        "catalog_external_id": "1367",
+        "title": "All-Over Print Boxy Football Jersey",
+        "folder": "Boxy_Jersey_customer_templates",
+        "zip_url": "https://printful.s3-accelerate.amazonaws.com/upload/guideline/Boxy_Jersey_customer_templates.zip",
+        "downloaded_at": "2026-12-12",
+        "kind": "studio_catalog"
+      }
+    ]
+  }
+}
