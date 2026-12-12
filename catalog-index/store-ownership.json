@@ -66,6 +66,18 @@
       "note": "Printful Catalog API v2: /sizes (both chart types + diagram image_url each), /catalog-products/{id}?selling_region_name=worldwide, /images (JSON saved for all; template placement images downloaded deduped, full photo sets reachable from saved URLs). Token read from Downloads/printfulapi.txt in-process only, never stored in repo.",
       "completed_at": "2026-12-12"
     },
+    "printify_bulk": {
+      "root": "PROJECTS/drapeform-catalog-printify/_api",
+      "blueprints_total": 3123,
+      "done": 3122,
+      "partial": 1,
+      "partial_note": "826 Double Wine Tote Bag: listed in catalog but detail/size_guide endpoints 404 (blueprint not found); list images saved, no providers/variants exist via API.",
+      "files": {"details": 3122, "size_guides": 3123, "with_size_guide": 3122, "providers_lists": 3123, "providers_total": 4833, "variants_files": 4833, "images_first_per_blueprint": 3123, "icons_svg_deduped": 94},
+      "bytes": {"details": 9275127, "size_guides": 1664919, "providers": 605415, "variants": 65695878, "images": 4313139534, "icons": 107322},
+      "manifest": "PROJECTS/drapeform-catalog-printify/_api/manifest.json",
+      "note": "Printify API v1: blueprints list/detail, size_guide (product measurements only, tenths-mm, no body charts/diagram images), providers, variants per provider (placeholders = print-area pixel dims, provider-specific), first mockup image per blueprint (on-model PNGs, deduped by URL hash), SVG feature icons. No guideline template zips/PSD/PNG panel templates exist via API (not downloaded, none to extract). Token read from Downloads/printifyapi.txt in-process only; token was also pasted in chat - rotation recommended.",
+      "completed_at": "2026-12-12"
+    },
     "downloaded": [
       {
         "catalog_external_id": "1367",
