@@ -54,6 +54,18 @@
       "completed_at": "2026-12-12",
       "next": "Script 3: garment-blueprint.json per SKU"
     },
+    "api_bulk": {
+      "root": "PROJECTS/drapeform-catalog/_api",
+      "products_done": 598,
+      "with_size_tables": 450,
+      "with_product_measure_tables": 407,
+      "with_body_measure_tables": 348,
+      "no_size_guide": 148,
+      "files": {"sizes_json": 598, "products_json": 598, "images_json": 598, "size_images": 687, "product_images": 598, "template_images_unique": 1090},
+      "manifest": "PROJECTS/drapeform-catalog/_api/manifest.json",
+      "note": "Printful Catalog API v2: /sizes (both chart types + diagram image_url each), /catalog-products/{id}?selling_region_name=worldwide, /images (JSON saved for all; template placement images downloaded deduped, full photo sets reachable from saved URLs). Token read from Downloads/printfulapi.txt in-process only, never stored in repo.",
+      "completed_at": "2026-12-12"
+    },
     "downloaded": [
       {
         "catalog_external_id": "1367",
